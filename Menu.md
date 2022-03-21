@@ -1,0 +1,39 @@
+# Menu
+
+It is possible to attach a screen and a rotary encoder to the Raspberry Pi in order to use menu operation.
+
+This is the menu when you switch on the device:
+
+![image](https://user-images.githubusercontent.com/2480569/159366133-4a47dc2f-6d15-4e49-b40b-0194ee5b152d.png)
+
+To **select another voice**, rotate the knob clockwise:
+
+![image](https://user-images.githubusercontent.com/2480569/159366220-78c4335c-dbea-4f54-86a7-4adcd87b6656.png)
+
+To **select another bank of voices** ("memory card"), click the knob. You will see the currently selected bank:
+
+![image](https://user-images.githubusercontent.com/2480569/159366597-d3ba7030-54cf-432a-a21b-4a907717af11.png)
+
+Rotate the knob clockwise to select another bank. By default, only the built-in default bank `NO NAME` is available. Each bank is a `.syx` file containing a bank of voices.
+
+To **change the volume**, click the knob and then rotate the knob to select the desired volume level:
+
+![image](https://user-images.githubusercontent.com/2480569/159366985-81f9cced-3150-4dfb-a0ab-567022479b22.png)
+
+To **select stereo (right/left) panning**, click the knob and then rotate the knob to select the desired panning:
+
+![image](https://user-images.githubusercontent.com/2480569/159367285-a0f6626b-05dd-4866-83e6-0dd671128ed4.png)
+
+To **detune a voice**, click the knob and then rotate the knob to select the detuning:
+
+![image](https://user-images.githubusercontent.com/2480569/159367533-d1d854a1-79f4-4f1b-be2f-57134fe79403.png)
+
+To **set the MIDI channel**, click the knob and then rotate the knob to select a MIDI channel, or 0 for no MIDI channel, or OMNI if the voice should be played in response to incoming data on any MIDI channel. Note that from the OFF position, you need to rotate the knob counter-clockwise.
+
+There are up to 8 tone generators (TG) that can be used simultaneously. To **select another tone generator**, double-click the knob.
+
+To **return to the initial screen** (first tone generator), hold the knob pressed until the menu returns to the initial screen.
+
+To **restart the device** hold the knob pressed until the device restarts.
+
+Screenshots generated with http://avtanski.net/projects/lcd/.
