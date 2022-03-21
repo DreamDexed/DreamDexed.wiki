@@ -1,6 +1,8 @@
 In order to use menu-driven operation it is possible to attach an alphanumeric 16x2 1602 LCD with HD44780 kompatiblem Chipsatz
 [like this](https://www.berrybase.de/en/sensors-modules/displays/alphanumeric-displays/alphanumerisches-lcd-16x2-gr-252-n/gelb) and a rotary encoder [like this](https://www.berrybase.de/en/components/passive-components/potentiometer/rotary-encoder/drehregler/rotary-encoder-mit-breakoutboard-ohne-gewinde-und-mutter) to the Raspberry Pi. This is optional. You can use the instrument without such a display and rotary encoder, but in this case you will need to configure the instrument using MIDI commands and/or configuration files edited on a computer.
 
+Depending on the contents of the file `performance.ini` on your SD card the default settings that are loaded when the instrument is switched on may vary.
+
 This is the menu when you switch on the device:
 
 ![image](https://user-images.githubusercontent.com/2480569/159366133-4a47dc2f-6d15-4e49-b40b-0194ee5b152d.png)
@@ -28,6 +30,8 @@ To **detune a voice**, click the knob and then rotate the knob to select the det
 ![image](https://user-images.githubusercontent.com/2480569/159367533-d1d854a1-79f4-4f1b-be2f-57134fe79403.png)
 
 To **set the MIDI channel**, click the knob and then rotate the knob to select a MIDI channel, or 0 for no MIDI channel, or OMNI if the voice should be played in response to incoming data on any MIDI channel. Note that from the OFF position, you need to rotate the knob counter-clockwise.
+
+![image](https://user-images.githubusercontent.com/2480569/159371038-89919990-ba38-419d-baf8-fbcf38c3dd2c.png)
 
 There are up to 8 tone generators (TG) that can be used simultaneously. To **select another tone generator**, double-click the knob. Note that the display changes from "TG1" to "TG2" and other tone generators if you repeat double-clicking:
 
