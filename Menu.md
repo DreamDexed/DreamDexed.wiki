@@ -1,6 +1,5 @@
-# Menu
-
-It is possible to attach a screen and a rotary encoder to the Raspberry Pi in order to use menu operation.
+In order to use menu-driven operation it is possible to attach an alphanumeric 16x2 1602 LCD with HD44780 kompatiblem Chipsatz
+[like this](https://www.berrybase.de/en/sensors-modules/displays/alphanumeric-displays/alphanumerisches-lcd-16x2-gr-252-n/gelb) and a rotary encoder [like this](https://www.berrybase.de/en/components/passive-components/potentiometer/rotary-encoder/drehregler/rotary-encoder-mit-breakoutboard-ohne-gewinde-und-mutter) to the Raspberry Pi.
 
 This is the menu when you switch on the device:
 
