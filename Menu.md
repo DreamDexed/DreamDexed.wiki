@@ -29,7 +29,9 @@ To **detune a voice**, click the knob and then rotate the knob to select the det
 
 To **set the MIDI channel**, click the knob and then rotate the knob to select a MIDI channel, or 0 for no MIDI channel, or OMNI if the voice should be played in response to incoming data on any MIDI channel. Note that from the OFF position, you need to rotate the knob counter-clockwise.
 
-There are up to 8 tone generators (TG) that can be used simultaneously. To **select another tone generator**, double-click the knob.
+There are up to 8 tone generators (TG) that can be used simultaneously. To **select another tone generator**, double-click the knob. Note that the display changes from "TG1" to "TG2" and other tone generators if you repeat double-clicking:
+
+![image](https://user-images.githubusercontent.com/2480569/159370734-7bb58795-01c0-4d0c-b5d5-ab479fb8ec92.png)
 
 To **return to the initial screen** (first tone generator), hold the knob pressed until the menu returns to the initial screen.
 
