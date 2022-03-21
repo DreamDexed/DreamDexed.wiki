@@ -33,7 +33,9 @@ There are up to 8 tone generators (TG) that can be used simultaneously. To **sel
 
 ![image](https://user-images.githubusercontent.com/2480569/159370734-7bb58795-01c0-4d0c-b5d5-ab479fb8ec92.png)
 
-To **return to the initial screen** (first tone generator), hold the knob pressed until the menu returns to the initial screen.
+To **return to the initial screen** (first tone generator), hold the knob pressed until the menu returns to the initial screen:
+
+![image](https://user-images.githubusercontent.com/2480569/159370801-5a04da71-c4f7-450a-8f6d-15a4423472a2.png)
 
 To **restart the device** hold the knob pressed until the device restarts.
 
