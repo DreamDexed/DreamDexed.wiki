@@ -102,4 +102,5 @@ To **restart the device** hold the knob pressed until the device restarts.
     * Low pass
     * Diffusion
     * Send
+
 Screenshots generated with http://avtanski.net/projects/lcd/.
