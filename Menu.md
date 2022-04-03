@@ -13,17 +13,17 @@ There are up to 8 tone generators (TG) that can be used simultaneously. To **sel
 
 The `<` and `>` symbols indicate that you can rotate the knob counter-clockwise and clockwise, respectively.
 
-Turn the knob counter-clockwise until TG1 is selected, then click the knob to enter the submenu for that tone generator. You will see:
+Turn the knob counter-clockwise until TG1 is selected, then double-click the knob to open the submenu for that tone generator. You will see:
 
 ![image](https://user-images.githubusercontent.com/2480569/161440099-f54c9def-527a-4b94-bb2b-3f9efa2df5bb.png)
 
-To **select another voice**, click the knob. You will see:
+To **select another voice**, double-click the knob to open the voice submenu. You will see:
 
 ![image](https://user-images.githubusercontent.com/2480569/161440289-b8e3cac8-4675-4c66-b3f1-a8d162f77f1a.png)
 
 Turn the knob to select a voice.
 
-**To return to the menu "above", double-click the knob.**
+**To return to the menu "above", click the knob once.**
 
 You can always **return to the initial screen**, no matter where in the menu tree you are. To do so, hold the knob pressed until the menu returns to the initial screen:
 
@@ -32,6 +32,8 @@ You can always **return to the initial screen**, no matter where in the menu tre
 To **restart the device** hold the knob pressed until the device restarts.
 
 ## Menu tree
+
+Double-click to open a submenu, single-click to close it.
 
 * MiniDexed
   * TG1
