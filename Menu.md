@@ -31,4 +31,29 @@ You can always **return to the initial screen**, no matter where in the menu tre
 
 To **restart the device** hold the knob pressed until the device restarts.
 
+## Menu tree
+
+* MiniDexed
+  * TG1
+    * Voice
+    * Bank
+    * Volume
+    * Pan
+    * Detune
+    * Channel
+    * Edit Voice
+  * TG2
+  * TG3
+  * TG4
+  * TG5
+  * TG6
+  * TG7
+  * TG8
+  * Reverb
+    * Size
+    * High damp
+    * Low damp
+    * Low pass
+    * Diffusion
+    * Send
 Screenshots generated with http://avtanski.net/projects/lcd/.
