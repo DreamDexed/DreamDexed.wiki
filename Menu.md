@@ -95,13 +95,13 @@ To **restart the device** hold the knob pressed until the device restarts.
   * TG6 (same structure as above)
   * TG7 (same structure as above)
   * TG8 (same structure as above)
-  * Reverb __(stereo plate reverb)__
-    * Size
-    * High damp
-    * Low damp
-    * Low pass
-    * Diffusion
-    * Send
+  * Reverb _([stereo plate reverb](https://github.com/probonopd/MiniDexed/blob/3b51ed8477f5381632c6afe973b6b21c1190d519/src/effect_platervbstereo.h#L36-L40))_
+    * Size _(reverb time)_
+    * High damp _(high frequency loss in the reverb tail)_
+    * Low damp _(low frequency loss in the reverb tail)_
+    * Low pass _(output/master lowpass filter, useful for darkening the reverb sound)_
+    * Diffusion _(lower settings will make the reverb tail more "echoey", optimal value 0.65)_
+    * Send _(?)_
 
 ## Notes
 
