@@ -103,4 +103,7 @@ To **restart the device** hold the knob pressed until the device restarts.
     * Diffusion
     * Send
 
-Screenshots generated with http://avtanski.net/projects/lcd/.
+## Notes
+
+* Screenshots generated with http://avtanski.net/projects/lcd/
+* Menu structure from `MiniDexed/src/uimenu.cpp`
