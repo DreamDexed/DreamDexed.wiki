@@ -19,7 +19,7 @@ Turn the knob counter-clockwise until TG1 is selected, then click the knob to en
 
 To **select another voice**, click the knob. You will see:
 
-![image](https://user-images.githubusercontent.com/2480569/161440144-49729a77-6b27-462f-997b-88c766c5f59c.png)
+![image](https://user-images.githubusercontent.com/2480569/161440289-b8e3cac8-4675-4c66-b3f1-a8d162f77f1a.png)
 
 Turn the knob to select a voice.
 
