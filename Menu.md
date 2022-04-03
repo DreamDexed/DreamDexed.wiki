@@ -42,13 +42,59 @@ To **restart the device** hold the knob pressed until the device restarts.
     * Detune
     * Channel
     * Edit Voice
-  * TG2
-  * TG3
-  * TG4
-  * TG5
-  * TG6
-  * TG7
-  * TG8
+      * OP1
+        * EG Rate 1
+        * EG Rate 2
+        * EG Rate 3
+        * EG Rate 4
+        * EG Level 1
+        * EG Level 2
+        * EG Level 3
+        * EG Level 4
+        * Break Point
+        * L Key Depth
+        * R Key Depth
+        * L Key Scale
+        * R Key Scale
+        * Rate Scaling
+        * A Mod Sens.
+        * K Vel. Sens.
+        * Output Level
+        * Osc Mode
+        * Freq Coarse
+        * Freq Fine
+        * Osc Detune
+      * OP2 (same structure as above)
+      * OP3 (same structure as above)
+      * OP4 (same structure as above)
+      * OP5 (same structure as above)
+      * OP6 (same structure as above)
+      * P EG Rate 1
+      * P EG Rate 2
+      * P EG Rate 3
+      * P EG Rate 4
+      * P EG Level 1
+      * P EG Level 2
+      * P EG Level 3
+      * P EG Level 4
+      * Algorithm
+      * Feedback
+      * Osc Key Sync
+      * LFO Speed
+      * LFO Delay
+      * LFO PMD
+      * LFO AMD
+      * LFO Sync
+      * LFO Wave
+      * P Mod Sens.
+      * Transpose
+  * TG2 (same structure as above)
+  * TG3 (same structure as above)
+  * TG4 (same structure as above)
+  * TG5 (same structure as above)
+  * TG6 (same structure as above)
+  * TG7 (same structure as above)
+  * TG8 (same structure as above)
   * Reverb
     * Size
     * High damp
