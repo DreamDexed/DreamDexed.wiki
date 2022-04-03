@@ -25,7 +25,7 @@ Turn the knob to select a voice.
 
 **To return to the menu "above", double-click the knob.**
 
-To **return to the initial screen** (first tone generator), hold the knob pressed until the menu returns to the initial screen:
+You can always **return to the initial screen**, no matter where in the menu tree you are. To do so, hold the knob pressed until the menu returns to the initial screen:
 
 ![image](https://user-images.githubusercontent.com/2480569/159370801-5a04da71-c4f7-450a-8f6d-15a4423472a2.png)
 
