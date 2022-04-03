@@ -95,7 +95,7 @@ To **restart the device** hold the knob pressed until the device restarts.
   * TG6 (same structure as above)
   * TG7 (same structure as above)
   * TG8 (same structure as above)
-  * Reverb
+  * Reverb __(stereo plate reverb)__
     * Size
     * High damp
     * Low damp
