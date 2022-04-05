@@ -25,7 +25,7 @@ Turn the knob to select a voice.
 
 **To return to the menu "above", click the knob once.**
 
-You can always **return to the initial screen**, no matter where in the menu tree you are. To do so, hold the knob pressed until the menu returns to the initial screen:
+You can always **return to the initial screen**, no matter where in the menu tree you are.  To do so, triple-click (press the knob three times) and the menu returns to the initial screen:
 
 ![image](https://user-images.githubusercontent.com/2480569/161439882-99932f84-5abb-4a43-9fd5-87fb491f12a2.png)
 
