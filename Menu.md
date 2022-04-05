@@ -104,6 +104,8 @@ Double-click to open a submenu, single-click to close it.
     * Low pass _(output/master lowpass filter, useful for darkening the reverb sound)_
     * Diffusion _(lower settings will make the reverb tail more "echoey", optimal value 0.65)_
     * Send _(?)_
+* Save
+  * Performance _(Saves the performance configuration to `performance.ini`, comments in an existing file will be overwritten)_
 
 ## Notes
 
