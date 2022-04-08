@@ -1,0 +1,2 @@
+* CHOWNING, J., & BRISTOW, D. (1986). FM theory & applications: by musicians for musicians. Tokyo, Yamaha Music Foundation. [ISBN 473247128](https://www.worldcat.org/title/fm-theory-applications-by-musicians-for-musicians/oclc/473247128)
+* [AfterTouch Magazine](http://yates.ca/dx7/AfterTouch-Magazine/)
