@@ -76,14 +76,14 @@ Double-click to open a submenu, single-click to close it.
       * **OP4** (as _OP1_ above)
       * **OP5** (as _OP1_ above)
       * **OP6** (as _OP1_ above)
-      * **P EG Rate 1**
-      * **P EG Rate 2**
-      * **P EG Rate 3**
-      * **P EG Rate 4**
-      * **P EG Level 1**
-      * **P EG Level 2**
-      * **P EG Level 3**
-      * **P EG Level 4**
+      * **P EG Rate 1** The Pitch Envelope Generator (P EG) allows pitch to be changed over time. Each _P EG Rate_ determines how long it takes for the envelope to reach the corresponding _P EG Level_. Can be set from 0 (slowest) to 99 (fastest)
+      * **P EG Rate 2** (as _P EG Rate 1_ above)
+      * **P EG Rate 3** (as _P EG Rate 1_ above)
+      * **P EG Rate 4** (as _P EG Rate 1_ above)
+      * **P EG Level 1** Can be set from 0 (-4 octaves), 50 (standard pitch), to 99 (+4 octaves)
+      * **P EG Level 2** (as _P EG Level 1_ above)
+      * **P EG Level 3** (as _P EG Level 1_ above)
+      * **P EG Level 4** (as _P EG Level 1_ above)
       * **Algorithm** Determines the layout in which the Operators are aligned, i.e., which ones are used as carriers (directly audible) modulators (changing the sound of the carriers)
       * **Feedback** One Operator in each algorithm is the Feedback Operator, which has its output routed back into its input. The amount of feedback determines the harmonics. Can be set from 0 (no feedback) to 7 (most feedback; noisy sound)
       * **Osc Key Sync** When set to _On_, all oscillators begin to oscillate from the same 0 degrees phase angle. When set to _Off_, the phase angle at which an operator starts is taken from the previous note. For example, in polyphonic mode, the maximum simultaneous output is 16 notes. When a 17th key is pressed, the first note smoothly transitions to the 17th note
@@ -102,7 +102,7 @@ Double-click to open a submenu, single-click to close it.
   * **TG6** (same structure as _TG1_ above)
   * **TG7** (same structure as _TG1_ above)
   * **TG8** (same structure as _TG1_ above)
-* **Effects** NOTE: This functionality is not part of the DX7/TX816 series of instruments.
+* **Effects** NOTE: This functionality is not part of the DX7/TX816 series of instruments
   * **Compress**
   * **Reverb** _([stereo plate reverb](https://github.com/probonopd/MiniDexed/blob/3b51ed8477f5381632c6afe973b6b21c1190d519/src/effect_platervbstereo.h#L36-L40))_
     * **Enable**
