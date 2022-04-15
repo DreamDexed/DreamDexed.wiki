@@ -76,25 +76,25 @@ Double-click to open a submenu, single-click to close it.
       * **OP4** (as _OP1_ above)
       * **OP5** (as _OP1_ above)
       * **OP6** (as _OP1_ above)
-      * P EG Rate 1
-      * P EG Rate 2
-      * P EG Rate 3
-      * P EG Rate 4
-      * P EG Level 1
-      * P EG Level 2
-      * P EG Level 3
-      * P EG Level 4
-      * Algorithm
-      * Feedback
-      * Osc Key Sync
-      * LFO Speed
-      * LFO Delay
-      * LFO PMD
-      * LFO AMD
-      * LFO Sync
-      * LFO Wave
-      * P Mod Sens.
-      * Transpose
+      * **P EG Rate 1**
+      * **P EG Rate 2**
+      * **P EG Rate 3**
+      * **P EG Rate 4**
+      * **P EG Level 1**
+      * **P EG Level 2**
+      * **P EG Level 3**
+      * **P EG Level 4**
+      * **Algorithm** Determines the layout in which the Operators are aligned, i.e., which ones are used as carriers (directly audible) modulators (changing the sound of the carriers)
+      * **Feedback** One Operator in each algorithm is the Feedback Operator, which has its output routed back into its input. The amount of feedback determines the harmonics. Can be set from 0 (no feedback) to 7 (most feedback; noisy sound)
+      * **Osc Key Sync** When set to _On_, all oscillators begin to oscillate from the same 0 degrees phase angle. When set to _Off_, the phase angle at which an operator starts is taken from the previous note. For example, in polyphonic mode, the maximum simultaneous output is 16 notes. When a 17th key is pressed, the first note smoothly transitions to the 17th note
+      * **LFO Speed** The Low Frequency Oscillator (LFO) can be used to apply vibrato, tremolo or "wow" effects. Can be set from 0 (slowest) to 99 (fastest)
+      * **LFO Delay** Introduces a delay between the time at which a key is pressed and the time at which the Low Frequency Oscillator (LFO) modulation begins. Can be set from 0 (no delay, modulation begins instantly) and 99 (longest delay) 
+      * **LFO PMD** Pitch Modulation Depth. Determines how much depth is applied to pitch by the Low Frequency Oscillator (LFO). Can be set from 0 (no pitch modulation) to 99 (maximum modulation)
+      * **LFO AMD** Amplitude Modulation Depth. Determines how much depth is applied to amplitude by the Low Frequency Oscillator (LFO). Can be used to apply tremolo effects independently from controller settings. Can be set from 0 (no amplitude modulation) to 99 (maximum modulation)
+      * **LFO Sync** When set to _On_, the Low Frequency Oscillator (LFO) modulation starts at the same point in the waveform when a key is pressed. When set to _Off_, LFO modulation starts at a random point in the LFO waveform
+      * **LFO Wave** Determines which of six waveforms is used for the Low Frequency Oscillator (LFO). Can be set to _Triangle_, _Saw down_, _Saw up_, _Square_, _Sine_, _Sample/Hold_
+      * **P Mod Sens.**
+      * **Transpose**
   * TG2 (same structure as above)
   * TG3 (same structure as above)
   * TG4 (same structure as above)
