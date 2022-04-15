@@ -64,8 +64,8 @@ Double-click to open a submenu, single-click to close it.
         * L Key Scale
         * R Key Scale
         * Rate Scaling
-        * A Mod Sens.
-        * **K Vel. Sens.** Key Velocity Sensitivity, determines how key velocity (how soft or hard keys are pressed) affects the sound. If the current Operator is used as a carrier, this results in amplitude changes; if the current Operator is used as a modulator, this results in timbre changes.  Can be set from 0 (no touch response) to 7 (maximum response)
+        * **A Mod Sens.** Amplitude Modulation Sensitivity, determines how strongly the modulation wheel affects the sound. If the current Operator is used as a carrier, this results in amplitude changes; if the current Operator is used as a modulator, this results in timbre changes. Can be set from 0 (no response to modulation wheel) to 3 (maximum response) [to be verified]
+        * **K Vel. Sens.** Key Velocity Sensitivity, determines how key velocity (how soft or hard keys are pressed) affects the sound. If the current Operator is used as a carrier, this results in amplitude changes; if the current Operator is used as a modulator, this results in timbre changes. Can be set from 0 (no touch response) to 7 (maximum response)
         * **Output Level** Controls the overall level of the Envelope Generator (EG). Can be set between 0 and 99. If an operator is not needed to produce the desired tone, its output level can be set to 0 to make it silent
         * **Osc Mode** Determines the behavior of _Freq Coarse_ and _Freq Fine_. Can be set to _Ratio_ or to to _Fixed_
         * **Freq Coarse** If _Osc Mode_ is set to _Ratio_, the frequency ratio can be set from one half (0.5 times) to 32 times, default is 1. If _Osc Mode_ is set to _Fixed_, one of the following frequencies can be selected: 1, 10, 100, and 1000 Hz
