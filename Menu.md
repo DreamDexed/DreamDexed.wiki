@@ -58,12 +58,12 @@ Double-click to open a submenu, single-click to close it.
         * **EG Level 2** (as *EG Level 1* above)
         * **EG Level 3** (as *EG Level 1* above)
         * **EG Level 4** Normally set to 0. In this case, **EG Level 1** should be greater than 50 to ensure proper operation of the Envelope Generator
-        * Break Point
-        * L Key Depth
-        * R Key Depth
-        * L Key Scale
-        * R Key Scale
-        * Rate Scaling
+        * **Break Point** Keyboard Level Scaling allows to raise or lower the Envelope Generator (EG) levels for keys to the left and right of any key specified as the *Break Point* key. Can be set from A1 to C8
+        * **L Key Depth** Varies the depth of the curve left from the *Break Point* key. Can be set from 0 (flat curve with no variation) to 99 (maximum scaling depth)
+        * **R Key Depth** (as **L Key Depth** but for the curve right from the *Break Point* key)
+        * **L Key Scale** 
+        * **R Key Scale**
+        * **Rate Scaling** The Envelope Generator (EG) can be set for a long bass decay and short treble decay, like in an acoustic piano. Can be set from 0 to 7.
         * **A Mod Sens.** Amplitude Modulation Sensitivity, determines how strongly the modulation wheel affects the sound. If the current Operator is used as a carrier, this results in amplitude changes; if the current Operator is used as a modulator, this results in timbre changes. Can be set from 0 (no response to modulation wheel) to 3 (maximum response) [to be verified]
         * **K Vel. Sens.** Key Velocity Sensitivity, determines how key velocity (how soft or hard keys are pressed) affects the sound. If the current Operator is used as a carrier, this results in amplitude changes; if the current Operator is used as a modulator, this results in timbre changes. Can be set from 0 (no touch response) to 7 (maximum response)
         * **Output Level** Controls the overall level of the Envelope Generator (EG). Can be set between 0 and 99. If an operator is not needed to produce the desired tone, its output level can be set to 0 to make it silent
