@@ -50,10 +50,10 @@ Double-click to open a submenu, single-click to close it.
     * Channel
     * Edit Voice
       * OP1
-        * EG Rate 1
-        * EG Rate 2
-        * EG Rate 3
-        * EG Rate 4
+        * **EG Rate 1** The Envelope Generator ("EG") determines how a tone changes over time. If the Operator is used as a carrier, this results in amplitude changes over time; if the Operator is used as a modulator, this results in timbre changes over time. Each _EG Rate_ determines how long it takes for the envelope to reach the corresponding _EG Level_. Can be set from 0 (slowest) to 99 (fastest)
+        * **EG Rate 2**
+        * **EG Rate 3**
+        * **EG Rate 4**
         * EG Level 1
         * EG Level 2
         * EG Level 3
