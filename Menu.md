@@ -67,7 +67,7 @@ Double-click to open a submenu, single-click to close it.
         * A Mod Sens.
         * K Vel. Sens.
         * Output Level
-        * **Osc Mode** Determines the behavior of _Freq Coarse_ and _Freq Fine_
+        * **Osc Mode** Determines the behavior of _Freq Coarse_ and _Freq Fine_. Can be set to _Ratio_ or to to _Fixed_
         * **Freq Coarse** If _Osc Mode_ is set to _Ratio_, the frequency ratio can be set from one half (0.5 times) to 32 times, default is 1. If _Osc Mode_ is set to _Fixed_, one of the following frequencies can be selected: 1, 10, 100, and 1000 Hz
         * **Freq Fine** If _Osc Mode_ is set to _Ratio_, the frequency set by _Freq Coarse_ can be adjusted from 1 to 1.99 times. If _Osc Mode_ is set to _Fixed_, the frequency set by _Freq Coarse_ can be adjusted from 1 to 9.772 times
         * **Osc Detune** Detunes the frequency set by _Freq Coarse_ and _Freq Fine_ over a range of -7 to +7
