@@ -4,7 +4,7 @@ The headphone jack on the Raspberry Pi is known to produce very low quality, noi
 
 ## i2c DAC
 
-The [GY PCM5102 DAC module](https://github.com/dwhinham/mt32-pi/wiki/GY-PCM5102-DAC-module) and the [https://github.com/dwhinham/mt32-pi/wiki/CJMCU-5102-DAC-module](CJMCU 5102 DAC module) seem to be reasonably priced i2c DAC modules.
+The [GY PCM5102 DAC module](https://github.com/dwhinham/mt32-pi/wiki/GY-PCM5102-DAC-module) and the [CJMCU 5102 DAC module](https://github.com/dwhinham/mt32-pi/wiki/CJMCU-5102-DAC-module) seem to be reasonably priced i2c DAC modules.
 
 ## HDMI to audio
 
