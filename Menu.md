@@ -64,7 +64,7 @@ Double-click to open a submenu, single-click to close it.
         * **L Key Scale** 
         * **R Key Scale**
         * **Rate Scaling** The Envelope Generator (EG) can be set for a long bass decay and short treble decay, like in an acoustic piano. Can be set from 0 to 7.
-        * **A Mod Sens.** Amplitude Modulation Sensitivity, determines how strongly the modulation wheel affects the sound. If the current Operator is used as a carrier, this results in amplitude changes; if the current Operator is used as a modulator, this results in timbre changes. Can be set from 0 (no response to modulation wheel) to 3 (maximum response) [to be verified]
+        * **A Mod Sens.** Amplitude Modulation Sensitivity, determines how strongly the modulation wheel affects the sound. If the current Operator is used as a carrier, this results in amplitude changes (tremolo effects); if the current Operator is used as a modulator, this results in timbre changes ("wow" effects). Can be set from 0 (no response to modulation wheel) to 3 (maximum response)
         * **K Vel. Sens.** Key Velocity Sensitivity, determines how key velocity (how soft or hard keys are pressed) affects the sound. If the current Operator is used as a carrier, this results in amplitude changes; if the current Operator is used as a modulator, this results in timbre changes. Can be set from 0 (no touch response) to 7 (maximum response)
         * **Output Level** Controls the overall level of the Envelope Generator (EG). Can be set between 0 and 99. If an operator is not needed to produce the desired tone, its output level can be set to 0 to make it silent
         * **Osc Mode** Determines the behavior of _Freq Coarse_ and _Freq Fine_. Can be set to _Ratio_ or to to _Fixed_
@@ -93,27 +93,27 @@ Double-click to open a submenu, single-click to close it.
       * **LFO AMD** Amplitude Modulation Depth. Determines how much depth is applied to amplitude by the Low Frequency Oscillator (LFO). Can be used to apply tremolo effects independently from controller settings. Can be set from 0 (no amplitude modulation) to 99 (maximum modulation)
       * **LFO Sync** When set to _On_, the Low Frequency Oscillator (LFO) modulation starts at the same point in the waveform when a key is pressed. When set to _Off_, LFO modulation starts at a random point in the LFO waveform
       * **LFO Wave** Determines which of six waveforms is used for the Low Frequency Oscillator (LFO). Can be set to _Triangle_, _Saw down_, _Saw up_, _Square_, _Sine_, _Sample/Hold_
-      * **P Mod Sens.**
-      * **Transpose**
-  * TG2 (same structure as above)
-  * TG3 (same structure as above)
-  * TG4 (same structure as above)
-  * TG5 (same structure as above)
-  * TG6 (same structure as above)
-  * TG7 (same structure as above)
-  * TG8 (same structure as above)
-* Effects
-  * Compress
-  * Reverb _([stereo plate reverb](https://github.com/probonopd/MiniDexed/blob/3b51ed8477f5381632c6afe973b6b21c1190d519/src/effect_platervbstereo.h#L36-L40))_
-    * Enable
-    * Size _(reverb time)_
-    * High damp _(high frequency loss in the reverb tail)_
-    * Low damp _(low frequency loss in the reverb tail)_
-    * Low pass _(output/master lowpass filter, useful for darkening the reverb sound)_
-    * Diffusion _(lower settings will make the reverb tail more "echoey", optimal value 0.65)_
-    * Level
-* Save
-  * Performance _(Saves the performance configuration to `performance.ini`, comments in an existing file will be overwritten)_
+      * **P Mod Sens.** Pitch Modulation Sensitivity, determines how strongly the modulation wheel affects the sound. This results in pitch changes (vibrato effects). Can be set from 0 (no response to modulation wheel) to 7 (maximum response)
+      * **Transpose** Transposes pitch. Can be set from -2 to +2 octaves in semitone steps with C3 as the default
+  * **TG2** (same structure as _TG1_ above)
+  * **TG3** (same structure as _TG1_ above)
+  * **TG4** (same structure as _TG1_ above)
+  * **TG5** (same structure as _TG1_ above)
+  * **TG6** (same structure as _TG1_ above)
+  * **TG7** (same structure as _TG1_ above)
+  * **TG8** (same structure as _TG1_ above)
+* **Effects** NOTE: This functionality is not part of the DX7/TX816 series of instruments.
+  * **Compress**
+  * **Reverb** _([stereo plate reverb](https://github.com/probonopd/MiniDexed/blob/3b51ed8477f5381632c6afe973b6b21c1190d519/src/effect_platervbstereo.h#L36-L40))_
+    * **Enable**
+    * **Size** Sets reverb time
+    * **High damp** Sets the high frequency loss in the reverb tail
+    * **Low damp** Sets the low frequency loss in the reverb tail
+    * **Low pass** Sets the output/master lowpass filter, useful for darkening the reverb sound
+    * **Diffusion** Lower settings will make the reverb tail more "echoey", optimal value 0.65
+    * **Level** Sets the amount of reverb applied overall
+* **Save**
+  * **Performance** Saves the performance configuration to `performance.ini`, comments in an existing file will be overwritten
 
 ## Notes
 
