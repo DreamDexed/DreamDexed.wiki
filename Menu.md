@@ -54,10 +54,10 @@ Double-click to open a submenu, single-click to close it.
         * **EG Rate 2**
         * **EG Rate 3**
         * **EG Rate 4**
-        * EG Level 1
-        * EG Level 2
-        * EG Level 3
-        * EG Level 4
+        * **EG Level 1** Can be set from 0 (no output) to 99 (maximum level)
+        * **EG Level 2**
+        * **EG Level 3**
+        * **EG Level 4** Normally set to 0. In this case, **EG Level 1** should be greater than 50 to ensure proper operation of the Envelope Generator
         * Break Point
         * L Key Depth
         * R Key Depth
