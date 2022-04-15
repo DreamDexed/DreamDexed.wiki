@@ -41,6 +41,7 @@ Double-click to open a submenu, single-click to close it.
     * Bank
     * Volume
     * Pan
+    * Reverb-Send _(the amount of reverb that gets applied to this TG if reverb is enabled under Effects)_
     * Detune
     * Channel
     * Edit Voice
@@ -97,13 +98,16 @@ Double-click to open a submenu, single-click to close it.
   * TG6 (same structure as above)
   * TG7 (same structure as above)
   * TG8 (same structure as above)
+* Effects
+  * Compress
   * Reverb _([stereo plate reverb](https://github.com/probonopd/MiniDexed/blob/3b51ed8477f5381632c6afe973b6b21c1190d519/src/effect_platervbstereo.h#L36-L40))_
+    * Enable
     * Size _(reverb time)_
     * High damp _(high frequency loss in the reverb tail)_
     * Low damp _(low frequency loss in the reverb tail)_
     * Low pass _(output/master lowpass filter, useful for darkening the reverb sound)_
     * Diffusion _(lower settings will make the reverb tail more "echoey", optimal value 0.65)_
-    * Send _(?)_
+    * Level
 * Save
   * Performance _(Saves the performance configuration to `performance.ini`, comments in an existing file will be overwritten)_
 
