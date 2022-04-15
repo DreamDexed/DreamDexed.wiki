@@ -31,6 +31,10 @@ You can always **return to the initial screen**, no matter where in the menu tre
 
 To **restart the device** hold the knob pressed until the device restarts.
 
+## Shortcuts
+
+Keep the knob pressed while rotating it to go from TG1...8 or from OP1...6 while TGx or OPx is displayed. This allows you to quickly edit the same parameter for multiple tone generators and operators.
+
 ## Menu tree
 
 Double-click to open a submenu, single-click to close it.
