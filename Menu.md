@@ -51,12 +51,12 @@ Double-click to open a submenu, single-click to close it.
     * Edit Voice
       * OP1
         * **EG Rate 1** The Envelope Generator ("EG") determines how a tone changes over time. If the Operator is used as a carrier, this results in amplitude changes over time; if the Operator is used as a modulator, this results in timbre changes over time. Each _EG Rate_ determines how long it takes for the envelope to reach the corresponding _EG Level_. Can be set from 0 (slowest) to 99 (fastest)
-        * **EG Rate 2**
-        * **EG Rate 3**
-        * **EG Rate 4**
+        * **EG Rate 2** (as *EG Rate 1* above)
+        * **EG Rate 3** (as *EG Rate 1* above)
+        * **EG Rate 4** (as *EG Rate 1* above)
         * **EG Level 1** Can be set from 0 (no output) to 99 (maximum level)
-        * **EG Level 2**
-        * **EG Level 3**
+        * **EG Level 2** (as *EG Level 1* above)
+        * **EG Level 3** (as *EG Level 1* above)
         * **EG Level 4** Normally set to 0. In this case, **EG Level 1** should be greater than 50 to ensure proper operation of the Envelope Generator
         * Break Point
         * L Key Depth
@@ -71,11 +71,11 @@ Double-click to open a submenu, single-click to close it.
         * **Freq Coarse** If _Osc Mode_ is set to _Ratio_, the frequency ratio can be set from one half (0.5 times) to 32 times, default is 1. If _Osc Mode_ is set to _Fixed_, one of the following frequencies can be selected: 1, 10, 100, and 1000 Hz
         * **Freq Fine** If _Osc Mode_ is set to _Ratio_, the frequency set by _Freq Coarse_ can be adjusted from 1 to 1.99 times. If _Osc Mode_ is set to _Fixed_, the frequency set by _Freq Coarse_ can be adjusted from 1 to 9.772 times
         * **Osc Detune** Detunes the frequency set by _Freq Coarse_ and _Freq Fine_ over a range of -7 to +7
-      * OP2 (same structure as above)
-      * OP3 (same structure as above)
-      * OP4 (same structure as above)
-      * OP5 (same structure as above)
-      * OP6 (same structure as above)
+      * OP2 (as _OP1_ above)
+      * OP3 (as _OP1_ above)
+      * OP4 (as _OP1_ above)
+      * OP5 (as _OP1_ above)
+      * OP6 (as _OP1_ above)
       * P EG Rate 1
       * P EG Rate 2
       * P EG Rate 3
