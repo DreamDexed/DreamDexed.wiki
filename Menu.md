@@ -39,16 +39,16 @@ Keep the knob pressed while rotating it to go from TG1...8 or from OP1...6 while
 
 Double-click to open a submenu, single-click to close it.
 
-* MiniDexed
-  * TG1
-    * Voice
-    * Bank
-    * Volume
-    * Pan
-    * Reverb-Send _(the amount of reverb that gets applied to this TG if reverb is enabled under Effects)_
-    * Detune
-    * Channel
-    * Edit Voice
+* **MiniDexed**
+  * **TG1** Tone Generator 1
+    * **Voice** Selects a voice from the curently selected _Bank_
+    * **Bank** Selects a bank of 32 voices (loaded from a `.syx` file each)
+    * **Volume** Level Can be set graphically from 0 bars (silent) to 14 bars (loudest)
+    * **Pan** Stereo panning Can be set graphically from left to right
+    * **Reverb-Send** Sets the amount of reverb that gets applied to the selected Tone Generator (TG) if reverb is enabled under Effects
+    * **Detune** Adjusts the tuning of the selected Tone Generator (TG). This can be used to match the pitch with other instruments, or to enrich the sound by using this in conjunction with other slightly detuned Tone Generators. Can be set from -99 to 99
+    * **Channel** Specifies which MIDI receiving channel number the selected Tone Generator (TG) reacts on. Can be set from 1 to 16, Omni (react to all MIDI channels), or Off (react to no MIDI channels)
+    * **Edit Voice** Allows the parameters of the loaded voice to be edited
       * OP1
         * **EG Rate 1** The Envelope Generator (EG) determines how a tone changes over time. If the current Operator is used as a carrier, this results in amplitude changes over time; if the current Operator is used as a modulator, this results in timbre changes over time. Each _EG Rate_ determines how long it takes for the envelope to reach the corresponding _EG Level_. Can be set from 0 (slowest) to 99 (fastest)
         * **EG Rate 2** (as *EG Rate 1* above)
