@@ -8,6 +8,11 @@
 
 * https://yamahablackboxes.com/
 
+## Videos
+
+* [Yamaha TX816 audio demo [June 1985]](https://www.youtube.com/watch?v=rEBbke_ls7E)
+* [Espen Kraft: FM Monster Duel! Yamaha TX816 vs TX802](https://www.youtube.com/watch?v=TutoLkJ_bks)
+
 ## Listening Examples
 
 * [Yamaha DX7 Playlist on Deezer](https://deezer.page.link/BGnDz1vLfUjVEKdy7)
