@@ -21,3 +21,22 @@ f	float, double
 b	bool, boolean
 p	Pointer to a simple or complex type
 ```
+
+# Updating Synth_Dexed git submodule
+
+From time to time, developers need to update a git submodule, such as `Synth_Dexed`.
+This example shows how to do this on a Pull Request:
+
+```
+git clone https://github.com/probonopd/MiniDexed
+git pull origin pull/93/head # PR #93
+cd MiniDexed
+git submodule update --init --recursive
+cd Synth_Dexed
+git fetch
+git checkout abcdef      # some hash
+cd ..
+git add Synth_Dexed
+git commit -m "Submodule updated"
+git push
+```
