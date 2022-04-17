@@ -25,19 +25,18 @@ p	Pointer to a simple or complex type
 # Updating Synth_Dexed git submodule
 
 From time to time, developers need to update a git submodule, such as `Synth_Dexed`.
-This example shows how to do this on a Pull Request:
+If the submodule should be updated on an incoming pull request, then one actually needs to do the change in the respository and on the branch from which the pull request originates (example: a pull request came from `https://github.com/rsta2/MiniDexed/`, branch `enable-filter` and we want to update the `Synth_Dexed` git submodule to `c58ac7c`):
 
 ```
-git clone https://github.com/probonopd/MiniDexed
-git pull origin pull/93/head             # PR #93
-git checkout FETCH_HEAD
+git clone https://github.com/rsta2/MiniDexed/
 cd MiniDexed
+git checkout enable-filter
 git submodule update --init --recursive
 cd Synth_Dexed
 git fetch
-git checkout abcdef                      # some hash
+git checkout c58ac7c
 cd ..
 git add Synth_Dexed
 git commit -m "Submodule updated"
-git push
+git push origin enable-filter
 ```
