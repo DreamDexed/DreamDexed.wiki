@@ -4,6 +4,10 @@
 * MASSEY, H. (1986). The complete DX7. New York, Amsco Publications. [ISBN 0825610710](https://www.worldcat.org/title/complete-dx7/oclc/869043541), [archive.org](https://archive.org/details/thecompletedx7)
 * Official Yamaha User Group magazine from the 80s: [AfterTouch Magazine](http://yates.ca/dx7/AfterTouch-Magazine/)
 
+## Podcasts
+
+* [BTS050: Howard Massey Chat](https://yamahasynth.com/learn/behind-the-synth/behind-the-synth-howard-massey-chat): Interview with the author of "The complete DX7"
+
 ## Websites
 
 * https://yamahablackboxes.com/
