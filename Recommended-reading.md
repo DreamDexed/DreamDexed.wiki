@@ -16,3 +16,7 @@
 ## Listening Examples
 
 * [Yamaha DX7 Playlist on Deezer](https://deezer.page.link/BGnDz1vLfUjVEKdy7)
+
+## Voice libraries
+
+* http://dxsysex.com/
