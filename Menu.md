@@ -50,6 +50,11 @@ Double-click to open a submenu, single-click to close it.
     * **Channel** Specifies which MIDI receiving channel number the selected Tone Generator (TG) reacts on. Can be set from 1 to 16, Omni (react to all MIDI channels), or Off (react to no MIDI channels)
     * **Edit Voice** Allows the parameters of the loaded voice to be edited
       * **OP1** Contains parameters for Operator 1
+        * **Output Level** Controls the overall level of the Envelope Generator (EG). Can be set between 0 and 99. If an operator is not needed to produce the desired tone, its output level can be set to 0 to make it silent
+        * **Freq Coarse** If _Osc Mode_ is set to _Ratio_, the frequency ratio can be set from one half (0.5 times) to 32 times, default is 1. If _Osc Mode_ is set to _Fixed_, one of the following frequencies can be selected: 1, 10, 100, and 1000 Hz
+        * **Freq Fine** If _Osc Mode_ is set to _Ratio_, the frequency set by _Freq Coarse_ can be adjusted from 1 to 1.99 times. If _Osc Mode_ is set to _Fixed_, the frequency set by _Freq Coarse_ can be adjusted from 1 to 9.772 times
+        * **Osc Detune** Detunes the frequency set by _Freq Coarse_ and _Freq Fine_ over a range of -7 to +7
+        * **Osc Mode** Determines the behavior of _Freq Coarse_ and _Freq Fine_. Can be set to _Ratio_ or to to _Fixed_
         * **EG Rate 1** The Envelope Generator (EG) determines how a tone changes over time. If the current Operator is used as a carrier, this results in amplitude changes over time; if the current Operator is used as a modulator, this results in timbre changes over time. Each _EG Rate_ determines how long it takes for the envelope to reach the corresponding _EG Level_. Can be set from 0 (slowest) to 99 (fastest)
         * **EG Rate 2** (as *EG Rate 1* above)
         * **EG Rate 3** (as *EG Rate 1* above)
@@ -66,16 +71,13 @@ Double-click to open a submenu, single-click to close it.
         * **Rate Scaling** The Envelope Generator (EG) can be set for a long bass decay and short treble decay, like in an acoustic piano. Can be set from 0 to 7.
         * **A Mod Sens.** Amplitude Modulation Sensitivity, determines how strongly the modulation wheel affects the sound. If the current Operator is used as a carrier, this results in amplitude changes (tremolo effects); if the current Operator is used as a modulator, this results in timbre changes ("wow" effects). Can be set from 0 (no response to modulation wheel) to 3 (maximum response)
         * **K Vel. Sens.** Key Velocity Sensitivity, determines how key velocity (how soft or hard keys are pressed) affects the sound. If the current Operator is used as a carrier, this results in amplitude changes; if the current Operator is used as a modulator, this results in timbre changes. Can be set from 0 (no touch response) to 7 (maximum response)
-        * **Output Level** Controls the overall level of the Envelope Generator (EG). Can be set between 0 and 99. If an operator is not needed to produce the desired tone, its output level can be set to 0 to make it silent
-        * **Osc Mode** Determines the behavior of _Freq Coarse_ and _Freq Fine_. Can be set to _Ratio_ or to to _Fixed_
-        * **Freq Coarse** If _Osc Mode_ is set to _Ratio_, the frequency ratio can be set from one half (0.5 times) to 32 times, default is 1. If _Osc Mode_ is set to _Fixed_, one of the following frequencies can be selected: 1, 10, 100, and 1000 Hz
-        * **Freq Fine** If _Osc Mode_ is set to _Ratio_, the frequency set by _Freq Coarse_ can be adjusted from 1 to 1.99 times. If _Osc Mode_ is set to _Fixed_, the frequency set by _Freq Coarse_ can be adjusted from 1 to 9.772 times
-        * **Osc Detune** Detunes the frequency set by _Freq Coarse_ and _Freq Fine_ over a range of -7 to +7
       * **OP2** (as _OP1_ above)
       * **OP3** (as _OP1_ above)
       * **OP4** (as _OP1_ above)
       * **OP5** (as _OP1_ above)
       * **OP6** (as _OP1_ above)
+      * **Algorithm** Determines the layout in which the Operators are aligned, i.e., which ones are used as carriers (directly audible) modulators (changing the sound of the carriers)
+      * **Feedback** One Operator in each algorithm is the Feedback Operator, which has its output routed back into its input. The amount of feedback determines the harmonics. Can be set from 0 (no feedback) to 7 (most feedback; noisy sound)
       * **P EG Rate 1** The Pitch Envelope Generator (P EG) allows pitch to be changed over time. Each _P EG Rate_ determines how long it takes for the envelope to reach the corresponding _P EG Level_. Can be set from 0 (slowest) to 99 (fastest)
       * **P EG Rate 2** (as _P EG Rate 1_ above)
       * **P EG Rate 3** (as _P EG Rate 1_ above)
@@ -84,8 +86,6 @@ Double-click to open a submenu, single-click to close it.
       * **P EG Level 2** (as _P EG Level 1_ above)
       * **P EG Level 3** (as _P EG Level 1_ above)
       * **P EG Level 4** (as _P EG Level 1_ above)
-      * **Algorithm** Determines the layout in which the Operators are aligned, i.e., which ones are used as carriers (directly audible) modulators (changing the sound of the carriers)
-      * **Feedback** One Operator in each algorithm is the Feedback Operator, which has its output routed back into its input. The amount of feedback determines the harmonics. Can be set from 0 (no feedback) to 7 (most feedback; noisy sound)
       * **Osc Key Sync** When set to _On_, all oscillators begin to oscillate from the same 0 degrees phase angle. When set to _Off_, the phase angle at which an operator starts is taken from the previous note. For example, in polyphonic mode, the maximum simultaneous output is 16 notes. When a 17th key is pressed, the first note smoothly transitions to the 17th note
       * **LFO Speed** The Low Frequency Oscillator (LFO) can be used to apply vibrato, tremolo or "wow" effects. Can be set from 0 (slowest) to 99 (fastest)
       * **LFO Delay** Introduces a delay between the time at which a key is pressed and the time at which the Low Frequency Oscillator (LFO) modulation begins. Can be set from 0 (no delay, modulation begins instantly) and 99 (longest delay) 
