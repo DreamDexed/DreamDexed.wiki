@@ -19,4 +19,4 @@
 
 ## Voice libraries
 
-* http://dxsysex.com/
+* http://dxsysex.com/ "Sound Patches for Yamaha DX7 and Emulations"
