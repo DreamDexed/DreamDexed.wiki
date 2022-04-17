@@ -47,6 +47,8 @@ Double-click to open a submenu, single-click to close it.
     * **Pan** Stereo panning Can be set graphically from left to right
     * **Reverb-Send** Sets the amount of reverb that gets applied to the selected Tone Generator (TG) if reverb is enabled under Effects
     * **Detune** Adjusts the tuning of the selected Tone Generator (TG). This can be used to match the pitch with other instruments, or to enrich the sound by using this in conjunction with other slightly detuned Tone Generators. Can be set from -99 to 99
+    * **Cutoff** Lowpass filter setting that determines which frequencies get filtered out. Can be set from 0 (filters even the lowest frequencies) to 99 (no filtering, default) (NOTE: This functionality is not part of the DX7/TX816 series of instruments)
+    * **Resonance** Lowpass filter setting. Can be set from 0 (default) to 99 (NOTE: This functionality is not part of the DX7/TX816 series of instruments) [FIXME: Improve description]
     * **Channel** Specifies which MIDI receiving channel number the selected Tone Generator (TG) reacts on. Can be set from 1 to 16, Omni (react to all MIDI channels), or Off (react to no MIDI channels)
     * **Edit Voice** Allows the parameters of the loaded voice to be edited
       * **OP1** Contains parameters for Operator 1
