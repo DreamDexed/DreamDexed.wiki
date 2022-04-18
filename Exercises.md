@@ -37,33 +37,18 @@ This is how you operate it:
 * Double-click to open a submenu
 * Click once to leave a submenu
 
-Once you have learned the basic menu navigation, we can use the following notation to describe how to nagigate anywhere in the menu structure:
-
-MiniDexed -> TG1 -> Voice
+Once you have learned the basic menu navigation, we can use the following notation to describe how to navigate anywhere in the menu structure: __MiniDexed -> TG1 -> Voice__
 
 This means that on the MiniDexed start screen (which you see when switching on MiniDexed), you select __TG1__ (which is selected by default), then double-click to open it, then select __Voice__ (which is the default), then double-click to open it.
 
-If you are asked to go to another menu item in the same submenu, e.g., 
+If you are asked to open another menu item in the same submenu, e.g., __MiniDexed -> TG1 -> Detune__ then you click once to to go out of __Voice__ where you were before, then rotate the knob to select __Detune__, then double-click to open it.
 
-MiniDexed -> TG1 -> Detune
-
-then you click once to to go out of __Voice__ where you were before, then rotate the knob to select __Detune__, then double-click to open it.
-
-Note that clicking once brings you one layer back, e.g, from
-
-Open MiniDexed -> TG1 -> Voice
-
-to
-
-Open MiniDexed -> TG1
-
-from where you can select __Voice__ to go to
-
-Open MiniDexed -> TG1 -> Voice
+Note that clicking once brings you one layer back, e.g, from __Open MiniDexed -> TG1 -> Voice__ to __Open MiniDexed -> TG1__ 
+from where you can select __Voice__ and double-click to open __MiniDexed -> TG1 -> Voice__.
 
 ### Exercise 1: Playing a voice
 
-1. Open MiniDexed -> TG1 -> Voice  (this is the parameter you are editing)
+1. Open __MiniDexed -> TG1 -> Voice__ (this is the parameter you are editing)
 1. Rotate the knob to select one of the voices
 1. Observe that the display shows the number and the name of the sound you have selected
 1. Play notes on the keyboard. You hear the sound of the selected voice
@@ -81,7 +66,7 @@ Open MiniDexed -> TG1 -> Voice
 ### Exercise 4: Adjustig the tuning
 
 1. Select any random voice like in exercise 1
-1. Open MiniDexed -> TG1 -> Detune (this is the parameter you are editing)
+1. Open __MiniDexed -> TG1 -> Detune__ (this is the parameter you are editing)
 1. Turn the knob while you are playing a note on the keyboard and listen to the change in pitch. Then play a chord. Notice that the pitch of all notes changes the same amount
 1. Select a different voice like in exercise 1. Play notes on the keyboard. The pitch is changed in the same way, because changing the __Detune__ parameter is not voice-specific
 
@@ -89,7 +74,7 @@ Open MiniDexed -> TG1 -> Voice
 
 1. Select the __E.PIANO 1__ voice like in exercise 1
 1. Play a scale on the keyboard to confirm you hear an electric piano sound
-1. Open MiniDexed -> TG1 -> Edit Voice -> Transpose
+1. Open __MiniDexed -> TG1 -> Edit Voice -> Transpose__
 1. Note that the bottom line says _C3_
 1. Rotate the knob to the right to select _D3_
 1. Play the same scale on the keyboard again and NOTE that the whole sound is now one note higher, as it has been transposed by one full note
