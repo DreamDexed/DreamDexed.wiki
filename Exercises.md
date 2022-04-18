@@ -4,7 +4,7 @@
 
 The DX7 and other similar instruments have been percived as "difficult", and many musicians have used them mainly to play preconfigured voices that came on cartridges or, later, in `.syx` files. While you can do the same with MiniDexed, you really should learn how Frequency Modulation (FM) synthesis works in order to unlock the full potential of the instrument.
 
-This page is meant as a **supplement to the 1986 book "The Complete DX7" by Howard Massey** and explains how to do the exercises found in the book using MiniDexed.
+This page is meant as a **supplement to the 1986 book "The Complete DX7" by Howard Massey** and explains how to do the exercises found in the book using MiniDexed. We believe that this is covered by "Fair Use", as we are not replicating content from the book but merely explaining how MiniDexed can be used to produce comparable results.
 
 ## Prerequisites
 
