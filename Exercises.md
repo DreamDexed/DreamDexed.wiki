@@ -1,4 +1,4 @@
-This page is a work in progress. Any help appreciated.
+This page is a work in progress. Contributions are appreciated.
 
 ## Preface
 
