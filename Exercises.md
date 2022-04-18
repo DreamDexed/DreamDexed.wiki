@@ -49,7 +49,7 @@ MiniDexed -> TG1 -> Detune
 
 then you click once to to go out of __Voice__ where you were before, then rotate the knob to select __Detune__, then double-click to open it.
 
-Note that double-clicking brings you, e.g, from
+Note that clicking once brings you one layer back, e.g, from
 
 Open MiniDexed -> TG1 -> Voice
 
