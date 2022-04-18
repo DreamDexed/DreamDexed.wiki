@@ -8,15 +8,10 @@ This tutorial explains how to do the exercises found in the 1986 book "The Compl
 
 ## Prerequisites
 
-While for playing it is desirable to have multiple Tone Generator (TG) instances and sound effects, this is not desirable for learning how Frequency Modulation (FM) synthesis works. hence, all of the exercises use only one Tone Generator (TG) instance, which equals to one DX7 instrument. All exercises also assume no effects to be present, like on the DX7 instrument. To perform any of the exercises, prepare MiniDexed like this:
+While for playing it is desirable to have multiple Tone Generator (TG) instances and sound effects, this is not desirable for learning how Frequency Modulation (FM) synthesis works. Hence, all of the exercises use only one Tone Generator (TG) instance, which equals to one DX7 instrument. All exercises also assume no effects to be present, like on the DX7 instrument. To perform any of the exercises, prepare MiniDexed like this:
 
-:large_orange_diamond: TODO: Provide downloadable performance and voice files for this, so that new users don't have to do the initial setup themselves
-
-* Disable all effects (by setting them to Off)
-* Disable all TGs except TG1 (by setting Channel to Off)
-* Set panning to _center_ for TG1
-* Set Detune to _0_
-* Load a patch that contains _E.PIANO 1_ and _INIT_VOICE_ and a few other characteristic ones 
+* Rename `performance.ini` on the SD card so that it doesn't get loaded. This results in a default setup with only one Tone Generator (TG) instance and no effects being active
+* If you later want the default performance settings with multiple TG instances and effects, you can rename the file to `performance.ini` to enable it again.
 
 ## Conventions
 
@@ -84,7 +79,47 @@ from where you can select __Voice__ and double-click to open __MiniDexed -> TG1 
 
 ## Chapter 3: The Operator
 
-:large_orange_diamond: TODO: To be continued
+:large_orange_diamond: TODO: To be continued. The remainder of this page is a skeleton structure. Feel free to edit it and fill in the details.
+
+## Chapter 4: Voice Initialization
+
+Note that you can select `INIT VOICE` voices from any bank that has no sounds loaded from a `.syx` file into it.
+
+### Exercise 6: Loading INIT VOICE
+
+### Exercise 7: Changing the Algorithm
+
+### Exercise 8: Enabling and Disabling Operators
+
+Note that this functionality is currently not implemented in MiniDexed yet. For the time being, you need to set the __Output Level__ of an operator to _0_ instead of disabling it.
+
+## Chapter 5: The Carrier
+
+## Chapter 6: The Modulator
+
+## Chapter 7: Stacks and Feedback
+
+## Chapter 8: Saving
+
+Note that saving modified voices is not yet implemented in MiniDexed.
+
+## Chapter 9: Envelope Generators
+
+## Chapter 10: Low Frequency Oscillator
+
+## Chapter 11: EG and Keyboard Bias
+
+## Chapter 12: Keyboard Level Scaling
+
+## Chapter 13: Function Controls
+
+Note that this chapter does not apply to MiniDexed.
+
+## Chapter 14: MIDI
+
+Note that MiniDexed can receive MIDI over USB, over 3.3V Serial, over Mini-DIN MIDI attached to USB using a MIDI-to-USB adapter, and over a Mini-DIN MIDI port attached to 3.3V Serial using suitable circuitry involving an optocoupler.
+
+## Chapter 15: Advanced Techniques
 
 ## Chapter 16: Other Digital FM Instruments
 
