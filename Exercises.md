@@ -83,3 +83,11 @@ from where you can select __Voice__ and double-click to open __MiniDexed -> TG1 
 ## Chapter 3: The Operator
 
 :large_orange_diamond: TODO: To be continued
+
+## Chapter 16: Other Digital FM Instruments
+
+Howard Massey describes the TX616 like this:
+
+> Now this is a synthesizer! In this section, you'll have to forgive my unqualified ravings, because the T816 is the instrument I'd Most Live To Be Stranded On A Desert Island With.
+
+Guess what, MiniDexed (when running on Raspberry Pi 2 and above) gives you just that, the power of the TX816, and more, e.g., effects like reverb.
