@@ -159,11 +159,19 @@ Note that you can select `INIT VOICE` voices from any bank that has no sounds lo
 
 ## Chapter 8: Saving
 
-Note that saving modified voices is not yet implemented in MiniDexed. In the meantime, edit voices on a computer and save them as `.syx' files instead, e.g., using the Dexed software.
+:large_orange_diamond:  Note that saving modified voices is not implemented in MiniDexed yet. In the meantime, edit voices on a computer and save them as `.syx' files instead, e.g., using the Dexed software.
 
 ## Chapter 9: Envelope Generators
 
-### Exercise 43: Feedback
+### Exercise 43: Default Values
+
+### Exercise 44: Model EG
+
+### Exercise 45: Rate 1
+
+### Exercise 46: Rate 4
+
+### Exercise 47: Level 1
 
 ## Chapter 10: Low Frequency Oscillator
 
