@@ -77,7 +77,7 @@ from where you can select __Voice__ and double-click to open __MiniDexed -> TG1 
 1. Open __MiniDexed -> TG1 -> Edit Voice -> Transpose__
 1. Note that the bottom line says _C3_
 1. Rotate the knob to the right to select _D3_
-1. Play the same scale on the keyboard again and NOTE that the whole sound is now one note higher, as it has been transposed by one full note
+1. Play the same scale on the keyboard again and note that the whole sound is now one note higher, as it has been transposed by one full note
 1. Repeat: Rotate the knob to select another amount of transposition, then play the same scale on the keyboard again
 
 ## Chapter 3: The Operator
