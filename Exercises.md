@@ -53,6 +53,8 @@ from where you can select __Voice__ and double-click to open __MiniDexed -> TG1 
 
 ### Exercise 2: Does not apply
 
+This exercise does not apply to MiniDexed because there is no concept of built-in memory versus cartridges. All voices are stored on the SD card.
+
 ### Exercise 3: Editing a voice
 
 1. Select any random voice like in Exercise 1
@@ -83,27 +85,85 @@ from where you can select __Voice__ and double-click to open __MiniDexed -> TG1 
 
 ## Chapter 4: Voice Initialization
 
-Note that you can select `INIT VOICE` voices from any bank that has no sounds loaded from a `.syx` file into it.
-
 ### Exercise 6: Loading INIT VOICE
+
+Note that you can select `INIT VOICE` voices from any bank that has no sounds loaded from a `.syx` file into it.
 
 ### Exercise 7: Changing the Algorithm
 
 ### Exercise 8: Enabling and Disabling Operators
 
-Note that this functionality is currently not implemented in MiniDexed yet. For the time being, you need to set the __Output Level__ of an operator to _0_ instead of disabling it.
+:large_orange_diamond: Note that this functionality is currently not implemented in MiniDexed yet. For the time being, you need to set the __Output Level__ of an operator to _0_ instead of disabling it.
+
+### Exercise 9: Listening to Individual Operators
+
+### Exercise 10: Output Level
 
 ## Chapter 5: The Carrier
 
+### Exercise 11: Default Pitch
+
+### Exercise 12: Frequency Coarse
+
+### Exercise 13: Additive Synthesis
+
+### Exercise 14: Frequency Fine
+
+### Exercise 15: Beating Effects
+
+### Exercise 16: Detune
+
+### Exercise 17: Fixed Mode
+
+:large_orange_diamond: Note that the values for the parameters are not working in MiniDexed as expected yet ([details](https://github.com/probonopd/MiniDexed/issues/91))
+
 ## Chapter 6: The Modulator
+
+### Exercise 18: Making Sawtooth Waves
+
+### Exercise 19: Making Square Waves
+
+### Exercise 20: Making Pulse Waves
+
+### Exercise 21: Changing Pitch
+
+### Exercise 22: Complex Timbres
+
+### Exercise 23: Non-musical Timbres
+
+### Exercise 24: Detune in Systems
+
+### Exercise 25: Beating with Complex Timbres
+
+### Exercise 26: Detuning Algorithm 20
+
+### Exercise 27: Repetitive Pitch Change
+
+### Exercise 28: Dissonant Effects
+
+### Exercise 29: Animating Sounds
+
+### Exercise 30: Brightening E.PIANO 1
+
+### Exercise 31: Adding Chorusing
 
 ## Chapter 7: Stacks and Feedback
 
+### Exercise 32: Sawtooth Waves as Modulators
+
+### Exercise 33: Square Waves as Modulators
+
+### Exercise 34: Feedback
+
+### Exercise 34: White Noise
+
 ## Chapter 8: Saving
 
-Note that saving modified voices is not yet implemented in MiniDexed.
+Note that saving modified voices is not yet implemented in MiniDexed. In the meantime, edit voices on a computer and save them as `.syx' files instead, e.g., using the Dexed software.
 
 ## Chapter 9: Envelope Generators
+
+### Exercise 43: Feedback
 
 ## Chapter 10: Low Frequency Oscillator
 
