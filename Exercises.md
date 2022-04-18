@@ -39,7 +39,7 @@ This is how you operate it:
 
 Once you have learned the basic menu navigation, we can use the following notation to describe how to nagigate anywhere in the menu structure:
 
-Open MiniDexed -> TG1 -> Voice
+MiniDexed -> TG1 -> Voice
 
 This means that on the MiniDexed start screen (which you see when switching on MiniDexed), you select __TG1__ (which is selected by default), then double-click to open it, then select __Voice__ (which is the default), then double-click to open it.
 
