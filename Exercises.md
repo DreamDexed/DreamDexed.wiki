@@ -8,7 +8,7 @@ This tutorial explains how to do the exercises found in the book "The Complete D
 
 While for playing it is desirable to have multiple Tone Generator (TG) instances and sound effects, this is not desirable for learning how Frequency Modulation (FM) synthesis works. hence, all of the exercises use only one Tone Generator (TG) instance, which equals to one DX7 instrument. All exercises also assume no effects to be present, like on the DX7 instrument. To perform any of the exercises, prepare MiniDexed like this:
 
-:large_orange_diamond: __TODO:__ Provide downloadable performance and voice files for this, so that new users don't have to do the initial setup themselves
+:large_orange_diamond: TODO: Provide downloadable performance and voice files for this, so that new users don't have to do the initial setup themselves
 
 * Disable all effects (by setting them to Off)
 * Disable all TGs except TG1 (by setting Channel to Off)
