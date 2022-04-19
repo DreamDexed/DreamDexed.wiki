@@ -106,7 +106,7 @@ Note that you can select `INIT VOICE` voices from any bank that has no sounds in
 :large_orange_diamond: Note that this functionality is currently not implemented in MiniDexed yet. For the time being, you need to set the __Output Level__ of an operator to _0_ instead of disabling it.
 
 1. Open __MiniDexed -> TG1 -> Edit Voice -> OP1 -> Output Level__
-1. Turn the knob left until you have selected _0_. Operator 1 is now at level _0_ which has the same effect as being off.
+1. Turn the knob left until you have selected _0_. __Output Level__ of operator 1 is now at _0_ which has the same effect as being off.
 1. Turn the knob right until you have selected _99_ or whatever value it had before. Operator 1 is now back at its original value which has the same effect as being switched back on
 1. Repeat the steps above with for OP2,...6 to affect the other operators. You can use the following SHORTCUT to get there quickly: While the first line of the display still says `Output Level OP1`, press the knob and rotate it to the right while keeping it pressed until the display says `Output Level OP2`. Now release the knob. You can now change the value for Operator 2. Repeat for the other operators
 
@@ -128,7 +128,7 @@ Note that you can select `INIT VOICE` voices from any bank that has no sounds in
 1. Open ____MiniDexed -> TG1 -> Edit Voice -> OP1 -> Output Level____
 1. Notice that the value is _99_, which is the default value for Operator 1
 1. Play a few notes and listen to the volume
-1. Turn the knob left until you have selected _85_. Operator 1 is now at level _85_
+1. Turn the knob left until you have selected _85_. __Output Level__ of perator 1 is now at _85_
 1. Play a few notes and notice that the volume is lower than before
 1. While playing a note, turn the knob further left until you have selected _0_
 1. Play a few notes and note that the volume is lower than before
