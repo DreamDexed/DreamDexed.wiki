@@ -96,7 +96,7 @@ Note that you can select `INIT VOICE` voices from any bank that has no sounds in
 
 ### Exercise 7: Changing the Algorithm
 
-1. Select _INIT VOICE_ like in Exercise 6
+1. Load _INIT VOICE_ like in Exercise 6
 1. Open __MiniDexed -> TG1 -> Edit Voice -> Algorithm__
 1. Turn the knob left until you have selected algorithm _1_
 1. Play a note and keep the key pressed while you make further changes to the algorithm by turning the knob. The sound should not change pitch or timbre
@@ -108,19 +108,37 @@ Note that you can select `INIT VOICE` voices from any bank that has no sounds in
 1. Open __MiniDexed -> TG1 -> Edit Voice -> OP1 -> Output Level__
 1. Turn the knob left until you have selected _0_. Operator 1 is now at level _0_ which has the same effect as being off.
 1. Turn the knob right until you have selected _99_ or whatever value it had before. Operator 1 is now back at its original value which has the same effect as being switched back on
-1. Repeat the steps above with for TG2,...6 to affect the other operators. You can use the following SHORTCUT to get there quickly: While the first line of the display still says `Output Level OP1`, press the knob and rotate it to the right while keeping it pressed until the display says `Output Level OP2`. Now release the knob. You can now change the value for Operator 2. Repeat for the other operators
+1. Repeat the steps above with for OP2,...6 to affect the other operators. You can use the following SHORTCUT to get there quickly: While the first line of the display still says `Output Level OP1`, press the knob and rotate it to the right while keeping it pressed until the display says `Output Level OP2`. Now release the knob. You can now change the value for Operator 2. Repeat for the other operators
 
 ### Exercise 9: Listening to Individual Operators
 
-1. Select _INIT VOICE_ like in Exercise 6
+1. Load _INIT VOICE_ like in Exercise 6
 1. Open __MiniDexed -> TG1 -> Edit Voice -> OP1 -> Output Level__
-1. Verify that the value is _99_
+1. Verify that the value is _99_, which is the default value
 1. Play a few notes
 1. Turn the knob left until you have selected _0_
 1. Open __MiniDexed -> TG1 -> Edit Voice -> OP2 -> Output Level__. You can use the following SHORTCUT to get there quickly: While the first line of the display still says `Output Level OP1`, press the knob and rotate it to the right while keeping it pressed until the display says `Output Level OP2`. Now release the knob
 1. Turn the knob right until you have selected _99_ 
+1. Play a few notes again. There will be no sound!
+1. Also listen to the other operators individually in the same way
 
 ### Exercise 10: Output Level
+
+1. Load _INIT VOICE_ like in Exercise 6
+1. Open ____MiniDexed -> TG1 -> Edit Voice -> OP1 -> Output Level____
+1. Notice that the value is _99_, which is the default value for Operator 1
+1. Play a few notes and listen to the volume
+1. Turn the knob left until you have selected _85_. Operator 1 is now at level _85_
+1. Play a few notes and notice that the volume is lower than before
+1. While playing a note, turn the knob further left until you have selected _0_
+1. Play a few notes and note that the volume is lower than before
+1. Notice that the volume continued to become lower and lower until there was no sound anymore
+1. Open __MiniDexed -> TG1 -> Edit Voice -> OP2 -> Output Level__. You can use the following SHORTCUT to get there quickly: While the first line of the display still says `Output Level OP1`, press the knob and rotate it to the right while keeping it pressed until the display says `Output Level OP2`. Now release the knob
+1. Notice that the value is _0_, which is the default value for operator 2
+1. Check the __Output Level__ value for operator 3 in the same way
+1. Notice that the value is also _0_, which is the default value for operator 3 as well
+
+Note that unlike on the original DX7 instruments, you hear output level changes in real time, that is without having to play another note.
 
 ## Chapter 5: The Carrier
 
