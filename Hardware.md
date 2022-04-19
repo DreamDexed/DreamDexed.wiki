@@ -1,3 +1,5 @@
+![](https://user-images.githubusercontent.com/2480569/164023830-ebe5b3d2-2263-4dc0-a9b5-bcdf5c13f80a.png)
+
 # Audio
 
 The headphone jack on the Raspberry Pi is known to produce very low quality, noisy sound. Hence it is suitable for functional testing at best. For everything else, you need to either use an i2c DAC or HDMI audio.
