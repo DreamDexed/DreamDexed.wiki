@@ -57,7 +57,7 @@ This exercise does not apply to MiniDexed because there is no concept of built-i
 
 ### Exercise 3: Editing a voice
 
-1. Select any random voice like in Exercise 1
+1. Select any random voice like in exercise 1
 1. Play notes on the keyboard. You hear the sound of the selected voice
 1. Now remove the SD card
 1. Play notes again. The sound is still there even though you removed the SD card
@@ -81,8 +81,6 @@ This exercise does not apply to MiniDexed because there is no concept of built-i
 
 ## Chapter 3: The Operator
 
-:large_orange_diamond: TODO: To be continued. The remainder of this page is a skeleton structure. Feel free to edit it and fill in the details.
-
 ## Chapter 4: Voice Initialization
 
 ### Exercise 6: Loading INIT VOICE
@@ -96,7 +94,7 @@ Note that you can select `INIT VOICE` voices from any bank that has no sounds in
 
 ### Exercise 7: Changing the Algorithm
 
-1. Load _INIT VOICE_ like in Exercise 6
+1. Load _INIT VOICE_ like in exercise 6
 1. Open __MiniDexed -> TG1 -> Edit Voice -> Algorithm__
 1. Turn the knob left until you have selected algorithm _1_
 1. Play a note and keep the key pressed while you make further changes to the algorithm by turning the knob. The sound should not change pitch or timbre
@@ -112,7 +110,7 @@ Note that you can select `INIT VOICE` voices from any bank that has no sounds in
 
 ### Exercise 9: Listening to Individual Operators
 
-1. Load _INIT VOICE_ like in Exercise 6
+1. Load _INIT VOICE_ like in exercise 6
 1. Open __MiniDexed -> TG1 -> Edit Voice -> OP1 -> Output Level__
 1. Verify that the value is _99_, which is the default value
 1. Play a few notes
@@ -124,7 +122,7 @@ Note that you can select `INIT VOICE` voices from any bank that has no sounds in
 
 ### Exercise 10: Output Level
 
-1. Load _INIT VOICE_ like in Exercise 6
+1. Load _INIT VOICE_ like in exercise 6
 1. Open __MiniDexed -> TG1 -> Edit Voice -> OP1 -> Output Level__
 1. Notice that the value is _99_, which is the default value for Operator 1
 1. Play a few notes and listen to the volume
@@ -144,7 +142,7 @@ Note that unlike on the original DX7 instruments, you hear output level changes 
 
 ### Exercise 11: Pitch Default Values
 
-1. Load _INIT VOICE_ like in Exercise 6
+1. Load _INIT VOICE_ like in exercise 6
 1. Open __MiniDexed -> TG1 -> Edit Voice -> OP1 -> Freq Coarse__
 1. Notice that the value is _1_, which is the default value
 1. Open __MiniDexed -> TG1 -> Edit Voice -> OP1 -> Freq Fine__
@@ -154,7 +152,7 @@ Note that unlike on the original DX7 instruments, you hear output level changes 
 
 ### Exercise 12: Frequency Coarse
 
-1. Load _INIT VOICE_ like in Exercise 6
+1. Load _INIT VOICE_ like in exercise 6
 1. Open __MiniDexed -> TG1 -> Edit Voice -> Algorithm__ 
 1. Rotate the knob to select _32_
 1. Open __MiniDexed -> TG1 -> Edit Voice -> OP1 -> Freq Coarse__
@@ -168,6 +166,17 @@ Note that unlike on the original DX7 instruments, you hear output level changes 
 1. Play the same note again and while still playing the note, rotate the knob to the left until you reach _1_
 
 ### Exercise 13: Additive Synthesis
+
+1. Load _INIT VOICE_ like in exercise 6
+1. Enable operator 2 and set its __Output Level__ to _99_ similar to exercises 8 and 10
+1. Open __MiniDexed -> TG1 -> Edit Voice -> OP2 -> Freq Coarse__
+1. Notice that the default value is _1_
+1. Play a note
+1. Rotate the knob to select _2_
+1. Play the same note again. You should hear two sine waves playing together one octave apart from each other
+1. ...
+
+:large_orange_diamond: TODO: To be continued. The remainder of this page is a skeleton structure. if you have followed the book and the exercises until here, you should be able to figure out how to do the rest of the exercises on your own. Feel free to edit this page and fill in the details, matching the style of the earlier exercises.
 
 ### Exercise 14: Frequency Fine
 
