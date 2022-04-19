@@ -2,7 +2,7 @@
 
 # Display
 
-[Alphanumeric 1602 LCD Display](https://www.berrybase.de/en/sensors-modules/displays/alphanumeric-displays/alphanumerisches-lcd-16x2-gr-252-n/gelb) or similar. Note that i2c is currently not supported by the software. So you don't need to get a display with an i2c "backpack" board.
+[LCD1602 display](https://www.berrybase.de/en/sensors-modules/displays/alphanumeric-displays/alphanumerisches-lcd-16x2-gr-252-n/gelb) or similar. Note that i2c is currently not supported by the software. So you don't need to get a display with an i2c "backpack" board.
 
 # Rotary Encoder
 
