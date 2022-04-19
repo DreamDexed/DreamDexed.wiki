@@ -165,6 +165,7 @@ Note that unlike on the original DX7 instruments, you hear output level changes 
 1. Rotate the knob to select _3_
 1. Play the same note again and notice that the tones are now one musical fifth higher
 1. Play the same note again and while still playing the note, rotate the knob to the right until you reach the maximum value, _31_
+1. Play the same note again and while still playing the note, rotate the knob to the left until you reach _1_
 
 ### Exercise 13: Additive Synthesis
 
