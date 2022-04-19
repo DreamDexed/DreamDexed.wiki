@@ -92,7 +92,11 @@ b	bool, boolean
 p	Pointer to a simple or complex type
 ```
 
-# Updating Synth_Dexed git submodule
+## Synth_Dexed
+
+MiniDexed is calling into [Synth_Dexed](https://codeberg.org/dcoredump/Synth_Dexed) for the actual synthesizer functionality.
+
+### Updating Synth_Dexed git submodule
 
 From time to time, developers need to update a git submodule, such as `Synth_Dexed`.
 If the submodule should be updated on an incoming pull request, then one actually needs to do the change in the respository and on the branch from which the pull request originates (example: a pull request came from `https://github.com/rsta2/MiniDexed/`, branch `enable-filter` and we want to update the `Synth_Dexed` git submodule to `c58ac7c`):
