@@ -72,7 +72,9 @@ sudo dd if="${IMG}" of=/dev/mmcblk0 bs=512k status=progress && sync
 
 ## Naming conventions
 
-MiniDexed is based on [Circle](https://github.com/rsta2/circle/), a C++ bare metal environment for Raspberry Pi with USB (32 and 64 bit). The following naming conventions are used:
+MiniDexed is based on [Circle](https://github.com/rsta2/circle/), a C++ bare metal environment for Raspberry Pi with USB (32 and 64 bit). Thanks to __@rsta2__ and contributors for this useful framework, without which MiniDexed would not exist.
+
+The following naming conventions are used:
 
 * Identifiers for types and variables will be written this way: "MyExampleIdentifier" (each word starts with an uppercase letter).
 * Class names start with a "C", other types (struct, enum) with a "T".
@@ -94,7 +96,7 @@ p	Pointer to a simple or complex type
 
 ## Synth_Dexed
 
-MiniDexed is calling into [Synth_Dexed](https://codeberg.org/dcoredump/Synth_Dexed) for the actual synthesizer functionality.
+MiniDexed is calling into [Synth_Dexed](https://codeberg.org/dcoredump/Synth_Dexed) for the actual synthesizer functionality. Thanks to __@dcoredump__ and contributors for this useful library, without which MiniDexed would not exist.
 
 ### Updating Synth_Dexed git submodule
 
