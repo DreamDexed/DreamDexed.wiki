@@ -8,6 +8,10 @@
 
 * [BTS050: Howard Massey Chat](https://yamahasynth.com/learn/behind-the-synth/behind-the-synth-howard-massey-chat): Interview with the author of "The complete DX7"
 
+## Articles
+
+* HACKADAY: [Bare Metal Gives This Pi Some Classic Synths](https://hackaday.com/2022/04/19/bare-metal-gives-this-pi-some-classic-synths/) by Jenny List, April 19, 2022
+
 ## Websites
 
 * https://yamahablackboxes.com/
