@@ -107,7 +107,7 @@ Note that you can select `INIT VOICE` voices from any bank that has no sounds in
 
 1. Open __MiniDexed -> TG1 -> Edit Voice -> OP1 -> Output Level__
 1. Turn the knob left until you have selected _0_. __Output Level__ of operator 1 is now at _0_ which has the same effect as being off.
-1. Turn the knob right until you have selected _99_ or whatever value it had before. Operator 1 is now back at its original value which has the same effect as being switched back on
+1. Turn the knob right until you have selected _99_ or whatever value it had before. __Output Level__ of operator 1 is now back at its original value which has the same effect as being switched back on
 1. Repeat the steps above with for OP2,...6 to affect the other operators. You can use the following SHORTCUT to get there quickly: While the first line of the display still says `Output Level OP1`, press the knob and rotate it to the right while keeping it pressed until the display says `Output Level OP2`. Now release the knob. You can now change the value for Operator 2. Repeat for the other operators
 
 ### Exercise 9: Listening to Individual Operators
@@ -125,10 +125,10 @@ Note that you can select `INIT VOICE` voices from any bank that has no sounds in
 ### Exercise 10: Output Level
 
 1. Load _INIT VOICE_ like in Exercise 6
-1. Open ____MiniDexed -> TG1 -> Edit Voice -> OP1 -> Output Level____
+1. Open __MiniDexed -> TG1 -> Edit Voice -> OP1 -> Output Level__
 1. Notice that the value is _99_, which is the default value for Operator 1
 1. Play a few notes and listen to the volume
-1. Turn the knob left until you have selected _85_. __Output Level__ of perator 1 is now at _85_
+1. Turn the knob left until you have selected _85_. __Output Level__ of operator 1 is now at _85_
 1. Play a few notes and notice that the volume is lower than before
 1. While playing a note, turn the knob further left until you have selected _0_
 1. Play a few notes and note that the volume is lower than before
@@ -142,9 +142,29 @@ Note that unlike on the original DX7 instruments, you hear output level changes 
 
 ## Chapter 5: The Carrier
 
-### Exercise 11: Default Pitch
+### Exercise 11: Pitch Default Values
+
+1. Load _INIT VOICE_ like in Exercise 6
+1. Open __MiniDexed -> TG1 -> Edit Voice -> OP1 -> Freq Coarse__
+1. Notice that the value is _1_, which is the default value
+1. Open __MiniDexed -> TG1 -> Edit Voice -> OP1 -> Freq Fine__
+1. Notice that the value is _1_, which is the default value
+1. Open __MiniDexed -> TG1 -> Edit Voice -> OP1 -> Osc Detune__
+1. Notice that the value is _0_, which is the default value
 
 ### Exercise 12: Frequency Coarse
+
+1. Load _INIT VOICE_ like in Exercise 6
+1. Open __MiniDexed -> TG1 -> Edit Voice -> Algorithm__ 
+1. Rotate the knob to select _32_
+1. Open __MiniDexed -> TG1 -> Edit Voice -> OP1 -> Freq Coarse__
+1. Notice that the default value is _1_
+1. Play a note
+1. Rotate the knob to select _2_
+1. Play the same note again and notice that the tones are now one octave higher
+1. Rotate the knob to select _3_
+1. Play the same note again and notice that the tones are now one musical fifth higher
+1. Play the same note again and while still playing the note, rotate the knob to the right until you reach the maximum value, _31_
 
 ### Exercise 13: Additive Synthesis
 
