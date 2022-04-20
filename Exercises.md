@@ -186,8 +186,6 @@ Note that unlike on the original DX7 instruments, you hear output level changes 
 
 ### Exercise 17: Fixed Mode
 
-:large_orange_diamond: Note that the values for the parameters are not working in MiniDexed as expected yet ([details](https://github.com/probonopd/MiniDexed/issues/91))
-
 ## Chapter 6: The Modulator
 
 ### Exercise 18: Making Sawtooth Waves
