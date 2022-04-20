@@ -29,3 +29,11 @@ For it to work, you need to [simulate a VGA screen](https://www.geeks3d.com/2009
 ![Unbenannt](https://user-images.githubusercontent.com/2480569/163554234-0b4bf0be-c89f-40be-888a-848b203cd53b.jpg)
 
 Tested on a Raspberry Pi 2 (works), did not get it to work on a Raspberry Pi Zero (yet).
+
+## USB MIDI device
+
+MiniDexed itself can currently not be used as a USB MIDI device (e.g., to play sound for MIDI coming from a DAW on another computer).
+
+However, one can build an adapter using a Raspberry Pi Pico and the firmware from https://github.com/rsta2/pico/tree/main/midi_adapter, [midi_adapter.uf2.zip](https://github.com/probonopd/MiniDexed/files/8240422/midi_adapter.uf2.zip). This adapter acts as a USB-MIDI device on the computer, and feeds the MIDI data into the serial input (RXD) on the MiniDexed device.
+
+As a result, one can e.g., send MIDI from another computer to MiniDexed.
