@@ -73,6 +73,7 @@ Double-click to open a submenu, single-click to close it.
         * **Rate Scaling** The Envelope Generator (EG) can be set for a long bass decay and short treble decay, like in an acoustic piano. Can be set from 0 to 7.
         * **A Mod Sens.** Amplitude Modulation Sensitivity, determines how strongly the modulation wheel affects the sound. If the current Operator is used as a carrier, this results in amplitude changes (tremolo effects); if the current Operator is used as a modulator, this results in timbre changes ("wow" effects). Can be set from 0 (no response to modulation wheel) to 3 (maximum response)
         * **K Vel. Sens.** Key Velocity Sensitivity, determines how key velocity (how soft or hard keys are pressed) affects the sound. If the current Operator is used as a carrier, this results in amplitude changes; if the current Operator is used as a modulator, this results in timbre changes. Can be set from 0 (no touch response) to 7 (maximum response)
+        * **Enable** The operator can be set _On_ (default) or _Off_
       * **OP2** (as _OP1_ above)
       * **OP3** (as _OP1_ above)
       * **OP4** (as _OP1_ above)
@@ -107,7 +108,7 @@ Double-click to open a submenu, single-click to close it.
 * **Effects** NOTE: This functionality is not part of the DX7/TX816 series of instruments
   * **Compress**
   * **Reverb** _([stereo plate reverb](https://github.com/probonopd/MiniDexed/blob/3b51ed8477f5381632c6afe973b6b21c1190d519/src/effect_platervbstereo.h#L36-L40))_
-    * **Enable**
+    * **Enable** Reverb can be set _On_ or _Off_
     * **Size** Sets reverb time
     * **High damp** Sets the high frequency loss in the reverb tail
     * **Low damp** Sets the low frequency loss in the reverb tail
