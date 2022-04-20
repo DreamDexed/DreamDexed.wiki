@@ -78,6 +78,8 @@ https://github.com/probonopd/MiniDexed/blob/8be0781b492149c5bbfa507e1f1d17d1a19b
 
 Don't output debug messages during normal operation, as this can negatively impact the sound quality on some Raspberry Pi models.
 
+HINT: to better debug early events, place only one "sysex voice" to have more messages printed
+
 ## Naming conventions
 
 MiniDexed is based on [Circle](https://github.com/rsta2/circle/), a C++ bare metal environment for Raspberry Pi with USB (32 and 64 bit). Thanks to __@rsta2__ and contributors for this useful framework, without which MiniDexed would not exist.
