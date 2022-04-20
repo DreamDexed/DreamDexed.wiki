@@ -70,6 +70,14 @@ rm -r boot
 sudo dd if="${IMG}" of=/dev/mmcblk0 bs=512k status=progress && sync
 ```
 
+## Logging
+
+Use `mLogger.Write()` like in this example to output diagnostic messages to the HDMI screen during development:
+
+https://github.com/probonopd/MiniDexed/blob/8be0781b492149c5bbfa507e1f1d17d1a19b81ed/src/circle_stdlib_app.h#L196-L197
+
+Don't output debug messages during normal operation, as this can negatively impact the sound quality on some Raspberry Pi models.
+
 ## Naming conventions
 
 MiniDexed is based on [Circle](https://github.com/rsta2/circle/), a C++ bare metal environment for Raspberry Pi with USB (32 and 64 bit). Thanks to __@rsta2__ and contributors for this useful framework, without which MiniDexed would not exist.
