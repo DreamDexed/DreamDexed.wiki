@@ -29,7 +29,7 @@ You can always **return to the initial screen**, no matter where in the menu tre
 
 ![image](https://user-images.githubusercontent.com/2480569/161439882-99932f84-5abb-4a43-9fd5-87fb491f12a2.png)
 
-To **restart the device** hold the knob pressed until the device restarts.
+To **restart the device** hold the knob pressed until the device restarts (2 minutes).
 
 ## Shortcuts
 
