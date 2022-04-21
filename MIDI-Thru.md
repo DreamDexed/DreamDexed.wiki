@@ -7,4 +7,4 @@ Option `MIDIThru=from,to` in `minidexed.ini` is used forward MIDI events from th
 * `ttyS1` (serial interface) (note that one can attach an [adapter](https://github.com/probonopd/MiniDexed/wiki/Hardware#usb-midi-device) that can act as a USB device which is attached to a tablet or compupter)
 * `ukbd1` (PC keyboard)
 
-This can be used, e.g., to use piano learning applications and games like [Synthesia](https://synthesiagame.com/) on a tablet while using MiniDexed for so
+This can be used, e.g., to use piano learning applications and games like [Synthesia](https://synthesiagame.com/) on a tablet while using MiniDexed for MIDI input and sound output.
