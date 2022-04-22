@@ -32,7 +32,7 @@ For it to work, you need to [simulate a VGA screen](https://www.geeks3d.com/2009
 
 ![Unbenannt](https://user-images.githubusercontent.com/2480569/163554234-0b4bf0be-c89f-40be-888a-848b203cd53b.jpg)
 
-Tested on a Raspberry Pi 2 (works), did not get it to work on a Raspberry Pi Zero (yet).
+Tested on a Raspberry Pi 2 and on a Raspberry Pi Zero.
 
 ## USB MIDI device
 
