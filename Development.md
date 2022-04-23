@@ -70,6 +70,10 @@ rm -r boot
 sudo dd if="${IMG}" of=/dev/mmcblk0 bs=512k status=progress && sync
 ```
 
+## Booting over the network
+
+https://github.com/probonopd/CircleNetboot can be used to boot images over the network without the need to swap SD cards for each build.
+
 ## Logging
 
 Use `mLogger.Write()` like in this example to output diagnostic messages to the HDMI screen during development:
