@@ -22,6 +22,8 @@ The [GY PCM5102 DAC module](https://github.com/dwhinham/mt32-pi/wiki/GY-PCM5102-
 
 HifiBerry DACs seem to use the same chips but are much higher priced.
 
+Possibly UDA1334A based DACs also work (please let us know).
+
 ## HDMI to audio
 
 As an inexpensive, solder-free alternative you can use a HDMI to VGA adapter with audio out.
