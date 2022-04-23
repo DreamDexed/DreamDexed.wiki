@@ -123,6 +123,6 @@ git fetch
 git checkout c58ac7c
 cd ..
 git add Synth_Dexed
-git commit -m "Submodule updated"
+git commit -m "Update Synth_Dexed"
 git push origin enable-filter
 ```
