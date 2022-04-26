@@ -1,0 +1,18 @@
+## minidexed.ini
+
+Content to be written
+
+## cmdline.txt
+
+Some MIDI keyboards need `usbspeed=full` to be set in this file, or else you will get missed MIDI events. Note that when `usbspeed=full` is set, PC keyboards may no longer work.
+
+## .syx files (voices)
+
+Voice data (the contents of cartridges) can be put as `.syx` files into the `sysex/voices` directory on the SD card.
+The files have to be numbered and named in this way:
+
+```
+000000_filename.syx
+000001_filename.syx
+...
+```
