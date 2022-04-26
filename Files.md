@@ -16,3 +16,5 @@ The files have to be numbered and named in this way:
 000001_filename.syx
 ...
 ```
+
+There is a script `getsysex.sh` that can download some `.syx` files and place them into the `sysex/voices` directory for you automatically.
