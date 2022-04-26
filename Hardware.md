@@ -24,6 +24,8 @@ HifiBerry DACs seem to use the same chips but are much higher priced.
 
 Possibly UDA1334A based DACs also work (please let us know).
 
+Possibly MAX98357 based Mono DACs with amplifiers also work (please let us know).
+
 ## HDMI to audio
 
 As an inexpensive, solder-free alternative you can use a HDMI to VGA adapter with audio out.
