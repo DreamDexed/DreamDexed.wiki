@@ -17,4 +17,4 @@ The files have to be numbered and named in this way:
 ...
 ```
 
-There is a script `getsysex.sh` that can download some `.syx` files and place them into the `sysex/voices` directory for you automatically.
+There is a script `getsysex.sh` that can download some `.syx` files and place them into the `sysex/voices` directory with working names for you automatically.
