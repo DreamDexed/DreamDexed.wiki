@@ -8,12 +8,12 @@ Some MIDI keyboards need `usbspeed=full` to be set in this file, or else you wil
 
 ## .syx files (voices)
 
-Voice data (the contents of cartridges) can be put as `.syx` files into the `sysex/voices` directory on the SD card.
+Voice data (the contents of cartridges) can be put as `.syx` files into the `sysex/voice/` directory on the SD card.
 The files have to be numbered and named in this way:
 
 ```
-000000_filename.syx
-000001_filename.syx
+sysex/voice/000000_filename.syx
+sysex/voice/000001_filename.syx
 ...
 ```
 
