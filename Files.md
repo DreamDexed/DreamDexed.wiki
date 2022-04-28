@@ -17,4 +17,4 @@ sysex/voice/000001_filename.syx
 ...
 ```
 
-There is a script `getsysex.sh` that can download some `.syx` files and place them into the `sysex/voices` directory with working names for you automatically.
+There is a script `getsysex.sh` that can download some `.syx` files and place them into the `sysex/voice` directory with working names for you automatically.
