@@ -82,7 +82,9 @@ https://github.com/probonopd/MiniDexed/blob/8be0781b492149c5bbfa507e1f1d17d1a19b
 
 Don't output debug messages during normal operation, as this can negatively impact the sound quality on some Raspberry Pi models.
 
-HINT: to better debug early events, place only one "sysex voice" to have more messages printed
+HINT: to better debug early events, place only one "sysex voice" to have more messages printed.
+
+Different [log levels](https://github.com/rsta2/circle/blob/bd762e6c37823e166189791f624ed633764dec84/include/circle/logger.h#L36) can be used. There is an option [loglevel=](https://github.com/rsta2/circle/blob/master/doc/cmdline.txt#L13) in the file `cmdline.txt` on the SD card which controls the amount of generated log messages. Please note that in MiniDexed, log messages will not be displayed from `IRQ_LEVEL` by default, because it uses the `REALTIME` option. For debugging purpose you may have to disable this option in `build.sh` before build if you want to see messages from IRQ handlers.
 
 ## Naming conventions
 
