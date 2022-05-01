@@ -22,15 +22,15 @@ These conventions are used to make the instructions more readable:
 
 ## Chapter 1: Basic Audio Theory
 
-The basic theory applies today just like it did 4 deacades ago.
+The basic theory applies today just like it did 4 decades ago.
 
 ## Chapter 2: The Menu
 
-Unlike the DX7 instrument 4 deacades ago, MiniDexed uses a menu strucutre like found on many devices. This means that MiniDexed just has one knob that also acts as a clickable button, and does not need the many buttons found on the DX7 instrument. Hence, the descriptions regarding the buttons on the DX7 do not apply to MiniDexed, but all buttons have equivalents in the MiniDexed menu.
+Unlike the DX7 instrument 4 decades ago, MiniDexed uses a menu structure like found on many devices. This means that MiniDexed just has one knob that also acts as a clickable button, and does not need the many buttons found on the DX7 instrument. Hence, the descriptions regarding the buttons on the DX7 do not apply to MiniDexed, but all buttons have equivalents in the MiniDexed menu.
 
 This is how you operate it:
 
-* Rotate the knob to select items and to adjust parameters. Whenever you can rotate the knob to the right, you will see `->` on the screen. Likewise, henever you can rotate the knob to the left, you will see `<-` on the screen
+* Rotate the knob to select items and to adjust parameters. Whenever you can rotate the knob to the right, you will see `->` on the screen. Likewise, whenever you can rotate the knob to the left, you will see `<-` on the screen
 * Double-click to open a submenu
 * Click once to leave a submenu
 
@@ -62,7 +62,7 @@ This exercise does not apply to MiniDexed because there is no concept of built-i
 1. Now remove the SD card
 1. Play notes again. The sound is still there even though you removed the SD card
 
-### Exercise 4: Adjustig the tuning
+### Exercise 4: Adjusting the tuning
 
 1. Select any random voice like in exercise 1
 1. Open __MiniDexed -> TG1 -> Detune__ (this is the parameter you are editing)
@@ -260,8 +260,8 @@ Note that MiniDexed can receive MIDI over USB, over 3.3V Serial, over Mini-DIN M
 
 ## Chapter 16: Other Digital FM Instruments
 
-Howard Massey describes the TX616 like this:
+Howard Massey describes the TX816 like this:
 
-> Now this is a synthesizer! In this section, you'll have to forgive my unqualified ravings, because the T816 is the instrument I'd Most Live To Be Stranded On A Desert Island With.
+> Now this is a synthesizer! In this section, you'll have to forgive my unqualified ravings, because the TX816 is the instrument I'd Most Live To Be Stranded On A Desert Island With.
 
-Guess what, MiniDexed (when running on Raspberry Pi 2 and above) gives you just that, the power of the TX816, and more, e.g., effects like reverb.
+Guess what, MiniDexed (when running on Raspberry Pi 2 and above) gives you just that, the power of TX816, and more, e.g., effects like reverb.
