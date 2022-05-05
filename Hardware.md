@@ -1,5 +1,19 @@
 ![](https://user-images.githubusercontent.com/2480569/164023830-ebe5b3d2-2263-4dc0-a9b5-bcdf5c13f80a.png)
 
+# Pinout
+
+__Please note:__ MiniDexed can be used without any hardware attached to the Raspberry Pi GPIOs. All hardware is optional.
+
+Schematic:
+
+![](https://user-images.githubusercontent.com/68612569/166874870-f8247042-0760-4091-a58d-3a1c9e6b23d0.png)
+
+Wiring diagram:
+
+![](https://user-images.githubusercontent.com/68612569/166874875-aeabc99b-99dc-4536-a862-2807381d5a77.png)
+
+Thanks __@diyelectromusic__ ([Details](https://github.com/probonopd/MiniDexed/issues/163#issuecomment-1118229067))
+
 # Display
 
 [LCD1602 display](https://www.berrybase.de/en/sensors-modules/displays/alphanumeric-displays/alphanumerisches-lcd-16x2-gr-252-n/gelb) or similar. Midas MCOB21605C1V-EWP OLED is also known to work. Note that i2c is currently not supported by the software. So you don't need to get a display with an i2c "backpack" board.
