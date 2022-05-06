@@ -56,7 +56,7 @@ Tested on a Raspberry Pi 2 and on a Raspberry Pi Zero.
 
 ## USB MIDI device
 
-MiniDexed will happily accept USB MIDI devices connected to it (e.g., MIDI controllers such as keyboards).
+MiniDexed will happily accept (Audio/MIDIStreaming) class compliant USB MIDI devices connected to it (e.g., MIDI controllers such as keyboards).  If your device isn't recognised, then there are some additional USB options that can be specified in the [cmdline.txt file](https://github.com/probonopd/MiniDexed/wiki/Files#minidexedini) that might help compatibility.
 
 MiniDexed itself can currently not be used as a USB MIDI device (e.g., to play sound for MIDI coming from a DAW on another computer).
 
