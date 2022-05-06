@@ -6,6 +6,18 @@ Content to be written
 
 Some MIDI keyboards need `usbspeed=full` to be set in this file, or else you will get missed MIDI events. Note that when `usbspeed=full` is set, PC keyboards may no longer work.
 
+Some MIDI controllers attempt to set up other USB endpoints in addition to the audio/MIDIStreaming endpoint.  In the event log (on the HDMI display) if you see messages such as the following, then try adding `usbignore=int3-0-0`, or whatever the first failing USB interface is for your keyboard.  Don't do this for int1-3-0, that is the MIDI interface, (and also note that the message "function is not supported" is not a failure and can be ignored):
+```
+usbdev1-1: Interface int3-0-0 found
+usbdev1-1: Cannot get HID report descriptor
+usbdev1-1: Interface int1-3-0 found
+usbdev1-1: Using device/interface int1-3-0
+xhciep: Transfer timed out
+usbdev1-1: Cannot set configuration (1)
+usbhub: Port 1: Cannot configure device
+```
+This also seems to be the case for home-built MIDI Controllers based on CircuitPython especially if used with MiniDexed on a Raspberry Pi 4 (for details, see https://github.com/probonopd/MiniDexed/discussions/197).
+
 ## Voice data (`.syx` files)
 
 Voice data (the contents of cartridges) can be put as `.syx` files into the `sysex/voice/` directory on the SD card.  This isn't part of the release, so has to be created separately.
