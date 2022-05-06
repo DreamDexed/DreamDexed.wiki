@@ -16,7 +16,13 @@ xhciep: Transfer timed out
 usbdev1-1: Cannot set configuration (1)
 usbhub: Port 1: Cannot configure device
 ```
-This also seems to be the case for home-built MIDI Controllers based on CircuitPython especially if used with MiniDexed on a Raspberry Pi 4 (for details, see https://github.com/probonopd/MiniDexed/discussions/197).
+This also seems to be the case for home-built MIDI Controllers based on CircuitPython especially if used with MiniDexed on a Raspberry Pi 4 (for details, see https://github.com/probonopd/MiniDexed/discussions/197).  An alternative solution is to disable the HID int3-0-0 interface on the CircuitPython device ([as described in this article](https://learn.adafruit.com/customizing-usb-devices-in-circuitpython?view=all)) by creating a boot.py file that contains the following:
+```
+# CircuitPython boot.py file
+import usb_hid, usb_midi
+usb_hid.disable()
+usb_midi.enable()
+```
 
 ## Voice data (`.syx` files)
 
