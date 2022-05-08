@@ -24,7 +24,7 @@ All channel control change messages will act on a specific MIDI channel and will
 |Pan| CC#10| 0x0A | 0..127||
 |Bank Select (LSB)| CC#32| 0x20| 0..127| Changes the voice bank in use.  Currently up to 128 banks are supported (see [Voice Data Syx Files](https://github.com/probonopd/MiniDexed/wiki/Files#voice-data-syx-files))|
 |Sustain| CC#64| 0x40| 0..127| <=63 = OFF; >=64 = ON|
-|Sound Controller 2| CC#113| 0x71| 0..127| Filter resonance|
+|Sound Controller 2| CC#71| 0x47| 0..127| Filter resonance|
 |Sound Controller 5| CC#74| 0x4A| 0..127| Filter cut-off|
 |Effects 1 Depth| CC#91| 0x5B| 0..127| Reverb level|
 |Effects 4 Depth| CC#94| 0x5E| 0..127| Detune|
