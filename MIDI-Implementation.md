@@ -29,7 +29,7 @@ All channel control change messages will act on a specific MIDI channel and will
 |Effects 1 Depth| 91| 0x5B| 0..127| Reverb level|
 |Effects 4 Depth| 94| 0x5E| 0..127| Detune|
 |All sound off| 120| 0x78|0||
-|All notes off| CC123| 0x7B|0||
+|All notes off| 123| 0x7B|0||
 
 ## MIDI System Messages
 
