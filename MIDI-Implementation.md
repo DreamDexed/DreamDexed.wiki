@@ -17,7 +17,7 @@ All channel voice messages will act on a specific MIDI channel and will thus app
 All channel control change messages will act on a specific MIDI channel and will thus apply to any Tone Generators (TGs) listening on that specific MIDI channel and any TGs in MIDI OMNI Mode.
 
 |MIDI CC| Decimal| Hex| Values| Notes|
-|---|---|---|---|
+|---|---|---|---|---|
 |Bank Select (MSB)| CC00| 0x00| 0..127| Recognised, but not used|
 |Modulation| CC01| 0x01| 0..127||
 |Channel Volume| CC07| 0x07| 0..127|Local volume for a specific MIDI channel|
