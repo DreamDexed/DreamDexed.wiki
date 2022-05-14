@@ -1,5 +1,28 @@
 This page contains information relevant for developers.
 
+
+## Developing in the cloud
+
+Click on
+
+![image](https://user-images.githubusercontent.com/2480569/168447688-62ccdac3-6375-4c29-baf4-44758dd46636.png)
+
+Paste (__Command-SHIFT-V__) the following:
+
+```
+git checkout i2c
+git submodule update --init --recursive
+cd circle-stdlib/libs/circle
+git checkout ae22928 # develop
+cd -
+wget -q https://developer.arm.com/-/media/Files/downloads/gnu-a/10.3-2021.07/binrel/gcc-arm-10.3-2021.07-x86_64-aarch64-none-elf.tar.xz
+tar xf *-aarch64-none-elf.tar.xz
+wget -q https://developer.arm.com/-/media/Files/downloads/gnu-a/10.3-2021.07/binrel/gcc-arm-10.3-2021.07-x86_64-arm-none-eabi.tar.xz
+tar xf *-arm-none-eabi.tar.xz
+export PATH=$(readlink -f ./gcc-*aarch64-none*/bin/):$PATH
+RPI=4 bash -ex build.sh
+```
+
 ## Building locally
 
 Normal users do not need to build the source code, as compiled versions are provided for download. If you are a developer and want to build the source code yourself, you can use the following example, e.g., to build for Raspberry Pi 4 on a Ubuntu 20.04 build system. See [`build.yml`](../../tree/main/.github/workflows/build.yml) for complete build steps that create versions for Raspberry Pi 1, 2, 3,and 4 in 32-bit and 64-bit as required.
