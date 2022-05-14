@@ -3,7 +3,7 @@ This page contains information relevant for developers.
 
 ## Developing in the cloud
 
-Click on
+This is the quickest way to start coding without having to set up software locally. Click on
 
 ![image](https://user-images.githubusercontent.com/2480569/168447688-62ccdac3-6375-4c29-baf4-44758dd46636.png)
 
