@@ -10,15 +10,15 @@ Click on
 Paste (__Command-SHIFT-V__) the following:
 
 ```
-git checkout i2c
+git checkout i2c # if you want to edit a particular branch
 git submodule update --init --recursive
 cd circle-stdlib/libs/circle
 git checkout ae22928 # develop
 cd -
 wget -q https://developer.arm.com/-/media/Files/downloads/gnu-a/10.3-2021.07/binrel/gcc-arm-10.3-2021.07-x86_64-aarch64-none-elf.tar.xz
 tar xf *-aarch64-none-elf.tar.xz
-wget -q https://developer.arm.com/-/media/Files/downloads/gnu-a/10.3-2021.07/binrel/gcc-arm-10.3-2021.07-x86_64-arm-none-eabi.tar.xz
-tar xf *-arm-none-eabi.tar.xz
+# wget -q https://developer.arm.com/-/media/Files/downloads/gnu-a/10.3-2021.07/binrel/gcc-arm-10.3-2021.07-x86_64-arm-none-eabi.tar.xz
+# tar xf *-arm-none-eabi.tar.xz
 export PATH=$(readlink -f ./gcc-*aarch64-none*/bin/):$PATH
 RPI=4 bash -ex build.sh
 ```
