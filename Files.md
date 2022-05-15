@@ -1,6 +1,6 @@
 ## minidexed.ini
 
-## Sound device
+### Sound device
 
 ```
 # Sound device
