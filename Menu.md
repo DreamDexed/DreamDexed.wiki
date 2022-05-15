@@ -49,7 +49,7 @@ Double-click to open a submenu, single-click to close it.
     * **Detune** Adjusts the tuning of the selected Tone Generator (TG). This can be used to match the pitch with other instruments, or to enrich the sound by using this in conjunction with other slightly detuned Tone Generators. Can be set from -99 to 99
     * **Cutoff** Lowpass filter setting that determines which frequencies get filtered out. Can be set from 0 (filters even the lowest frequencies) to 99 (no filtering, default) (NOTE: This functionality is not part of the DX7/TX816 series of instruments)
     * **Resonance** Lowpass filter setting. Can be set from 0 (default) to 99 (NOTE: This functionality is not part of the DX7/TX816 series of instruments) [FIXME: Improve description]
-    * **Pitch Bend** Determines what happens when the Pitch Bend wheel or button on the MIDI controller is used
+    * **Pitch Bend** Determines what happens when the Pitch Bend wheel or button on the MIDI controller is used to apply changes in pitch
       * **Bend Range** Can be set from 0 (no change in frequency) to 12 (plus or minus an octave = 12 semitones). The numbers in the programming display indicate how many semitones the wheel can change the pitch in each direction
       * **Bend Step** Can be set from 0 (perfectly smooth) to 12 (1200-cent = 1 octave steps). If set to 1, the pitch will bend in 100-cent (semitone) steps
     * **Portamento** Can be used to make changes in pitch from one note to a subsequent note spread out over time, either as a continuous slide ("portamento") or in discrete steps ("glissando")
