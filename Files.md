@@ -1,6 +1,104 @@
 ## minidexed.ini
 
-Content to be written
+## Sound device
+
+```
+# Sound device
+SoundDevice=pwm
+SampleRate=48000
+#ChunkSize=256
+DACI2CAddress=0
+ChannelsSwapped=0
+```
+
+Configures the sound device.
+
+* `SoundDevice` can be `pwm` (headphone jack, default, worst quality), `hdmi` (HDMI output, better quality), or `i2s` (i2s DAC, best quality). You need to choose the one that matches your hardware setup.
+* `SampleRate` is best left at its default
+* `ChunkSize` is best left at its default
+* `DACI2CAddress` can be `0` or the i2c address of your i2s DAC (some DACs are using i2c in addition to i2s for control). Leaving it at `0` will try to autodetect well-known DACs. Note that when entering an i2c address, you can use a decimal number or a hexadecimal number prefixed with `0x`
+* `ChannelsSwapped` can be set to `1` if you encounter the left and right stereo channel being swapped. Some hardware is (wrongly) swapping stereo channels
+
+### MIDI
+
+```
+# MIDI
+MIDIBaudRate=31250
+# MIDIThru=umidi1,ttyS1
+MIDIRXProgramChange=1
+```
+
+Configures MIDI settings.
+
+* `MIDIBaudRate` determines the speed of the MIDI bus. Should normally be left at `31250`
+* `MIDIThru` can be used to forward MIDI messages which MiniDexed is receiving, e.g., from a MIDI controller such as a keyboard, to another device attached to MiniDexed, such as a computer or tablet. Please see [MIDI-Thru](MIDI-Thru) for details
+* `MIDIRXProgramChange` determines whether MIDI Program Change messages are received. If set to `1`, MIDI Program Change messages are received, if set to `0`, they are ignored
+
+
+### HD44780 LCD
+
+```
+# HD44780 LCD
+LCDEnabled=1
+LCDPinEnable=17
+LCDPinRegisterSelect=4
+LCDPinReadWrite=0
+LCDPinData4=22
+LCDPinData5=23
+LCDPinData6=24
+LCDPinData7=25
+LCDI2CAddress=0x00
+```
+
+Configures the pinout for the optional HD44780 LCD.
+
+* If no HD44780 LCD is attached, `LCDEnabled` can be set to `0`
+
+To use a HD44780 device with __i2c__ (requiring only 4 wires instead of many), set
+
+```
+LCDEnabled=1
+LCDI2CAddress=0x27
+```
+
+In this case, all other values in this section will be ignored.
+
+To use a HD44780 device __without i2c__ (requiring more wires but faster), set
+
+```
+LCDI2CAddress=0x00
+```
+
+In this case, all other values in this section will be used.
+
+### KY-040 Rotary Encoder
+
+```
+# KY-040 Rotary Encoder
+EncoderEnabled=1
+EncoderPinClock=10
+EncoderPinData=9
+EncoderPinSwitch=11
+```
+
+Configures the pinout for the optional KY-040 Rotary Encoder.
+
+* `EncoderEnabled` can be set to `0` if no encoder is attached.
+* `EncoderPinClock` sets the pin attached to one of the Rotary Encoder data pins ("clock" is a bit misleading but Rotary Encoders are labeled this way)
+* `EncoderPinData` sets the pin attached to the other of the Rotary Encoder data pins
+* `EncoderPinSwitch` sets the pin attached to the push button
+
+### Debug
+
+```
+# Debug
+MIDIDumpEnabled=0
+ProfileEnabled=0
+```
+Configures output useful for debugging.
+
+* `MIDIDumpEnabled` can be set to `1` to print incoming MIDI messages to an attached HDMI display. This can be useful to see what MIDI data an attached device is sending to MiniDexed
+* `ProfileEnabled can be set to `1` to periodically print CPU usage information to an attached HDMI display
 
 ## cmdline.txt
 
