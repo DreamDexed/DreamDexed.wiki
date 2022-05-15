@@ -49,6 +49,13 @@ Double-click to open a submenu, single-click to close it.
     * **Detune** Adjusts the tuning of the selected Tone Generator (TG). This can be used to match the pitch with other instruments, or to enrich the sound by using this in conjunction with other slightly detuned Tone Generators. Can be set from -99 to 99
     * **Cutoff** Lowpass filter setting that determines which frequencies get filtered out. Can be set from 0 (filters even the lowest frequencies) to 99 (no filtering, default) (NOTE: This functionality is not part of the DX7/TX816 series of instruments)
     * **Resonance** Lowpass filter setting. Can be set from 0 (default) to 99 (NOTE: This functionality is not part of the DX7/TX816 series of instruments) [FIXME: Improve description]
+    * **Pitch Bend** :pencil2:
+      * **Bend Range** :pencil2: Can be set from 0 to 12
+      * **Bend Step** :pencil2: Can be set from 0 to 12
+    * **Portamento** :pencil2:
+      * **Mode** :pencil2: Can be set to Fingered (...) or Full time (...)
+      * **Glissando** :pencil2: Can be set to On or Off
+      * **Time** :pencil2: Can be set from 0 (default, changes in frequency are immediate) to 99 (maximum time, changes in frequency are slow)
     * **Channel** Specifies which MIDI receiving channel number the selected Tone Generator (TG) reacts on. Can be set from 1 to 16, Omni (react to all MIDI channels), or Off (react to no MIDI channels)
     * **Edit Voice** Allows the parameters of the loaded voice to be edited
       * **OP1** Contains parameters for Operator 1
