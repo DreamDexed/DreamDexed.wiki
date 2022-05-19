@@ -66,6 +66,8 @@ MiniDexed itself can currently not be used as a USB MIDI device (e.g., to play s
 
 However, one can build an adapter using a Raspberry Pi Pico and the firmware from https://github.com/rsta2/pico/tree/main/midi_adapter, [midi_adapter.uf2.zip](https://github.com/probonopd/MiniDexed/files/8240422/midi_adapter.uf2.zip). This adapter acts as a USB-MIDI device on the computer, and feeds the MIDI data into the serial input (RXD) on the MiniDexed device.
 
+It might also be possible to use something like [this CircuitPython based solution](https://diyelectromusic.wordpress.com/2022/04/21/circuitpython-usb-to-serial-midi-router/) (to be verified).
+
 As a result, one can e.g., send MIDI from another computer to MiniDexed.
 
 ## Classic MIDI input
