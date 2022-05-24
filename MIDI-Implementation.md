@@ -38,3 +38,13 @@ tbd
 ## MIDI System Real-time Messages
 
 tbd
+
+## MIDI System Exclusive Messages
+
+### Master Volume
+
+```
+F0 7F 7F 04 01 ll mm F7
+ll (LSM) = ignored
+mm (MSB) = master volume level
+```
