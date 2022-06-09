@@ -46,6 +46,8 @@ Possibly UDA1334A based DACs also work (please let us know).
 
 Possibly MAX98357 based Mono DACs with amplifiers also work (please let us know).
 
+User reported working and non-working hardware is being discussed [here](https://github.com/probonopd/MiniDexed/discussions/279).
+
 __Please note:__ We don't know whether MiniDexed can work with other DACs. DACs that only use i2s are more likely to work than DACs that use i2s and i2c, which may require an i2c initialization sequence that is different for each DAC model. If you have your i2s+i2c DAC working in Linux, you can make a [dump](https://github.com/rsta2/circle/issues/298) of its registers as a starting point... and then get it ported to the (Circle)[https://github.com/rsta2/circle/] environment which MiniDexed is based on.
 
 ## HDMI to audio
