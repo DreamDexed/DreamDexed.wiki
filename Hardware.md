@@ -42,7 +42,7 @@ HifiBerry DACs seem to use the same chips but are much higher priced.
 
 The ES9023 based TeraDak.com board has been reported to work.
 
-Possibly UDA1334A based DACs also work (please let us know).
+UDA1334A based DACs also work.
 
 Possibly MAX98357 based Mono DACs with amplifiers also work (please let us know).
 
