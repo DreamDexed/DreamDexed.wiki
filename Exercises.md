@@ -31,17 +31,17 @@ Unlike the DX7 instrument 4 decades ago, MiniDexed uses a menu structure like fo
 This is how you operate it:
 
 * Rotate the knob to select items and to adjust parameters. Whenever you can rotate the knob to the right, you will see `->` on the screen. Likewise, whenever you can rotate the knob to the left, you will see `<-` on the screen
-* Double-click to open a submenu
-* Click once to leave a submenu
+* Click to open a submenu
+* Long-press to leave a submenu
 
 Once you have learned the basic menu navigation, we can use the following notation to describe how to navigate anywhere in the menu structure: __MiniDexed -> TG1 -> Voice__
 
-This means that on the MiniDexed start screen (which you see when switching on MiniDexed), you select __TG1__ (which is selected by default), then double-click to open it, then select __Voice__ (which is the default), then double-click to open it.
+This means that on the MiniDexed start screen (which you see when switching on MiniDexed), you select __TG1__ (which is selected by default), then click to open it, then select __Voice__ (which is the default), then click to open it.
 
-If you are asked to open another menu item in the same submenu, e.g., __MiniDexed -> TG1 -> Detune__ then you click once to to go out of __Voice__ where you were before, then rotate the knob to select __Detune__, then double-click to open it.
+If you are asked to open another menu item in the same submenu, e.g., __MiniDexed -> TG1 -> Detune__ then you long-press to to go out of __Voice__ where you were before, then rotate the knob to select __Detune__, then click to open it.
 
-Note that clicking once brings you one layer back, e.g, from __Open MiniDexed -> TG1 -> Voice__ to __Open MiniDexed -> TG1__ 
-from where you can select __Voice__ and double-click to open __MiniDexed -> TG1 -> Voice__.
+Note that a long-press brings you one layer back, e.g, from __Open MiniDexed -> TG1 -> Voice__ to __Open MiniDexed -> TG1__ 
+from where you can select __Voice__ and click to open __MiniDexed -> TG1 -> Voice__.
 
 ### Exercise 1: Playing a voice
 
