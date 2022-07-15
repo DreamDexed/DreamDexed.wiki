@@ -3,6 +3,8 @@ In order to use menu-driven operation it is possible to attach an alphanumeric 1
 
 Depending on the contents of the file `performance.ini` on your SD card the default settings that are loaded when the instrument is switched on may vary.
 
+This page describes the default behavior of the rotary encoder and the button built into it. __NOTE:__ The actions for the buttons can be configured differently by editing `minidexed.ini`, for example a separate "back" button can be configured instead of a long-press.
+
 This is the menu when you switch on the device:
 
 ![image](https://user-images.githubusercontent.com/2480569/161439882-99932f84-5abb-4a43-9fd5-87fb491f12a2.png)
@@ -13,19 +15,19 @@ There are up to 8 tone generators (TG) that can be used simultaneously. To **sel
 
 The `<` and `>` symbols indicate that you can rotate the knob counter-clockwise and clockwise, respectively.
 
-Turn the knob counter-clockwise until TG1 is selected, then **double-click** the knob to open the submenu for that tone generator. You will see:
+Turn the knob counter-clockwise until TG1 is selected, then **Click** the knob to open the submenu for that tone generator. You will see:
 
 ![image](https://user-images.githubusercontent.com/2480569/161440099-f54c9def-527a-4b94-bb2b-3f9efa2df5bb.png)
 
-To **select another voice**, **double-click** the knob to open the voice submenu. You will see:
+To **select another voice**, **Click** the knob to open the voice submenu. You will see:
 
 ![image](https://user-images.githubusercontent.com/2480569/161440289-b8e3cac8-4675-4c66-b3f1-a8d162f77f1a.png)
 
 Turn the knob to select a voice.
 
-**To return to the menu "above", click the knob once.**
+**To return to the menu "above", long-press the knob.**
 
-You can always **return to the initial screen**, no matter where in the menu tree you are.  To do so, triple-click (press the knob three times) and the menu returns to the initial screen:
+You can always **return to the initial screen**, no matter where in the menu tree you are.  To do so, double-click and the menu returns to the initial screen:
 
 ![image](https://user-images.githubusercontent.com/2480569/161439882-99932f84-5abb-4a43-9fd5-87fb491f12a2.png)
 
@@ -37,7 +39,7 @@ While you are editing a parameter that applies to one of the Tone Generators (TG
 
 ## Menu tree
 
-Double-click to open a submenu, single-click to close it.
+Click to open a submenu, long-press to close it.
 
 * **MiniDexed**
   * **TG1** Contains parameters for Tone Generator 1
