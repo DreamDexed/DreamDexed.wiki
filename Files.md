@@ -71,6 +71,37 @@ LCDI2CAddress=0x00
 
 In this case, all other values in this section will be used.
 
+### Buttons
+
+```
+# GPIO Button Navigation
+#  Any buttons set to 0 will be ignored
+ButtonPinPrev=0
+ButtonActionPrev=
+ButtonPinNext=0
+ButtonActionNext=
+ButtonPinBack=11
+ButtonActionBack=longpress
+ButtonPinSelect=11
+ButtonActionSelect=click
+ButtonPinHome=11
+ButtonActionHome=doubleclick
+ButtonPinShortcut=11
+# (Shortcut doesn't have an action)
+```
+
+This section configures which pins are used for buttons, and which actions are triggered by which button actions (click, double-click, long-press). By default, the only button being used is the button that is built into the rotary encoder. Pins not used for buttons are set to `0` (disabled). `ButtonPinShortcut` defines the pin that is used for rotating the rotary encoder knob while the button is pressed. Probably you will want the button that is built into the rotary encoder to be used for shortcuts.
+
+### Timeouts
+
+```
+# Timeouts in milliseconds for double click and long press
+DoubleClickTimeout=400
+LongPressTimeout=400
+```
+
+Defines the timing for double-click and long-press actions. __NOTE:__ For logical reasons, `LongPressTimeout` cannot be lower than `DoubleClickTimeout` (if it is, then the higher value of the two will be used).
+
 ### KY-040 Rotary Encoder
 
 ```
@@ -78,7 +109,6 @@ In this case, all other values in this section will be used.
 EncoderEnabled=1
 EncoderPinClock=10
 EncoderPinData=9
-EncoderPinSwitch=11
 ```
 
 Configures the pinout for the optional KY-040 Rotary Encoder.
