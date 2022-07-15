@@ -44,7 +44,7 @@ The ES9023 based TeraDak.com board has been reported to work.
 
 UDA1334A based DACs also work.
 
-Possibly MAX98357 based Mono DACs with amplifiers also work (please let us know).
+MAX98357 based Mono DACs with built-in amplifiers also work (but according to [this](https://github.com/probonopd/MiniDexed/issues/309) volume is a bit low).
 
 User reported working and non-working hardware is being discussed [here](https://github.com/probonopd/MiniDexed/discussions/279).
 
