@@ -111,6 +111,8 @@ EncoderPinClock=10
 EncoderPinData=9
 ```
 
+(The key `EncoderPinSwitch` is no longer used as of June 15, 2022, and can be removed.)
+
 Configures the pinout for the optional KY-040 Rotary Encoder.
 
 * `EncoderEnabled` can be set to `0` if no encoder is attached.
