@@ -13,7 +13,7 @@ Paste (__Command-SHIFT-V__) the following:
 git checkout i2c # if you want to edit a particular branch
 git submodule update --init --recursive
 cd circle-stdlib/libs/circle
-git checkout ae22928 # develop
+git checkout c9a4815 # develop
 cd -
 wget -q https://developer.arm.com/-/media/Files/downloads/gnu-a/10.3-2021.07/binrel/gcc-arm-10.3-2021.07-x86_64-aarch64-none-elf.tar.xz
 tar xf *-aarch64-none-elf.tar.xz
@@ -37,7 +37,7 @@ mkdir -p kernels sdcard
 
 # Get develop branch of circle
 cd circle-stdlib/libs/circle
-git checkout ae22928 # develop
+git checkout c9a4815 # develop
 cd -
 
 # Recursively pull git submodules
