@@ -1,5 +1,9 @@
 ![Case](https://user-images.githubusercontent.com/2480569/169109422-3bea5b13-3a31-4f22-9c05-42ade11cafea.jpg)
 
+# 3d printable file
+
+![STL file](https://github.com/probonopd/MiniDexed/files/9184430/RPi_2_3_4.zip)
+
 ![Internals](https://user-images.githubusercontent.com/2480569/169115034-0be57842-79f9-4c41-a8c4-9db9e43f62c1.png)
 
 ![Drawing](https://user-images.githubusercontent.com/2480569/164023830-ebe5b3d2-2263-4dc0-a9b5-bcdf5c13f80a.png)
