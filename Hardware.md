@@ -2,7 +2,7 @@
 
 # 3d printable file
 
-![STL file](https://github.com/probonopd/MiniDexed/files/9184430/RPi_2_3_4.zip)
+[STL file](https://github.com/probonopd/MiniDexed/files/9184430/RPi_2_3_4.zip)
 
 ![Internals](https://user-images.githubusercontent.com/2480569/169115034-0be57842-79f9-4c41-a8c4-9db9e43f62c1.png)
 
