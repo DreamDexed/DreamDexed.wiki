@@ -1,6 +1,8 @@
 In order to use menu-driven operation it is possible to attach an alphanumeric 16x2 1602 LCD with a HD44780 compatible chipset
 [like this](https://www.berrybase.de/en/sensors-modules/displays/alphanumeric-displays/alphanumerisches-lcd-16x2-gr-252-n/gelb) and a rotary encoder [like this](https://www.berrybase.de/en/components/passive-components/potentiometer/rotary-encoder/drehregler/rotary-encoder-mit-breakoutboard-ohne-gewinde-und-mutter) to the Raspberry Pi. This is optional. You can use the instrument without such a display and rotary encoder, but in this case you will need to configure the instrument using MIDI commands and/or configuration files edited on a computer.
 
+Instead of a rotary encoder, you can also use a set of 4 button switches configured in a "cursor keys" arrangement (up, down, left, right). In this case, you need to press the corresponding keys instead of operating the rotary encoder.
+
 Depending on the contents of the file `performance.ini` on your SD card the default settings that are loaded when the instrument is switched on may vary.
 
 This page describes the default behavior of the rotary encoder and the button built into it. __NOTE:__ The actions for the buttons can be configured differently by editing `minidexed.ini`, for example a separate "back" button can be configured instead of a long-press.
