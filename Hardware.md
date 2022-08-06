@@ -22,9 +22,18 @@ Thanks __@diyelectromusic__ ([Details](https://github.com/probonopd/MiniDexed/is
 
 # Display
 
+## 16x2 LCD
+
 [LCD1602 display](https://www.berrybase.de/en/sensors-modules/displays/alphanumeric-displays/alphanumerisches-lcd-16x2-gr-252-n/gelb) or similar. Midas MCOB21605C1V-EWP OLED is also known to work. Both "raw" displays and displays with an i2c "backpack" are supported by the software. So you can get a display with or without an i2c "backpack" board. An an i2c "backpack" board greatly simplifies the setup because fewer physical connections need to be made.
 
 An an i2c "backpack" board comes with a built-in potentiometer to adjust contrast. If you are not using An an i2c "backpack" board, you can use a 10k potentiometer between the contrast pin (V0) and GND. The contrast varies with a changing environment temperature. If you don't have a 10k potentiometer at hand, a 2.2k resistor may also do the job, but you may have to experiment with the exact value. If you have a display with an i2c "backpack" PCB, there is already a contrast potentiometer installed.
+
+## SSD1306 128x32 and 128x64 i2c OLED
+
+These displays can be used via i2c. Currently there is only text mode supported, but any work that would allow us to show graphical representations of the algorithms would be highly welcome!
+
+![image](https://user-images.githubusercontent.com/2480569/183244459-15601fde-1e42-4e2f-8208-13a7a69071bc.png)
+![image](https://user-images.githubusercontent.com/2480569/183244462-5aa703a7-e1ca-48e0-950f-6738bf38b7bc.png)
 
 # Rotary Encoder
 
