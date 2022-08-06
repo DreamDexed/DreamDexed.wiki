@@ -60,6 +60,16 @@ Click to open a submenu, long-press to close it.
       * **Mode** Can be set to Fingered (portamento is applied only when the second note is pressed before releasing the first note, "legato") or Full time (portamento is always applied) :pencil2: _Note: This is not correctly implemented in synth_dexed yet_
       * **Glissando** Can be set to On (the glide in pitch occurs in discrete steps) or Off (a normal continuous glide "portamento" effect is produced). This effect is best heard with a slower time and when two widely separated notes are played one after the other
       * **Time** Can be set from 0 (default, changes in pitch are immediate) to 99 (maximum time, changes in pitch are slow)
+    * **Poly/Mono** Enable and disable monophonic (single note synth with upper note priority) or polyphonic mode of the Tone Generator
+    * **Modulation** Allows to set (on and off) modulation wheel, foot controllers, breath controller and after touch targets. For any of this controllers there are three main components of voice to witch LFO modulation can be applied: to the PITCH, to the AMPLITUDE and to EG (Envelope Generator) BIAS. Each operator may or may not be programmed to be sensitive to modulation sources. Range parameter. Some settings could result in little or no audible sound, especially when EG BIAS is On.
+      * **Mod. Wheel** 
+        * **Range** Allows to set the amount of effect that will be applied to one or more than one of Pitch, Amplitude, EG Bias. Can be set from 0 (no effect) to 99 (maximum effect)
+        * **Pitch** Can be set to Off or On (default)
+        * **Amplitude** Can be set to Off (default) or On
+        * **EG Bias** Envelope Generator Can be set to Off (default) or On
+      * **Foot Control** (as *Mod. Wheel* above) but *Pitch* is Off (default)
+      * **Breath Control** (as *Mod. Wheel* above) but *Pitch* is Off (default)
+      * **Aftertouch**  (as *Mod. Wheel* above) but *Pitch* is Off (default)
     * **Channel** Specifies which MIDI receiving channel number the selected Tone Generator (TG) reacts on. Can be set from 1 to 16, Omni (react to all MIDI channels), or Off (react to no MIDI channels)
     * **Edit Voice** Allows the parameters of the loaded voice to be edited
       * **OP1** Contains parameters for Operator 1
@@ -109,6 +119,7 @@ Click to open a submenu, long-press to close it.
       * **LFO Wave** Determines which of six waveforms is used for the Low Frequency Oscillator (LFO). Can be set to _Triangle_, _Saw down_, _Saw up_, _Square_, _Sine_, _Sample/Hold_
       * **P Mod Sens.** Pitch Modulation Sensitivity, determines how strongly the modulation wheel affects the sound. This results in pitch changes (vibrato effects). Can be set from 0 (no response to modulation wheel) to 7 (maximum response)
       * **Transpose** Transposes pitch. Can be set from -2 to +2 octaves in semitone steps with C3 as the default
+      * **Name** Change current voice name. This will not change voice `.syx` files but will be saved in performance files; see __Performance__ menu
   * **TG2** (same structure as _TG1_ above)
   * **TG3** (same structure as _TG1_ above)
   * **TG4** (same structure as _TG1_ above)
