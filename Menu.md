@@ -126,8 +126,15 @@ Click to open a submenu, long-press to close it.
     * **Low pass** Sets the output/master lowpass filter, useful for darkening the reverb sound
     * **Diffusion** Lower settings will make the reverb tail more "echoey", optimal value 0.65
     * **Level** Sets the amount of reverb applied overall
-* **Save**
-  * **Performance** Saves the performance configuration to `performance.ini`, comments in an existing file will be overwritten
+* **Performance**
+  * **Load** Loads a saved performance file wither from `performance.ini` or from the `performance` directory. The flag "[L]" at the upper left of the display indicate the currently loaded performance file
+    * **Default** Loads `performance.ini`
+    * **[Other entries]** Load the respective file from the `performance` directory
+  * **Save** Saves the performance configuration
+    * **Overwrite** Writes changes to the currently loaded performance file, overwriting it
+    * **New** Create a new performance file. By default a suggested name will be generated, but it can be edited before the new file will be created. To do that, Push select (= down) button and move rotary encoder or increment/decrement (= left/right) buttons to move cursor. Select (= down) to confirm and back (= up) to abort
+    * **Set as default** Saves the current performance parameters to the default `performance.ini` file, overwriting it. This performance will be loaded each time the device is turned on
+  * **Delete** Deletes the currently loaded performance file. Note that the `performance.ini` default performance file cannot be deleted
 
 ## Notes
 
