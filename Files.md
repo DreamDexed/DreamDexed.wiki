@@ -71,6 +71,27 @@ LCDI2CAddress=0x00
 
 In this case, all other values in this section will be used.
 
+### SSD1306 OLED
+
+```
+# SSD1306 LCD
+# For a 128x32 display, set LCDColumns=20; LCDRows=2
+# For a 128x64 display, set LCDColumns=20; LCDRows=4
+SSD1306LCDI2CAddress=0x0
+SSD1306LCDWidth=128
+SSD1306LCDHeight=32
+
+# Default is 16x2 display (e.g. HD44780)
+LCDColumns=16
+LCDRows=2
+```
+
+Configures the optional SSD1306 based OLED. 128x32 and 128x64 display modules with i2c can be used, but currently only 128x32 pixels are used for text mode; contributions to graphically display the selected alogrithm would be very welcome.
+
+* If you use a SSD1306 based OLED, set `SSD1306LCDI2CAddress` to the i2c address of the particular module, usually `0x3c`
+* For a 128x32 display, set `LCDColumns=20` and `LCDRows=2`
+* For a 128x64 display, set `LCDColumns=20` and `LCDRows=4`
+
 ### Buttons
 
 ```
