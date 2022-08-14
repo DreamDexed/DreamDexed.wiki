@@ -10,8 +10,8 @@ All channel voice messages will act on a specific MIDI channel and will thus app
 |Note On | 0x90 | 0..127 ||
 |Control Change | 0xB0 | Various | See table below|
 |Program Change | 0xC0 | 0..127 | Only if MIDIRXProgramChange=1 in minidexed.ini|
-|Pitch Bend | 0xE0 | tbd ||
-
+|Pitch Bend | 0xE0 | 0..16383 ||
+|Aftertouch | 0xD0 |  0..127 ||
 ## MIDI Channel Control Change Messages
 
 All channel control change messages will act on a specific MIDI channel and will thus apply to any Tone Generators (TGs) listening on that specific MIDI channel and any TGs in MIDI OMNI Mode.
@@ -19,7 +19,9 @@ All channel control change messages will act on a specific MIDI channel and will
 |MIDI CC| Decimal| Hex| Values| Notes|
 |---|---|---|---|---|
 |Bank Select (MSB)| CC#00| 0x00| 0..127| Recognised, but not used|
-|Modulation| CC#01| 0x01| 0..127||
+|Mod Wheel| CC#01| 0x01| 0..127||
+|Breath Control| CC#02| 0x02| 0..127||
+|Foot Control| CC#04| 0x04| 0..127||
 |Channel Volume| CC#07| 0x07| 0..127|Local volume for a specific MIDI channel|
 |Pan| CC#10| 0x0A | 0..127||
 |Bank Select (LSB)| CC#32| 0x20| 0..127| Changes the voice bank in use.  Currently up to 128 banks are supported (see [Voice Data Syx Files](https://github.com/probonopd/MiniDexed/wiki/Files#voice-data-syx-files))|
