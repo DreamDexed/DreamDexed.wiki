@@ -160,3 +160,23 @@ git add Synth_Dexed
 git commit -m "Update Synth_Dexed"
 git push origin enable-filter
 ```
+
+## MiniDexed Scheduling and Architecture
+
+On a V1 Raspberry Pi (single core) naturally all functions have to be run from within the same core process, but on a multi-core Raspberry Pi, the cores are used as follows:
+* Core 0: Initalization; IO (MIDI, buttons, encoders, etc) and user interface handling.
+* Core 1: Two tone generators; mixing; effects; audio output
+* Core 2: Three tone generators
+* Core 3: Three tone generators
+
+The following are the main code modules and classes to make all this happen:
+* **main.cpp**: starts the Circle kernel.
+* **kernel.cpp**: the main boot initialization code and the main Run process.
+* **minidexed.cpp**: the main synthesizer logic: key functions being Initialize(), Process(), Run() (if on a multi-core Raspberry Pi), and ProcessSound().
+* **userinterface.cpp**: handles the main UI IO and display: key functions being Initialize(), Process(), DisplayWrite() and event handlers for the encoder and buttons.
+* **uimenu.cpp**: the main UI event handler that either acts on menu events from the UI code; navigates through the user interface menus; or acts on menu items Handler() functions.
+
+The main threads of execution and linkage are shown semi-graphically below.
+
+![MiniDexed-Structure](https://user-images.githubusercontent.com/68612569/186002564-24de9984-5bd3-4369-8efb-b765b35ddd71.png)
+
