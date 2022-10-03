@@ -123,6 +123,27 @@ LongPressTimeout=400
 
 Defines the timing for double-click and long-press actions. __NOTE:__ For logical reasons, `LongPressTimeout` cannot be lower than `DoubleClickTimeout` (if it is, then the higher value of the two will be used).
 
+### MIDI Button Navigation
+
+This section allows you to use physical buttons on your MIDI controller (like a MIDI keyboard) as the buttons for MiniDexed, instead of or in addition to a rotary encoder and/or GPIO buttons.
+
+```
+# MIDI Button Navigation
+#  Specify MIDI CC to act as a button
+#  NB: Off < 64 < ON
+# CC channel: 0=OFF; 1-16 MIDI Ch; >16 Omni
+MIDIButtonCh=17
+MIDIButtonPrev=00
+MIDIButtonNext=02
+MIDIButtonBack=03
+MIDIButtonSelect=04
+MIDIButtonHome=06
+```
+
+ __NOTE:__ Need to set `MIDIButtonCh=17` if MiniDexed should react to these buttons when the MIDI controller is set to any MIDI channel. Also need to define the number of the Control Change message the respective button on the MIDI controller is sending.
+
+ __NOTE:__ The MIDI controller may need to be configured so that it does not "Toggle" but "Trigger/Release". Please refer to the documentation of your MIDI controller. (This has been tested on the Nektar Impact LX61+.)
+
 ### KY-040 Rotary Encoder
 
 ```
