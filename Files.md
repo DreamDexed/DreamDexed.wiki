@@ -140,6 +140,8 @@ MIDIButtonSelect=04
 MIDIButtonHome=06
 ```
 
+This section configures which MIDI Control Change (CC) message to listen to.
+
  __NOTE:__ Need to set `MIDIButtonCh=17` if MiniDexed should react to these buttons when the MIDI controller is set to any MIDI channel. Also need to define the number of the Control Change message the respective button on the MIDI controller is sending.
 
  __NOTE:__ The MIDI controller may need to be configured so that it does not "Toggle" but "Trigger/Release". Please refer to the documentation of your MIDI controller. (This has been tested on the Nektar Impact LX61+.)
