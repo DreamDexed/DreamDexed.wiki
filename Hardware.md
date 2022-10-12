@@ -95,6 +95,7 @@ You will need to assemble a very simple hardware circuit, consisting of an Optoc
 
 This circuit was successfully tested on a Raspberry Pi 1B+ .
 
+__Please note:__ There are reports that the circuit above is not optimal. Please see [this discussion](https://github.com/probonopd/MiniDexed/discussions/279?notification_referrer_id=NT_kwDOACXZubIzNzc2Mjc4OTg0OjI0ODA1Njk#discussioncomment-3826300). Improvements of this wiki welcome!
 
 
 
