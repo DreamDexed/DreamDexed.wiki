@@ -28,6 +28,10 @@ Thanks __@diyelectromusic__ ([Details](https://github.com/probonopd/MiniDexed/is
 
 An an i2c "backpack" board comes with a built-in potentiometer to adjust contrast. If you are not using An an i2c "backpack" board, you can use a 10k potentiometer between the contrast pin (V0) and GND. The contrast varies with a changing environment temperature. If you don't have a 10k potentiometer at hand, a 2.2k resistor may also do the job, but you may have to experiment with the exact value. If you have a display with an i2c "backpack" PCB, there is already a contrast potentiometer installed.
 
+Pinout with backpack (thanks @Banana71):
+
+![](https://user-images.githubusercontent.com/104296205/197457928-df7c8fba-02d6-473b-b433-bdd2e3713bb3.png)
+
 ## SSD1306 128x32 and 128x64 i2c OLED
 
 Alternatively, there is (preliminary) support for SSD1306 128x32 and 128x64 i2c OLEDs. These displays can be used via i2c. Currently there is only text mode supported, but any work that would allow us to show graphical representations of the algorithms would be highly welcome!
