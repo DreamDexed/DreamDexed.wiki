@@ -213,3 +213,16 @@ sysex/voice/000001_filename.syx
 The number (000000, 000001) corresponds to the "bank" number (in decimal) used when selecting voices for the tone generators via the menu.  "filename" is used as the name for the voice bank.  Any errors in reading voice data will be printed to an attached display, so if there are voices missing, or no voices at all, check for errors such as "Directory sysex/voice not found", "Invalid filename format" or "Invalid size or format" on startup.
 
 There is a script `getsysex.sh` that can download some `.syx` files and place them into the `sysex/voice` directory with working names for you automatically.
+
+
+## performance.ini
+
+The default performance.ini file is in root and will load while startup the miniDexed.
+Switchable performances files must be saved in a "performance" named folder.
+
+```
+performance/000000_filename.ini
+performance/000001_filename.ini
+...
+```
+The format file name must be: XXXXXX_filename.ini, XXXXXX is the incremental index and Name can't exced 14 characters. Example: 000001_Perf1.ini.
