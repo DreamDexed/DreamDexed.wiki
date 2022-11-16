@@ -217,7 +217,7 @@ There is a script `getsysex.sh` that can download some `.syx` files and place th
 
 ## performance.ini
 
-The default performance.ini file is in root and will load while startup the miniDexed.
+The default performance.ini file is located in root and will load while startup the miniDexed.
 Switchable performances files must be saved in a "performance" named folder.
 
 ```
