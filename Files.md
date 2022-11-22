@@ -221,8 +221,8 @@ The default performance.ini file is located in root and will load while startup 
 Switchable performances files must be saved in a "performance" named folder.
 
 ```
-performance/000000_filename.ini
-performance/000001_filename.ini
+performance/000000_Perf000000.ini
+performance/000001_Perf000001.ini
 ...
 ```
-The format file name must be: XXXXXX_filename.ini, XXXXXX is the incremental index and Name can't exced 14 characters. Example: 000001_Perf1.ini.
+The format file name must be: XXXXXX_filename.ini, XXXXXX is the incremental index and Name can't exced 14 characters. Example: 000001_Perf000001.ini.
