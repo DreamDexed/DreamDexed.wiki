@@ -198,6 +198,10 @@ usb_hid.disable()
 usb_midi.enable()
 ```
 
+### Workaround for Roland MIDI devices
+
+Some Roland MIDI devices interpret the "All Notes Off" MIDI command differently. Set `IgnoreAllNotesOff=1` in `minidexed.ini` as a workaround ([more information](https://github.com/probonopd/MiniDexed/issues/356)).
+
 ## Voice data (`.syx` files)
 
 Voice data (the contents of cartridges) can be put as `.syx` files into the `sysex/voice/` directory on the SD card.  This isn't part of the release, so has to be created separately.
