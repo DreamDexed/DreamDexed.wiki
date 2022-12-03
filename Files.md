@@ -146,6 +146,8 @@ This section configures which MIDI Control Change (CC) message to listen to.
 
  __NOTE:__ The MIDI controller may need to be configured so that it does not "Toggle" but "Trigger/Release". Please refer to the documentation of your MIDI controller. (This has been tested on the Nektar Impact LX61+.)
 
+It is possible to use NoteOn/NoteOff messages as "MIDI buttons" too. This may be useful if your MIDI controller has no other buttons and you need to use some white/black keys as buttons. Turn this functionality on with `MIDIButtonNotes=1`, then set the `MIDIButton` values to MIDI note numbers - e.g. `60`, `62`, `64`, `65`, `67` for C4-G4.
+
 ### KY-040 Rotary Encoder
 
 ```
