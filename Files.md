@@ -133,6 +133,7 @@ This section allows you to use physical buttons on your MIDI controller (like a 
 #  NB: Off < 64 < ON
 # CC channel: 0=OFF; 1-16 MIDI Ch; >16 Omni
 MIDIButtonCh=17
+MIDIButtonNotes=0
 MIDIButtonPrev=00
 MIDIButtonNext=02
 MIDIButtonBack=03
