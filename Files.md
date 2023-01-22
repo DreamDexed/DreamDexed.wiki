@@ -35,7 +35,7 @@ Configures MIDI settings.
 * `MIDIBaudRate` determines the speed of the MIDI bus. Should normally be left at `31250`
 * `MIDIThru` can be used to forward MIDI messages which MiniDexed is receiving, e.g., from a MIDI controller such as a keyboard, to another device attached to MiniDexed, such as a computer or tablet. Please see [MIDI-Thru](MIDI-Thru) for details
 * `MIDIRXProgramChange` determines whether MIDI Program Change messages are received. If set to `1`, MIDI Program Change messages are received, if set to `0`, they are ignored
-* `MIDIAutoVoiceDumpOnPC` determines whether MIDI sysex dumps are sent when the program is changed. This can be useful, e.g., when MiniDexed is connected to a computer with Dexed or another tool that allows voices to be edited. If set to `1`, MIDI sysex dumps are sent, if set to `0`, they are not sent. Please see [#386](https://github.com/probonopd/MiniDexed/issues/386) for details
+* `MIDIAutoVoiceDumpOnPC` determines whether MIDI sysex dumps are sent when the program is changed. This can be useful, e.g., when MiniDexed is connected to a computer with Dexed or another tool that allows voices to be edited, as it provides a means to keep the tool's display in sync with what is happening on MiniDexed.  But it isn't desirable in all circumstances as it does result in extra MIDI data being sent out to all MIDI OUT interfaces every time a voice is selected. If set to `1`, MIDI sysex dumps are sent, if set to `0`, they are not sent. Please see [#386](https://github.com/probonopd/MiniDexed/issues/386) for details
 
 ### HD44780 LCD
 
@@ -97,7 +97,7 @@ Configures the optional SSD1306 based OLED. 128x32 and 128x64 display modules wi
 * For a 128x64 display, set `LCDColumns=20` and `LCDRows=4`
 
 
-If you use a SSD1306 based display, qou can rotate and mirror the display in the following ways:
+If you use a SSD1306 based display, you can rotate and mirror the display in the following ways:
 
 * To rotate the display by 180 degrees, set `SSD1306LCDRotate=1`
 * To mirror the display along the short axis, set `SSD1306LCDMirror=1`
