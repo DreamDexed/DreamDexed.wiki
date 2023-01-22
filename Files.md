@@ -82,6 +82,8 @@ In this case, all other values in this section will be used.
 SSD1306LCDI2CAddress=0x0
 SSD1306LCDWidth=128
 SSD1306LCDHeight=32
+SSD1306LCDRotate=0
+SSD1306LCDMirror=0
 
 # Default is 16x2 display (e.g. HD44780)
 LCDColumns=16
@@ -93,6 +95,13 @@ Configures the optional SSD1306 based OLED. 128x32 and 128x64 display modules wi
 * If you use a SSD1306 based OLED, set `SSD1306LCDI2CAddress` to the i2c address of the particular module, usually `0x3c`
 * For a 128x32 display, set `LCDColumns=20` and `LCDRows=2`
 * For a 128x64 display, set `LCDColumns=20` and `LCDRows=4`
+
+
+If you use a SSD1306 based display, qou can rotate and mirror the display in the following ways:
+
+* To rotate the display by 180 degrees, set `SSD1306LCDRotate=1`
+* To mirror the display along the short axis, set `SSD1306LCDMirror=1`
+* To mirror the display along the long axis, set both `SSD1306LCDMirror=1` and `SSD1306LCDRotate=1`
 
 ### Buttons
 
