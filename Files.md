@@ -235,6 +235,8 @@ There is a script `getsysex.sh` that can download some `.syx` files and place th
 
 ## performance.ini
 
+The minidexed is 8-parts multitimbral and each of these tone generators (TG1 - TG8) can be parameterized. All settings (and someone more) that can be made on the miniDexed are saved in the Performance.ini. Voice, Bank, PAN, Detune, Volume, Cutoff, MidiChannel,.....
+Even the changes to the voice data are saved here.
 The default performance.ini file is located in root and will load while startup the miniDexed.
 Switchable performances files must be saved in a "performance" named folder.
 
