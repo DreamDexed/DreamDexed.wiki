@@ -47,6 +47,7 @@ To improve precision, solder in 2 10nf capacitors: CLK to ground and DT to groun
 
 ![KY-040 Kondensatoren small](https://user-images.githubusercontent.com/104296205/219660134-614f4633-b2ed-4928-979d-0c96abf0907c.jpg)
 
+Sample picture: KY-040 with two 10nF capacitors
 
 # Audio
 
