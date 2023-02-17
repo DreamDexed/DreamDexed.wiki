@@ -45,9 +45,13 @@ Alternatively, there is (preliminary) support for SSD1306 128x32 and 128x64 i2c 
 
 To improve precision, solder in 2 10nf capacitors: CLK to ground and DT to ground. Some breakout boards may even have empty pads for 0603 size capacitors to be soldered in.
 
+![KY-040 Kondensatoren small](https://user-images.githubusercontent.com/104296205/219660134-614f4633-b2ed-4928-979d-0c96abf0907c.jpg)
+
+
 # Audio
 
 The headphone jack on the Raspberry Pi is known to produce very low quality, noisy sound. Hence it is suitable for functional testing at best. For everything else, you need to either use an i2c DAC or HDMI audio.
+
 
 ## i2c DAC
 
