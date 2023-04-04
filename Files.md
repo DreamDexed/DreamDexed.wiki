@@ -236,12 +236,18 @@ The number (000000, 000001) corresponds to the "bank" number (in decimal) used w
 
 There is a script `getsysex.sh` that can download some `.syx` files and place them into the `sysex/voice` directory with working names for you automatically.
 
+Note: At present there is no way to save voice parameters back to specific banks, but the "live" voice parameter settings can be saved as part of a "performance" (see below).
+
 
 ## performance.ini
 
-The minidexed is 8-parts multitimbral and each of these tone generators (TG1 - TG8) can be parameterized. All settings (and someone more) that can be made on the miniDexed are saved in the Performance.ini. Voice, Bank, PAN, Detune, Volume, Cutoff, MidiChannel,.....
-Even the changes made under "Edit Voice" are also saved in Performance.ini.
-The default performance.ini file is located in root and will load while startup the miniDexed.
+MiniDexed is 8-parts multitimbral and each of these tone generators (TG1 - TG8) can be parameterized. All settings that can be made on the MiniDexed can be saved in a performance.ini file.  This includes voice, bank (although see next comment), PAN, detune, volume, cutoff, MIDI channel and so on.
+
+Any changes made under "Edit Voice" are also saved in Performance.ini but note that these changes override any bank or voice numbers stored.
+
+In fact when a performance is saved all currently "live" voice data, whether an edited voice or a voice loaded from a bank, will always be written out to the performance.ini file and when loaded back in it will always take precedence over any bank or voice number specified in the file.  The consequence of this is that if a performance.ini file is edited by hand (i.e. away from MiniDexed directly from the SD card) and the bank and voice numbers changed, then the VoiceDataX lines will have to be cleared for the bank and voice settings to take effect.  The VoiceData will be recreated from the "live" voice whenever the performance is next saved.
+
+The default performance.ini file is located in root and will load while MiniDexed starts up.
 Switchable performances files must be saved in a "performance" named folder.
 
 ```
@@ -249,4 +255,4 @@ performance/000000_Perf000000.ini
 performance/000001_Perf000001.ini
 ...
 ```
-The format file name must be: XXXXXX_filename.ini, XXXXXX is the incremental index and Name can't exced 14 characters. Example: 000001_Perf000001.ini.
+The format file name must be: XXXXXX_filename.ini, XXXXXX is the incremental index and Name can't exceed 14 characters. Example: 000001_Perf000001.ini.
