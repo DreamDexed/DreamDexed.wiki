@@ -98,15 +98,24 @@ As a result, one can e.g., send MIDI from another computer to MiniDexed.
 
 ## Classic MIDI input
 
-Thanks to Raspberry Pi builtin serial port, MiniDexed will happily accept Classic MIDI messages.
+Thanks to Raspberry Pi builtin serial port, MiniDexed will happily accept Classic MIDI messages. There are a number of options for this.  The following have been shown to work:
+* [Clumsy MIDI Interface](https://github.com/gmcn42/clumsyMIDI)
+* [MiniDexed Raspberry Pi IO Board](https://diyelectromusic.wordpress.com/2022/07/28/minidexed-raspberry-pi-io-board/)
+* _Add other MIDI interface modules here..._
 
-You will need to assemble a very simple hardware circuit, consisting of an Optocoupler, a diode and a couple of resistors.
+An alternative DIY MIDI IN circuit can be constructed using an optocoupler, diode and resistors.  This is the circuit [recommended](https://diyelectromusic.wordpress.com/2021/02/15/midi-in-for-3-3v-microcontrollers/) by [@diyelectromusic](https://github.com/diyelectromusic) for use with 3V3 logic levels:
+
+![DIY MIDI Receive 3 3V - v2_schem](https://user-images.githubusercontent.com/68612569/229879837-d506823b-90cc-4708-a602-c026204f2dc2.png)
+
+There is a discussion relating to [DIY MIDI OUT for 3V3 systems here](https://diyelectromusic.wordpress.com/2021/01/23/midi-micropython-and-the-raspberry-pi-pico/).
+
+**Warning**: DO NOT use any of the 5V logic level circuits you'll find on the Internet (e.g. those using the 6N138 at 5V designed for use with an Arduino).  Feeding a 5V RX level from an optocoupler into the Raspberry Pi's RX pin will damage the Pi.
+
+Below is the original circuit described for use with MiniDexed that was apparently successfully tested on a Raspberry Pi 1B+ but that has had reports of possibly not being optimal. Please see [this discussion](https://github.com/probonopd/MiniDexed/discussions/279?notification_referrer_id=NT_kwDOACXZubIzNzc2Mjc4OTg0OjI0ODA1Njk#discussioncomment-3826300).
 
 ![classicMidi](https://user-images.githubusercontent.com/191885/165715002-9deffc1c-37e0-4f0e-a279-4e9cb55b7bbb.png)
 
-This circuit was successfully tested on a Raspberry Pi 1B+ .
 
-__Please note:__ There are reports that the circuit above is not optimal. Please see [this discussion](https://github.com/probonopd/MiniDexed/discussions/279?notification_referrer_id=NT_kwDOACXZubIzNzc2Mjc4OTg0OjI0ODA1Njk#discussioncomment-3826300). Improvements of this wiki welcome!
 
 
 
