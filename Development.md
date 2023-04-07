@@ -33,13 +33,11 @@ git clone https://github.com/probonopd/MiniDexed
 cd MiniDexed
 mkdir -p kernels sdcard
 
-# Get develop branch of circle
-cd circle-stdlib/libs/circle
-git checkout c9a4815 # develop
-cd -
-
 # Recursively pull git submodules
 git submodule update --init --recursive
+
+# Get particular git commits of the submodules
+sh -ex submod.sh
 
 # Install toolchain
 if [ "${RPI}" -gt 2 ]
