@@ -9,7 +9,7 @@ All channel voice messages will act on a specific MIDI channel and will thus app
 |Note Off| 0x80 | 0..127 ||
 |Note On | 0x90 | 0..127 ||
 |Control Change | 0xB0 | Various | See table below|
-|Program Change | 0xC0 | 0..127 | Only if MIDIRXProgramChange=1 in minidexed.ini|
+|Program Change | 0xC0 | 0..127 | Only if MIDIRXProgramChange=1 in minidexed.ini.<br>Responds to 0..127 if ExpandPCAcrossBanks=1<br>Responds to 0..31 if ExpandPCAcrossBanks=0<br>([Details here](https://github.com/probonopd/MiniDexed/wiki/Files#midi))|
 |Pitch Bend | 0xE0 | 0..16383 ||
 |Aftertouch | 0xD0 |  0..127 ||
 ## MIDI Channel Control Change Messages
