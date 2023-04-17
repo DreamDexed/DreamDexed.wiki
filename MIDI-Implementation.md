@@ -18,13 +18,13 @@ All channel control change messages will act on a specific MIDI channel and will
 
 |MIDI CC| Decimal| Hex| Values| Notes|
 |---|---|---|---|---|
-|Bank Select (MSB)| CC#00| 0x00| 0..127| Recognised, but not used|
+|Bank Select (MSB)| CC#00| 0x00| 0..127| Most significant 7-bits of the 14-bit bank number (0..16383)|
 |Mod Wheel| CC#01| 0x01| 0..127||
 |Breath Control| CC#02| 0x02| 0..127||
 |Foot Control| CC#04| 0x04| 0..127||
 |Channel Volume| CC#07| 0x07| 0..127|Local volume for a specific MIDI channel|
 |Pan| CC#10| 0x0A | 0..127||
-|Bank Select (LSB)| CC#32| 0x20| 0..127| Changes the voice bank in use.  Currently up to 128 banks are supported (see [Voice Data Syx Files](https://github.com/probonopd/MiniDexed/wiki/Files#voice-data-syx-files))|
+|Bank Select (LSB)| CC#32| 0x20| 0..127| Least significant 7-bits of the 14-bit bank number (0..16383) (see [Voice Data Syx Files](https://github.com/probonopd/MiniDexed/wiki/Files#voice-data-syx-files))|
 |Sustain| CC#64| 0x40| 0..127| <=63 = OFF; >=64 = ON|
 |Sound Controller 2| CC#71| 0x47| 0..127| Filter resonance|
 |Sound Controller 5| CC#74| 0x4A| 0..127| Filter cut-off|
