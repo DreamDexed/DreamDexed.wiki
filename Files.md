@@ -227,17 +227,20 @@ Voice data (the contents of cartridges) can be put as `.syx` files into the `sys
 The files have to be numbered and named in this way:
 
 ```
-sysex/voice/000000_filename.syx
 sysex/voice/000001_filename.syx
+sysex/voice/000002filename.syx
 ...
 ```
 
-The number (000000, 000001) corresponds to the "bank" number (in decimal) used when selecting voices for the tone generators via the menu.  "filename" is used as the name for the voice bank.  Any errors in reading voice data will be printed to an attached display, so if there are voices missing, or no voices at all, check for errors such as "Directory sysex/voice not found", "Invalid filename format" or "Invalid size or format" on startup.
+The number (000001, 000002) corresponds to the "bank" number (in decimal) used when selecting voices for the tone generators via the menu.  "filename" is used as the name for the voice bank.  Bank numbers go from 00001 to 16384, giving a total of 16384 banks supported.  Note that loading more than a few hundred banks from the same directory will be slow, so it is recommended that subdirectories are used to categorise banks and speed up loading.
+
+Any errors in reading voice data will be printed to an attached display, so if there are voices missing, or no voices at all, check for errors such as "Directory sysex/voice not found", "Invalid filename format" or "Invalid size or format" on startup.
 
 There is a script `getsysex.sh` that can download some `.syx` files and place them into the `sysex/voice` directory with working names for you automatically.
 
 Note: At present there is no way to save voice parameters back to specific banks, but the "live" voice parameter settings can be saved as part of a "performance" (see below).
 
+Voice banks should be in the VMEM (compressed) format and should be in banks of 32 voices each, each voice being 128 bytes in size.  The system will support sysex files with a header (4104 bytes in size) and optionally (if HeaderlessSysExVoices=1) files without a header (4096 bytes in size).  Files with headers are recommended as MiniDexed is then able to confirm they are Yamaha voice files on loading.
 
 ## performance.ini
 
