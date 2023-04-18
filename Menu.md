@@ -7,11 +7,11 @@ Depending on the contents of the file `performance.ini` on your SD card the defa
 
 This page describes the default behavior of the rotary encoder and the button built into it. __NOTE:__ The actions for the buttons can be configured differently by editing `minidexed.ini`, for example a separate "back" button can be configured instead of a long-press.
 
-This is the menu when you switch on the device:
+This is the menu when you switch on the device on a multi-core Raspberry Pi (i.e. not Pi 1 or V1 Zero):
 
 ![image](https://user-images.githubusercontent.com/2480569/161439882-99932f84-5abb-4a43-9fd5-87fb491f12a2.png)
 
-There are up to 8 tone generators (TG) that can be used simultaneously. To **select another tone generator**, rotate the knob. The `>` symbol indicates that you can rotate the knob clockwise. if you do, the display changes from "TG1" to "TG2" and other tone generators:
+There are up to 8 tone generators (TG) that can be used simultaneously (Pi 2 onwards, Pi 1 only supports a single TG). To **select another tone generator**, rotate the knob. The `>` symbol indicates that you can rotate the knob clockwise. if you do, the display changes from "TG1" to "TG2" and other tone generators:
 
 ![image](https://user-images.githubusercontent.com/2480569/161439944-952d32b8-2d1d-42bd-aeca-578ae96ca2a8.png)
 
@@ -21,7 +21,7 @@ Turn the knob counter-clockwise until TG1 is selected, then **Click** the knob t
 
 ![image](https://user-images.githubusercontent.com/2480569/161440099-f54c9def-527a-4b94-bb2b-3f9efa2df5bb.png)
 
-To **select another voice**, **Click** the knob to open the voice submenu. You will see:
+This is also the default "home" menu for a single-core Raspberry Pi that only supports a single TG.  To **select another voice**, **Click** the knob to open the voice submenu. You will see:
 
 ![image](https://user-images.githubusercontent.com/2480569/161440289-b8e3cac8-4675-4c66-b3f1-a8d162f77f1a.png)
 
@@ -120,14 +120,14 @@ Click to open a submenu, long-press to close it.
       * **P Mod Sens.** Pitch Modulation Sensitivity, determines how strongly the modulation wheel affects the sound. This results in pitch changes (vibrato effects). Can be set from 0 (no response to modulation wheel) to 7 (maximum response)
       * **Transpose** Transposes pitch. Can be set from -2 to +2 octaves in semitone steps with C3 as the default
       * **Name** Change current voice name. This will not change voice `.syx` files but will be saved in performance files; see __Performance__ menu
-  * **TG2** (same structure as _TG1_ above)
+  * **TG2** (same structure as _TG1_ above) - NB: TG2-8 only appear on a multi-core Raspberry Pi (Pi 2 onwards).
   * **TG3** (same structure as _TG1_ above)
   * **TG4** (same structure as _TG1_ above)
   * **TG5** (same structure as _TG1_ above)
   * **TG6** (same structure as _TG1_ above)
   * **TG7** (same structure as _TG1_ above)
   * **TG8** (same structure as _TG1_ above)
-* **Effects** NOTE: This functionality is not part of the DX7/TX816 series of instruments
+* **Effects** NOTE: This functionality is not part of the DX7/TX816 series of instruments. It is only available on a multi-core Raspberry Pi (Pi 2 onwards).
   * **Compress**
   * **Reverb** _([stereo plate reverb](https://github.com/probonopd/MiniDexed/blob/3b51ed8477f5381632c6afe973b6b21c1190d519/src/effect_platervbstereo.h#L36-L40))_
     * **Enable** Reverb can be set _On_ or _Off_
