@@ -18,6 +18,27 @@ Wiring diagram:
 
 ![](https://user-images.githubusercontent.com/68612569/166874875-aeabc99b-99dc-4536-a862-2807381d5a77.png)
 
+GPIO Pin Summary:
+
+| GPIO | Pin | Description |
+| --- | --- | ---|
+| 2 | 3 | I2C SDA (Optional) |
+| 3 | 5 | I2C SCL (Optional) |
+| 4 | 7 | LCD RS |
+| 9 | 21 | Encoder DT |
+| 10 | 19 | Encoder CLK |
+| 11 | 23 | Encoder Switch |
+| 14 | 8 | TXD - MIDI OUT |
+| 15 | 10 | RXD - MIDI IN |
+| 17 | 11 | LCD E |
+| 18 | 12 | DAC I2S BCK |
+| 19 | 35 | DAC I2S LCK |
+| 21 | 40 | DAC I2S DIN |
+| 22 | 15 | LCD D4 |
+| 23 | 16 | LCD D5 |
+| 24 | 18 | LCD D6 |
+| 25 | 22 | LCD D7 |
+
 Thanks __@diyelectromusic__ ([Details](https://github.com/probonopd/MiniDexed/issues/163#issuecomment-1118229067))
 
 # Display
