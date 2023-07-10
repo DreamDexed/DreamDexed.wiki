@@ -228,7 +228,7 @@ The files have to be numbered and named in this way:
 
 ```
 sysex/voice/000001_filename.syx
-sysex/voice/000002filename.syx
+sysex/voice/000002_filename.syx
 ...
 ```
 
