@@ -134,7 +134,12 @@ Thanks to Raspberry Pi builtin serial port, MiniDexed will happily accept Classi
 
 An alternative DIY MIDI IN circuit can be constructed using an optocoupler, diode and resistors.  This is the circuit [recommended](https://diyelectromusic.wordpress.com/2021/02/15/midi-in-for-3-3v-microcontrollers/) by [@diyelectromusic](https://github.com/diyelectromusic) for use with 3V3 logic levels:
 
-![DIY MIDI Receive 3 3V - v2_schem](https://user-images.githubusercontent.com/68612569/229879837-d506823b-90cc-4708-a602-c026204f2dc2.png)
+![MIDI-IN-3V3-Schematic](https://github.com/probonopd/MiniDexed/assets/68612569/fd18e625-deff-477d-9194-618a1d5c08bd)
+
+Notes:
+* This shows 5-pin DIN and TRS sockets, but only one is required.  The TRS is wired for "Type A" (as per the MIDI spec) operation.
+* A 1N914 is shown, but really any small signal diode should be fine - e.g. 1N4148.
+* A H11L1 Schmitt Trigger Output Optocoupler is recommended (there are other similarly labelled chips that won't work - [more here](https://github.com/probonopd/MiniDexed/discussions/489)).
 
 There is a discussion relating to [DIY MIDI OUT for 3V3 systems here](https://diyelectromusic.wordpress.com/2021/01/23/midi-micropython-and-the-raspberry-pi-pico/).
 
