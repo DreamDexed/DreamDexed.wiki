@@ -32,6 +32,7 @@ IgnoreAllNotesOff=0
 MIDIAutoVoiceDumpOnPC=1
 HeaderlessSysExVoices=0
 ExpandPCAcrossBanks=1
+PerformanceSelectChannel=0
 ```
 
 Configures MIDI settings.
@@ -42,6 +43,7 @@ Configures MIDI settings.
 * `MIDIAutoVoiceDumpOnPC` determines whether MIDI sysex dumps are sent when the program is changed. This can be useful, e.g., when MiniDexed is connected to a computer with Dexed or another tool that allows voices to be edited, as it provides a means to keep the tool's display in sync with what is happening on MiniDexed.  But it isn't desirable in all circumstances as it does result in extra MIDI data being sent out to all MIDI OUT interfaces every time a voice is selected. If set to `1`, MIDI sysex dumps are sent, if set to `0`, they are not sent. Please see [#386](https://github.com/probonopd/MiniDexed/issues/386) for details
 * `HeaderlessSysExVoices` instructs MiniDexed to accept "headerless" SysEx voice bank files. Headerless files are 4096 bytes long, compared to the 4104 bytes of "headered" files.  Some voice banks from the Internet have a mix of headered and headerless.  The downside of accepting headerless files is that no validation is possible on the data and loading of voices can take longer on startup.  An alternative to accepting headerless files is to use an external utility to pre-process SysEx files to ensure they are all in a format that MiniDexed can read.
 * `ExpandPCAcrossBanks` instructs MiniDexed to accept Program Change message values 0..127 and map them onto four consecutive banks of voices.  MiniDexed assumes 32 voices per bank.  The original DX7 accepted Program Change values of 0..31 only, but the DX7II accepted 0..63 for internal memory voices and 64..127 for the voices stored on the external cartridge.  Note, if this is enabled then PC values are mapped onto the current selected bank and the next three consecutive banks, even if they are empty or not loaded (so not selectable via the MiniDexed UI menus).  If this is disabled then PC messages using values greater than 31 are ignored.
+* `PerformanceSelectChannel` determines if MIDI Program Change (PC) messages should select individual voices within a tone generator or act at the system level and select performances.  This mirrors the similarly named control on a DX7II.  Setting this to 0 (the default) means PC messages select voices on any tone generators set to the receiving MIDI channel.  Setting this to a MIDI channel (1 to 16) means PC messages on that channel will select performances.  Setting this to a value >16 selects "Omni" mode so any PC messages received select performances.  Note when in performance mode, no PC messages will be passed on to tone generators.  Note that `MIDIRXProgramChange` has to be set to 1 for this to have any affect.
 
 ### HD44780 LCD
 
