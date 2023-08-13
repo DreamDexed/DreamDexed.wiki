@@ -8,7 +8,11 @@
 
 # Pinout
 
-__Please note:__ MiniDexed can be used without any hardware attached to the Raspberry Pi GPIOs. All hardware is optional.
+__Please note:__ MiniDexed can be used without any hardware attached to the Raspberry Pi GPIOs. All hardware is optional and there are a number of different control schemes but this one is a good starting point:
+* 16x2 character LCD
+* Rotary encoder
+* DAC for audio output
+* Optional link to a 3V3 compatible MIDI module
 
 Schematic:
 
@@ -66,7 +70,8 @@ There is also support for SSD1306 128x32 and 128x64 i2c OLEDs. These displays ca
 ![image](https://user-images.githubusercontent.com/2480569/183244459-15601fde-1e42-4e2f-8208-13a7a69071bc.png)
 ![image](https://user-images.githubusercontent.com/2480569/183244462-5aa703a7-e1ca-48e0-950f-6738bf38b7bc.png)
 
-# Rotary Encoder
+# User Interface controls
+## Rotary Encoder
 
 [KY-040 rotary encoder](https://www.berrybase.de/en/components/passive-components/potentiometer/rotary-encoder/drehregler/rotary-encoder-mit-breakoutboard-ohne-gewinde-und-mutter) or similar.
 
@@ -75,6 +80,28 @@ To improve precision, solder in 2 10nf capacitors: CLK to ground and DT to groun
 ![KY-040 Kondensatoren small](https://user-images.githubusercontent.com/104296205/219660134-614f4633-b2ed-4928-979d-0c96abf0907c.jpg)
 
 Sample picture: KY-040 with two 10nF capacitors
+
+## User Interface buttons
+
+Buttons can be attached to GPIO pins which will be configured for "PULLUP" mode.  This means that any buttons only need to momentarily connect the appropriate GPIO pin to GND to activate the button.
+
+Button configuration options are available for any the following:
+* Menu Prev/Next/Select
+* Back and Home
+* Program change (up/down)
+* TG select (up/down)
+
+All buttons can optionally also be triggered over MIDI using CC or Note messages.
+
+This provides the following options for user interface controls:
+* Display with switched rotary encoder.
+* Display with rotary encoder and select/back/home.
+* Display with prev/next/select/back/home.
+* Program up/down and TG up/down (for a simple headless system that just requires voice selection).
+* Display with MIDI controls for prev/next/select/back/home.
+* MIDI controls for headless operation for program and TG up/down.
+
+For more details refer to the explanations of the appropriate configuration settings in [minidexed.ini](https://github.com/probonopd/MiniDexed/wiki/Files#buttons) and the [MIDI implementation](https://github.com/probonopd/MiniDexed/wiki/MIDI-Implementation).
 
 # Audio
 
