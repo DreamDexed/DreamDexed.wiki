@@ -132,6 +132,19 @@ ButtonPinShortcut=11
 
 This section configures which pins are used for buttons, and which actions are triggered by which button actions (click, double-click, long-press). By default, the only button being used is the button that is built into the rotary encoder. Pins not used for buttons are set to `0` (disabled). `ButtonPinShortcut` defines the pin that is used for rotating the rotary encoder knob while the button is pressed. Probably you will want the button that is built into the rotary encoder to be used for shortcuts.
 
+Optional GPIO Buttons for Program and Tone Generator selection
+```
+ButtonPinPgmUp=0
+ButtonActionPgmUp=click
+ButtonPinPgmDown=0
+ButtonActionPgmDown=click
+ButtonPinTGUp=0
+ButtonActionTGUp=click
+ButtonPinTGDown=0
+ButtonActionTGDown=click
+```
+The above can be used to configure optional additional buttons for program up/down and tone generator up/down selection.  Note that program up/down will act on voices if `PerformanceSelectChannel` is 0 and performances if configured for a MIDI channel.
+
 ### Timeouts
 
 ```
@@ -158,11 +171,14 @@ MIDIButtonNext=02
 MIDIButtonBack=03
 MIDIButtonSelect=04
 MIDIButtonHome=06
+MIDIButtonPgmUp=0
+MIDIButtonPgmDown=0
+MIDIButtonTGUp=0
+MIDIButtonTGDown=0
 ```
+It is possible to emulate any of the UI buttons over MIDI either using MIDI Control Change (CC) messages or Note messages.  This section configures which MIDI Control Change (CC) or Note messages to listen to for each button action.
 
-This section configures which MIDI Control Change (CC) message to listen to.
-
- __NOTE:__ Need to set `MIDIButtonCh=17` if MiniDexed should react to these buttons when the MIDI controller is set to any MIDI channel. Also need to define the number of the Control Change message the respective button on the MIDI controller is sending.
+ __NOTE:__ Need to set `MIDIButtonCh=17` (Omni mode) if MiniDexed should react to these buttons when the MIDI controller is set to any MIDI channel. Also need to define the number of the Control Change message the respective button on the MIDI controller is sending.
 
  __NOTE:__ The MIDI controller may need to be configured so that it does not "Toggle" but "Trigger/Release". Please refer to the documentation of your MIDI controller. (This has been tested on the Nektar Impact LX61+.)
 
