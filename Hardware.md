@@ -65,10 +65,11 @@ Pinout with backpack assuming no level shifting is required (thanks @Banana71):
 
 There is also support for SSD1306 128x32 and 128x64 i2c OLEDs. These displays can be used via i2c. Currently there is only text mode supported, but any work that would allow us to show graphical representations of the algorithms would be highly welcome!
 
-**WARNING:** Once again some of these displays assume 5V power and some 3V3, and some can be powered from 5V and still be fine with a 3V3 I2C bus.  As a general rule, the 128x32 (shown left) tend to include a regulator, meaning they can be powered from 5V but only pull-up I2C to 3V. The 128x64 (shown right) often don't so the I2C bus is pulled-up to VCC.  The regulator can usually be spotted on the board if you examine it, but once again, measure the voltage on the I2C connections prior to connecting to your Pi!
+**WARNING:** Once again some of these displays assume 5V power and some 3V3, and some can be powered from 5V and still be fine with a 3V3 I2C bus.  As a general rule, the 128x32 (shown left) tend to include a level shifter, meaning they can be powered from 5V but only pull-up I2C to 3V. The 128x64 (shown middle and right) often don't so the I2C bus may be pulled-up to VCC.  The level shifter can usually be spotted on the board if you examine it. The photo on the right shows a 128x64 board that does include the level shifter (marked "U2"), but once again, measure the voltage on the I2C connections prior to connecting to your Pi!
 
 ![image](https://user-images.githubusercontent.com/2480569/183244459-15601fde-1e42-4e2f-8208-13a7a69071bc.png)
 ![image](https://user-images.githubusercontent.com/2480569/183244462-5aa703a7-e1ca-48e0-950f-6738bf38b7bc.png)
+![ssd1306-128x64](https://github.com/probonopd/MiniDexed/assets/68612569/5102fb78-0008-4652-a112-3cf10465c660)
 
 # User Interface controls
 ## Rotary Encoder
