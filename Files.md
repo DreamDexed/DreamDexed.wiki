@@ -282,17 +282,17 @@ The format file name must be: XXXXXX_filename.ini, XXXXXX is the incremental ind
 
 ### `TG 1-8` 
 ```
-#BankNumber#=0		# 0 .. 127 points to the bank from /sysex/voices/
-#VoiceNumber#=1		# 1 .. 32 points to voice from the bank
+#BankNumber#=0		# 0 .. 127, points to the bank from /sysex/voices/
+#VoiceNumber#=1		# 1 .. 32, points to voice from the bank
 #MIDIChannel#=1		# 1 .. 16, 0: off, >16: omni mode
-#Volume#=100		# 0 .. 127
-#Pan#=64		# 0 .. 127 64=centre; 0=left; 127=right
-#Detune#=0		# -99 .. 99 0=in tune
-#Cutoff#=99		# 0 .. 99
-#Resonance#=0		# 0 .. 99
-#NoteLimitLow#=0	# 0 .. 127, C-2 .. G8 
-#NoteLimitHigh#=127	# 0 .. 127, C-2 .. G8
-#NoteShift#=0		# -24 .. 24
+#Volume#=100		# 0 .. 127, volume of the Voice
+#Pan#=64		# 0 .. 127, 64=centre; 0=left; 127=right
+#Detune#=0		# -99 .. 99, 0=in tune
+#Cutoff#=99		# 0 .. 99, Filter setting
+#Resonance#=0		# 0 .. 99, 
+#NoteLimitLow#=0	# 0 .. 127, C-2 .. G8, 60 for the middle C3
+#NoteLimitHigh#=127	# 0 .. 127, C-2 .. G8, 
+#NoteShift#=0		# -24 .. 24, each value is detuned by one semitone
 #ReverbSend#=0		# 0 .. 99
 #PitchBendRange#=2 # 0 .. 12
 #PitchBendStep#=0 # 0 .. 12
@@ -310,6 +310,7 @@ The format file name must be: XXXXXX_filename.ini, XXXXXX is the incremental ind
 #AftertouchRange#=99 # 0..99
 #AftertouchTarget#=0 # 0..7
 ```
+
 ```
 # Effects
 #CompressorEnable=1	# 0: off, 1: on
