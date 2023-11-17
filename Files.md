@@ -280,7 +280,7 @@ performance/000001_Perf000001.ini
 ```
 The format file name must be: XXXXXX_filename.ini, XXXXXX is the incremental index and Name can't exceed 14 characters. Example: 000001_Perf000001.ini.
 
-## * `# TG 1-8` 
+### * `# TG 1-8` 
 
 * `#BankNumber#=0		# 0 .. 127` points to the bank from /sysex/voices/
 * `#VoiceNumber#=1		# 1 .. 32` points to voice from the bank
