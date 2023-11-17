@@ -280,14 +280,17 @@ performance/000001_Perf000001.ini
 ```
 The format file name must be: XXXXXX_filename.ini, XXXXXX is the incremental index and Name can't exceed 14 characters. Example: 000001_Perf000001.ini.
 
-* `# TG 1-8` 
+## * `# TG 1-8` 
 
 * `#BankNumber#=0		# 0 .. 127` points to the bank from /sysex/voices/
 * `#VoiceNumber#=1		# 1 .. 32` points to voice from the bank
 * `#MIDIChannel#=1		# 1 .. 16, 0: off, >16: omni mode`
 * `#Volume#=100		# 0 .. 127`
 * `#Pan#=64		# 0 .. 127` 64=centre; 0=left; 127=right
-`#Detune#=0		# -99 .. 99` 0=in tune
+* `#Detune#=0		# -99 .. 99` 0=in tune
+* `SoundDevice` can be `pwm` (headphone jack, default, worst quality), `hdmi` (HDMI output, better quality), or `i2s` (i2s DAC, best quality). You need to choose the one that matches your hardware setup.
+* `SampleRate` is best left at its default
+* `ChunkSize` is best left at its default
 `#Cutoff#=99		# 0 .. 99`
 `#Resonance#=0		# 0 .. 99`
 `#NoteLimitLow#=0	# 0 .. 127, C-2 .. G8`
