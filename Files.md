@@ -280,43 +280,44 @@ performance/000001_Perf000001.ini
 ```
 The format file name must be: XXXXXX_filename.ini, XXXXXX is the incremental index and Name can't exceed 14 characters. Example: 000001_Perf000001.ini.
 
-### `# TG 1-8` 
+### `TG 1-8` 
 ```
-`#BankNumber#=0		# 0 .. 127` points to the bank from /sysex/voices/
-`#VoiceNumber#=1		# 1 .. 32` points to voice from the bank
-`#MIDIChannel#=1		# 1 .. 16, 0: off, >16: omni mode`
-`#Volume#=100		# 0 .. 127`
-`#Pan#=64		# 0 .. 127` 64=centre; 0=left; 127=right
-`#Detune#=0		# -99 .. 99` 0=in tune
-`#Cutoff#=99		# 0 .. 99` 
-`#Resonance#=0		# 0 .. 99` 
-`#NoteLimitLow#=0	# 0 .. 127, C-2 .. G8` 
-`#NoteLimitHigh#=127	# 0 .. 127, C-2 .. G8`
-`#NoteShift#=0		# -24 .. 24`
-`#ReverbSend#=0		# 0 .. 99`
-`#PitchBendRange#=2 # 0 .. 12`
-`#PitchBendStep#=0 # 0 .. 12`
-`#PortamentoMode#=0 # 0 .. 1`
-`#PortamentoGlissando#=0 # 0 .. 1`
-`#PortamentoTime#=0 # 0 .. 99`
-`#VoiceData#= # space separated hex numbers of 156 voice parameters. Example: 5F 1D 14 32 63 [....] 20 55` 
-`#MonoMode#=0 # 0-off .. 1-On`
-`#ModulationWheelRange#=99 # 0..99`
-`#ModulationWheelTarget#=1 # 0..7`
-`#FootControlRange#=99 # 0..99`
-`#FootControlTarget#=0 # 0..7`
-`#BreathControlRange#=99 # 0..99`
-`#BreathControlTarget#=0 # 0..7`
-`#AftertouchRange#=99 # 0..99`
-`#AftertouchTarget#=0 # 0..7`
+#BankNumber#=0		# 0 .. 127 points to the bank from /sysex/voices/
+#VoiceNumber#=1		# 1 .. 32 points to voice from the bank
+#MIDIChannel#=1		# 1 .. 16, 0: off, >16: omni mode
+#Volume#=100		# 0 .. 127
+#Pan#=64		# 0 .. 127 64=centre; 0=left; 127=right
+#Detune#=0		# -99 .. 99 0=in tune
+#Cutoff#=99		# 0 .. 99
+#Resonance#=0		# 0 .. 99
+#NoteLimitLow#=0	# 0 .. 127, C-2 .. G8 
+#NoteLimitHigh#=127	# 0 .. 127, C-2 .. G8
+#NoteShift#=0		# -24 .. 24
+#ReverbSend#=0		# 0 .. 99
+#PitchBendRange#=2 # 0 .. 12
+#PitchBendStep#=0 # 0 .. 12
+#PortamentoMode#=0 # 0 .. 1
+#PortamentoGlissando#=0 # 0 .. 1
+#PortamentoTime#=0 # 0 .. 99
+#VoiceData#= # space separated hex numbers of 156 voice parameters. Example: 5F 1D 14 32 63 [....] 20 55
+#MonoMode#=0 # 0-off .. 1-On
+#ModulationWheelRange#=99 # 0..99
+#ModulationWheelTarget#=1 # 0..7
+#FootControlRange#=99 # 0..99
+#FootControlTarget#=0 # 0..7
+#BreathControlRange#=99 # 0..99
+#BreathControlTarget#=0 # 0..7
+#AftertouchRange#=99 # 0..99
+#AftertouchTarget#=0 # 0..7
 ```
-
-`# Effects`
-`#CompressorEnable=1	# 0: off, 1: on`
-`#ReverbEnable=1		# 0: off, 1: on`
-`#ReverbSize=70		# 0 .. 99`
-`#ReverbHighDamp=50	# 0 .. 99`
-`#ReverbLowDamp=50	# 0 .. 99`
-`#ReverbLowPass=30	# 0 .. 99`
-`#ReverbDiffusion=65	# 0 .. 99`
-`#ReverbLevel=80		# 0 .. 99`
+```
+# Effects
+#CompressorEnable=1	# 0: off, 1: on
+#ReverbEnable=1		# 0: off, 1: on
+#ReverbSize=70		# 0 .. 99
+#ReverbHighDamp=50	# 0 .. 99
+#ReverbLowDamp=50	# 0 .. 99
+#ReverbLowPass=30	# 0 .. 99
+#ReverbDiffusion=65	# 0 .. 99
+#ReverbLevel=80		# 0 .. 99
+```
