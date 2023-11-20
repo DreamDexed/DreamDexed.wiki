@@ -1,3 +1,5 @@
+__Note:__ The `#` character is used in MiniDexed `.ini` files. The `;` character may not be used for comments in MiniDexed ([details](https://github.com/rsta2/circle/discussions/409#discussioncomment-7622660)).
+
 ## minidexed.ini
 
 ### Sound device
