@@ -141,17 +141,18 @@ For it to work, you need to [simulate a VGA screen](https://www.geeks3d.com/2009
 
 Tested on a Raspberry Pi 2 and on a Raspberry Pi Zero.
 
-## USB MIDI device
+## USB MIDI devices
 
-MiniDexed will happily accept (Audio/MIDIStreaming) class compliant USB MIDI devices connected to it (e.g., MIDI controllers such as keyboards).  If your device isn't recognised, then there are some additional USB options that can be specified in the [cmdline.txt file](https://github.com/probonopd/MiniDexed/wiki/Files#minidexedini) that might help compatibility.
+MiniDexed will happily act as a USB MIDI host and accept (Audio/MIDIStreaming) class compliant USB MIDI devices connected to it (e.g., MIDI controllers such as keyboards).  If your device isn't recognised, then there are some additional USB options that can be specified in the [cmdline.txt file](https://github.com/probonopd/MiniDexed/wiki/Files#minidexedini) that might help compatibility.
 
-MiniDexed itself can currently not be used as a USB MIDI device (e.g., to play sound for MIDI coming from a DAW on another computer).
+If the Raspberry Pi being used supports USB Gadget Mode, then MiniDexed can also be used as a USB MIDI device - i.e. plugged into (and powered from) another USB host such as a PC running a DAW.  For details of how to use MiniDexed in this way, see:
+* [[USB Gadget Mode]]
 
-However, one can build an adapter using a Raspberry Pi Pico and the firmware from https://github.com/rsta2/pico/tree/main/midi_adapter, [midi_adapter.uf2.zip](https://github.com/probonopd/MiniDexed/files/8240422/midi_adapter.uf2.zip). This adapter acts as a USB-MIDI device on the computer, and feeds the MIDI data into the serial input (RXD) on the MiniDexed device.
-
-It might also be possible to use something like [this CircuitPython based solution](https://diyelectromusic.wordpress.com/2022/04/21/circuitpython-usb-to-serial-midi-router/) (to be verified).
-
-As a result, one can e.g., send MIDI from another computer to MiniDexed.
+Alternatively it is possible to build an adaptor that can act as a USB device and generate MIDI to send to MiniDexed.  Two possible methods to achieve this are:
+* Build an adapter using a Raspberry Pi Pico and the firmware from https://github.com/rsta2/pico/tree/main/midi_adapter, [midi_adapter.uf2.zip](https://github.com/probonopd/MiniDexed/files/8240422/midi_adapter.uf2.zip). This adapter acts as a USB-MIDI device on the computer, and feeds the MIDI data into the serial input (RXD) on the MiniDexed device.
+* This is a [CircuitPython based solution](https://diyelectromusic.wordpress.com/2022/04/21/circuitpython-usb-to-serial-midi-router/) for use with any supported boards that can act as USB devices.
+* This is a [USB MIDI Device "co-processor" using a Seeed XIAO SAMD](https://diyelectromusic.wordpress.com/2023/04/16/xiao-pi-usb-midi-device-pcb/) that can be plugged directly into a Raspberry Pi.
+* It is also possible to use an Arduino, but that may be more complex compared to any of the above ([more here](https://diyelectromusic.wordpress.com/2022/03/22/arduino-and-usb-midi/)).
 
 ## Classic MIDI input
 
