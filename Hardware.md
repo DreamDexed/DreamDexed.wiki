@@ -109,11 +109,11 @@ For more details refer to the explanations of the appropriate configuration sett
 The headphone jack on the Raspberry Pi is known to produce very low quality, noisy sound. Hence it is suitable for functional testing at best. For everything else, you need to either use an i2c DAC or HDMI audio.
 
 
-## i2c DAC
+## I2S DAC
 
 PCM5102A and PCM5122 based DACs are supported.
 
-The [GY PCM5102 DAC module](https://github.com/dwhinham/mt32-pi/wiki/GY-PCM5102-DAC-module) ([schematic](https://twitter.com/todbot/status/1528074704455471104/photo/3)) (also its variant HW-823) and the [CJMCU 5102 DAC module](https://github.com/dwhinham/mt32-pi/wiki/CJMCU-5102-DAC-module) seem to be reasonably priced i2c DAC modules.
+The [GY PCM5102 DAC module](https://github.com/dwhinham/mt32-pi/wiki/GY-PCM5102-DAC-module) ([schematic](https://twitter.com/todbot/status/1528074704455471104/photo/3)) (also its variant HW-823) and the [CJMCU 5102 DAC module](https://github.com/dwhinham/mt32-pi/wiki/CJMCU-5102-DAC-module) seem to be reasonably priced I2C DAC modules.
 
 Once again for any DIY solution, check the IO voltages are compatible with the Pi.  In the case of the GY-PCM5102 modules, they include an on-board power stabiliser to ensure 3V3 operation (and interface) when powered by 5V.
 
@@ -127,7 +127,7 @@ MAX98357 based Mono DACs with built-in amplifiers also work (but according to [t
 
 User reported working and non-working hardware is being discussed [here](https://github.com/probonopd/MiniDexed/discussions/279).
 
-__Please note:__ We don't know whether MiniDexed can work with other DACs. DACs that only use i2s are more likely to work than DACs that use i2s and i2c, which may require an i2c initialization sequence that is different for each DAC model. If you have your i2s+i2c DAC working in Linux, you can make a [dump](https://github.com/rsta2/circle/issues/298) of its registers as a starting point... and then get it ported to the (Circle)[https://github.com/rsta2/circle/] environment which MiniDexed is based on.
+__Please note:__ We don't know whether MiniDexed can work with other DACs. DACs that only use I2S are more likely to work than DACs that use I2S and I2C, which may require an I2C initialization sequence that is different for each DAC model. If you have your I2S+I2C DAC working in Linux, you can make a [dump](https://github.com/rsta2/circle/issues/298) of its registers as a starting point... and then get it ported to the (Circle)[https://github.com/rsta2/circle/] environment which MiniDexed is based on.
 
 ## HDMI to audio
 
@@ -145,14 +145,43 @@ Tested on a Raspberry Pi 2 and on a Raspberry Pi Zero.
 
 MiniDexed will happily act as a USB MIDI host and accept (Audio/MIDIStreaming) class compliant USB MIDI devices connected to it (e.g., MIDI controllers such as keyboards).  If your device isn't recognised, then there are some additional USB options that can be specified in the [cmdline.txt file](https://github.com/probonopd/MiniDexed/wiki/Files#minidexedini) that might help compatibility.
 
-If the Raspberry Pi being used supports USB Gadget Mode, then MiniDexed can also be used as a USB MIDI device - i.e. plugged into (and powered from) another USB host such as a PC running a DAW.  For details of how to use MiniDexed in this way, see:
-* [[USB Gadget Mode]]
+If the Raspberry Pi being used supports USB Gadget Mode, then MiniDexed can also be used as a USB MIDI device - i.e. plugged into (and powered from) another USB host such as a PC running a DAW.  For details of how to use MiniDexed in this way, see "USB Gadget Mode" below.
 
 Alternatively it is possible to build an adaptor that can act as a USB device and generate MIDI to send to MiniDexed.  Two possible methods to achieve this are:
 * Build an adapter using a Raspberry Pi Pico and the firmware from https://github.com/rsta2/pico/tree/main/midi_adapter, [midi_adapter.uf2.zip](https://github.com/probonopd/MiniDexed/files/8240422/midi_adapter.uf2.zip). This adapter acts as a USB-MIDI device on the computer, and feeds the MIDI data into the serial input (RXD) on the MiniDexed device.
 * This is a [CircuitPython based solution](https://diyelectromusic.wordpress.com/2022/04/21/circuitpython-usb-to-serial-midi-router/) for use with any supported boards that can act as USB devices.
 * This is a [USB MIDI Device "co-processor" using a Seeed XIAO SAMD](https://diyelectromusic.wordpress.com/2023/04/16/xiao-pi-usb-midi-device-pcb/) that can be plugged directly into a Raspberry Pi.
 * It is also possible to use an Arduino, but that may be more complex compared to any of the above ([more here](https://diyelectromusic.wordpress.com/2022/03/22/arduino-and-usb-midi/)).
+
+## USB Gadget Mode
+
+The following Raspberry Pi boards can act as a USB device using "USB Gadget Mode":
+* Raspberry Pi 1 A and A+
+* Raspberry Pi 3 A+
+* Raspberry Pi 4
+* Raspberry Pi Zero, Zero W and Zero 2W
+
+As a USB Gadget (device) the Pi can be plugged into a USB host and "just work" as a USB MIDI device with no other connections required other than sound output.  MiniDexed provides a class compliant USB MIDI end point, meaning it should "just work" with any system that supports class compliant USB MIDI.  It does not allow USB audio or access to the SD card.
+
+In USB Gadget mode the Pi will obtain its power from the USB host it is plugged into and it MUST NOT be powered independently.
+
+Also, the Pi cannot be used as a USB gadget (device) and USB host at the same time so it will not support other USB peripherals being plugged in whilst in USB Gadget mode even if the onboard USB ports are not otherwise in use.
+
+To run a Raspberry Pi as a USB device requires the following connections to connect to a USB host (such as a PC):
+* Pi A, A+ or 3A+ - use a USB A to USB A lead.  Do NOT use the micro-USB socket for power.
+* Pi 4B - use the USB C socket with a USB C to USB C or USB C to USB A lead.  Do NOT use the USB A sockets.
+* Pi Zero, Zero W, Zero 2 - use a micro USB to USB A lead or "OTG adaptor" in the "USB" micro USB socket.  Do NOT use the micro USB "PWR IN" socket.
+
+**Important: As stated above, the Pi cannot be powered as a USB device and via independent power at the same time**.  However it is possible that the USB device link might not supply enough power for MiniDexed to run with additional peripherals.  Some users have found inventive ways to solve this problem - there is some discussion here: https://forums.raspberrypi.com/viewtopic.php?t=352564 - but this is NOT recommended for use with MiniDexed unless you already know what you are doing.
+
+USB Gadget (device) mode can be enabled at boot time via the following option in MiniDexed.ini:
+* `USBGadget=1`
+
+The default is USBGadget=0, i.e. run in "normal" USB host mode.  MiniDexed has its own USB vendor and device ID of 0x1209 and 0cF043.  This cannot be changed without a rebuild from source.
+
+If USB Gadget mode is enabled on a Pi that doesn't support it, MiniDexed will halt on power up with messages displayed on the HDMI console.
+
+**_Be sure to use the correct USB connection for the chosen USB mode otherwise you could damage your Pi._**
 
 ## Classic MIDI input
 
