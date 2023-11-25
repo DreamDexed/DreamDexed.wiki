@@ -146,6 +146,7 @@ Click to open a submenu, long-press to close it.
     * **New** Create a new performance file. By default a suggested name will be generated, but it can be edited before the new file will be created. To do that, Push select (= down) button and move rotary encoder or increment/decrement (= left/right) buttons to move cursor. Select (= down) to confirm and back (= up) to abort
     * **Set as default** Saves the current performance parameters to the default `performance.ini` file, overwriting it. This performance will be loaded each time the device is turned on
   * **Delete** Deletes the currently loaded performance file. Note that the `performance.ini` default performance file cannot be deleted
+  * **PCCH** If `MIDIRXProgramChange=1` in `minidexed.ini` then this can be used to make Program Change messages select performances rather than individual voices. Can be set from 1 to 16, Omni (react to all MIDI channels), or Off i.e. Program Change messages act on individual TG voices.
 
 ## Notes
 
