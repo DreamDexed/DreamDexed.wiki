@@ -1,0 +1,16 @@
+Please note that this page is a work in progress. Feel free to edit!
+
+|Original instrument|Type|Names|Original demo|Download|Support|Notes|Ported by|
+|---|---|---|---|---|---|---|---|
+|DX7|Does not have performances|||||||
+|DX1 = DX5|Factory performances|||[Converted](https://github.com/BobanSpasic/MDX_Vault/tree/main/DX5)|[ ] AT <br> [ ] BC <br> [ ] FS <br> [ ] FC|So far the original factory performances are missing, thus a version forDX7IIFD was used. Converted using [MDX_PerfConv](https://github.com/BobanSpasic/MDX_PerfConv)|[BobanSpasic](https://github.com/BobanSpasic/)|
+|TX7|Factory performances||||[ ] AT <br> [ ] BC <br> [ ] FS <br> [ ] FC|||
+|TX816|Factory performances|||[Converted](https://github.com/probonopd/MiniDexed/discussions/414#discussioncomment-4952011)|[ ] AT <br> [ ] BC <br> [ ] FS <br> [ ] FC|Converted by hand. All the modulations are missing|[Banana71](https://github.com/Banana71)|
+|DX7IID = DX7IIFD|Factory performances|||[Ported](https://github.com/BobanSpasic/MDX_Vault/tree/main/DX7II/Factory)|[ ] AT <br> [ ] BC <br> [ ] FS <br> [ ] FC|Converted using [MDX_PerfConv](https://github.com/BobanSpasic/MDX_PerfConv)|[BobanSpasic](https://github.com/BobanSpasic/)|[BobanSpasic](https://github.com/BobanSpasic/)|
+|TX802|Factory performances|||[Converted](https://github.com/BobanSpasic/MDX_Vault/tree/main/TX802/Factory)|[ ] AT <br> [ ] BC <br> [ ] FS <br> [ ] FC|Converted using [MDX_PerfConv](https://github.com/BobanSpasic/MDX_PerfConv)|[BobanSpasic](https://github.com/BobanSpasic/)|[BobanSpasic](https://github.com/BobanSpasic/)|
+
+Notes:
+* AT: Aftertouch
+* BC: Breath Controller
+* FS: Foot Switch (Sustain)
+* FC: Foot Controller (Modulation)
