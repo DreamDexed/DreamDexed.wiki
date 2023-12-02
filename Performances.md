@@ -9,7 +9,7 @@ Please note that this page is a work in progress. Feel free to edit!
 |DX7IIS|Has performances, but they contain only one voice|||||||
 |DX7IID = DX7IIFD|Factory performances||[YAMAHA DX7IID Demo & Review](https://www.youtube.com/watch?v=xIn-n2ebENo) by Katsunori Ujiie |[Converted](https://github.com/BobanSpasic/MDX_Vault/tree/main/DX7II/Factory)|[ ] Pan <br> [ ] Eff <br> [ ] AT <br> [ ] BC <br> [ ] FS <br> [ ] FC|Converted using [MDX_PerfConv](https://github.com/BobanSpasic/MDX_PerfConv)|[BobanSpasic](https://github.com/BobanSpasic/)|[BobanSpasic](https://github.com/BobanSpasic/)|
 |TX802|Factory performances|`Hall Orchestra` <br> ... <br> `Honky Tonk Piano`|[YAMAHA TX802 PERFORMANCE sound](https://www.youtube.com/watch?v=Z2z9q8sh-5U)|[Converted](https://github.com/BobanSpasic/MDX_Vault/tree/main/TX802/Factory)|[ ] Pan <br> [ ] Eff <br> [ ] AT <br> [ ] BC <br> [ ] FS <br> [ ] FC|Converted using [MDX_PerfConv](https://github.com/BobanSpasic/MDX_PerfConv)|[BobanSpasic](https://github.com/BobanSpasic/)|[BobanSpasic](https://github.com/BobanSpasic/)|
-|MiniDexed|Factory performances|||Included with MiniDexed <br> from [here](https://github.com/Banana71/Soundplantage/tree/main/performance)|[X] Pan <br> [X] Eff <br> [X] AT <br> [ ] BC <br> [ ] FS <br> [ ] FC|Not converted but originally designed for MiniDexed|[Banana71](https://github.com/Banana71)|
+|MiniDexed|Factory performances|`Concert D` <br> ... <br> `SynthBowed`||Included with MiniDexed <br> from [here](https://github.com/Banana71/Soundplantage/tree/main/performance)|[X] Pan <br> [X] Eff <br> [X] AT <br> [ ] BC <br> [ ] FS <br> [ ] FC|Not converted but originally designed for MiniDexed|[Banana71](https://github.com/Banana71)|
 
 Notes:
 * Pan: Stereo panning
