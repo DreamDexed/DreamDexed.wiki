@@ -3,13 +3,15 @@ Please note that this page is a work in progress. Feel free to edit!
 |Original instrument|Type|Names|Original demo|Download|Support|Notes|Converted by|
 |---|---|---|---|---|---|---|---|
 |DX7|Does not have performances|||||||
-|DX1 = DX5|Factory performances|||[Converted](https://github.com/BobanSpasic/MDX_Vault/tree/main/DX5)|[ ] AT <br> [ ] BC <br> [ ] FS <br> [ ] FC|So far the original factory performances are missing, thus a version forDX7IIFD was used. Converted using [MDX_PerfConv](https://github.com/BobanSpasic/MDX_PerfConv)|[BobanSpasic](https://github.com/BobanSpasic/)|
-|TX7|Factory performances||||[ ] AT <br> [ ] BC <br> [ ] FS <br> [ ] FC|||
-|TX816|Factory performances|||[Converted](https://github.com/probonopd/MiniDexed/discussions/414#discussioncomment-4952011)|[ ] AT <br> [ ] BC <br> [ ] FS <br> [ ] FC|Converted by hand. All the modulations are missing|[Banana71](https://github.com/Banana71)|
-|DX7IID = DX7IIFD|Factory performances|||[Converted](https://github.com/BobanSpasic/MDX_Vault/tree/main/DX7II/Factory)|[ ] AT <br> [ ] BC <br> [ ] FS <br> [ ] FC|Converted using [MDX_PerfConv](https://github.com/BobanSpasic/MDX_PerfConv)|[BobanSpasic](https://github.com/BobanSpasic/)|[BobanSpasic](https://github.com/BobanSpasic/)|
-|TX802|Factory performances|||[Converted](https://github.com/BobanSpasic/MDX_Vault/tree/main/TX802/Factory)|[ ] AT <br> [ ] BC <br> [ ] FS <br> [ ] FC|Converted using [MDX_PerfConv](https://github.com/BobanSpasic/MDX_PerfConv)|[BobanSpasic](https://github.com/BobanSpasic/)|[BobanSpasic](https://github.com/BobanSpasic/)|
+|DX1 = DX5|Factory performances|||[Converted](https://github.com/BobanSpasic/MDX_Vault/tree/main/DX5)|[ ] Pan <br> [ ] Eff <br> [ ] AT <br> [ ] BC <br> [ ] FS <br> [ ] FC|So far the original factory performances are missing, thus a version forDX7IIFD was used. Converted using [MDX_PerfConv](https://github.com/BobanSpasic/MDX_PerfConv)|[BobanSpasic](https://github.com/BobanSpasic/)|
+|TX7|Factory performances||||[ ] Pan <br> [ ] Eff <br> [ ] AT <br> [ ] BC <br> [ ] FS <br> [ ] FC|||
+|TX816|Factory performances|||[Converted](https://github.com/probonopd/MiniDexed/discussions/414#discussioncomment-4952011)|[ ] Pan <br> [ ] Eff <br> [ ] AT <br> [ ] BC <br> [ ] FS <br> [ ] FC|Converted by hand. All the modulations are missing|[Banana71](https://github.com/Banana71)|
+|DX7IID = DX7IIFD|Factory performances|||[Converted](https://github.com/BobanSpasic/MDX_Vault/tree/main/DX7II/Factory)|[ ] Pan <br> [ ] Eff <br> [ ] AT <br> [ ] BC <br> [ ] FS <br> [ ] FC|Converted using [MDX_PerfConv](https://github.com/BobanSpasic/MDX_PerfConv)|[BobanSpasic](https://github.com/BobanSpasic/)|[BobanSpasic](https://github.com/BobanSpasic/)|
+|TX802|Factory performances|||[Converted](https://github.com/BobanSpasic/MDX_Vault/tree/main/TX802/Factory)|[ ] Pan <br> [ ] Eff <br> [ ] AT <br> [ ] BC <br> [ ] FS <br> [ ] FC|Converted using [MDX_PerfConv](https://github.com/BobanSpasic/MDX_PerfConv)|[BobanSpasic](https://github.com/BobanSpasic/)|[BobanSpasic](https://github.com/BobanSpasic/)|
 
 Notes:
+* Pan: Stereo panning
+* Eff: Effects (such as reverb)
 * AT: Aftertouch
 * BC: Breath Controller
 * FS: Foot Switch (Sustain)
