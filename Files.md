@@ -1,4 +1,10 @@
-__Note:__ The `#` character is used to denote comments in MiniDexed `.ini` files. The `;` character may not be used for comments in MiniDexed ([details](https://github.com/rsta2/circle/discussions/409#discussioncomment-7622660)).
+The following files affect the configuration of MiniDexed in various ways:
+* [minidexed.ini](#minidexedini)
+* [cmdline.txt](#cmdlinetxt)
+* [Voice Data (.syx)](#voice-data-syx-files)
+* [performance.ini](#performanceini)
+
+__Note:__ The `#` character is used to denote comments in MiniDexed `.ini` files, not the `;` character ([details](https://github.com/rsta2/circle/discussions/409#discussioncomment-7622660)).
 
 ## minidexed.ini
 
@@ -270,61 +276,83 @@ Voice banks should be in the VMEM (compressed) format and should be in banks of 
 
 ## performance.ini
 
-MiniDexed is 8-parts multitimbral and each of these tone generators (TG1 - TG8) can be parameterized. All settings that can be made on the MiniDexed can be saved in a performance.ini file.  This includes voice, bank (although see next comment), PAN, detune, volume, cutoff, MIDI channel and so on.
+MiniDexed is 8-parts multitimbral and each of these parts corresponds to a tone generator (TG1 - TG8) which can be parameterized. All settings that can be changed from the MiniDexed menu can be saved in a performance.ini file.  This includes voice, bank (although see next comment), PAN, detune, volume, cutoff, MIDI channel and so on.
 
 Any changes made under "Edit Voice" are also saved in Performance.ini but note that these changes override any bank or voice numbers stored.
 
-In fact when a performance is saved all currently "live" voice data, whether an edited voice or a voice loaded from a bank, will always be written out to the performance.ini file and when loaded back in it will always take precedence over any bank or voice number specified in the file.  The consequence of this is that if a performance.ini file is edited by hand (i.e. away from MiniDexed directly from the SD card) and the bank and voice numbers changed, then the VoiceDataX lines will have to be cleared for the bank and voice settings to take effect.  The VoiceData will be recreated from the "live" voice whenever the performance is next saved.
+In fact when a performance is saved all currently "live" voice data, whether an edited voice or a voice loaded from a bank, will always be written out to the performance.ini file and when loaded back in it will always take precedence over any bank or voice number specified in the file.  The consequence of this is that if a performance.ini file is edited by hand (i.e. away from MiniDexed directly from the SD card) and the bank and voice numbers changed, then the VoiceDataX lines will have to be cleared for the bank and voice settings to take effect and the VoiceData will be recreated from the "live" voice whenever the performance is next saved.
 
 The default performance.ini file is located in root and will load while MiniDexed starts up.
-Switchable performances files must be saved in a "performance" named folder.
-
+Switchable performances files must be saved in a "performance" folder:
 ```
-performance/000000_Perf000000.ini
-performance/000001_Perf000001.ini
+performance/000002_FirstPerf.ini
+performance/000003_NextPerf.ini
 ...
+performance/000128_LastPerf.ini
 ```
-The format file name must be: XXXXXX_filename.ini, XXXXXX is the incremental index and Name can't exceed 14 characters. Example: 000001_Perf000001.ini.
+The file name has to have the following format: XXXXXX_PerfName.ini, where XXXXXX is the performance number (000001 to 000128) and PerfName can't exceed 14 characters.
+
+Note that performance 1 refers to the original performance.ini file stored in the root directory, so additional performances will start from 000002.
+
+Performances can also be stored in additional banks as follows:
+```
+performance/002_FirstBank/000001_Bank2FirstPerf.ini
+performance/002_FirstBank/000002_Bank2NextPerf.ini
+performance/003_SecondBank/000001_Bank3FirstPerf.ini
+performance/003_SecondBank/000128_Bank3LastPerf.ini
+performance/128_LastBank/000128_LastBankLastPerf.ini
+```
+The bank name format is BBB_Bankname.ini, where BBB is a bank number between 002-128.  The first bank (001) refers to the performance files in the performance/ directory itself so cannot be used for an additional bank.
+
+When MiniDexed is configured so that MIDI Program Change messages will select performances, the performance number (XXXXXX above) corresponds to the MIDI Program Change number (1..128) and the bank number (BBB above) corresponds to the MIDI BANKSEL message (1-128).  Note that only the BANKSEL LSB is actually significant, but the MIDI specification states that both MSB and LSB should be transmitted.  MiniDexed will change banks when it receives the LSB message, pairing it with the last received MSB.
+
+Also note as detailed in the MIDI specification, the 1..128 performance and bank numbers will be converted to the MIDI 0..127 range "on the wire" in MIDI messages.
+
+MiniDexed supports up to 128 banks each containing 128 performances, although as previously noted, Bank 001/Perf 000001 is reserved for the default performance.ini file.
+
+All performance files have the following format and parameters, with the first section repeated for each of the 8 tone generators and then an additional effects section at the end.
+
+As mentioned above, BankNumber and VoiceNumber are only significant if VoiceData is empty, but VoiceData will be automatically populated every time a performance is saved.
 
 `TG 1-8` 
 ```
-#BankNumber#=0		# 0 .. 127, points to the bank from /sysex/voices/
-#VoiceNumber#=1		# 1 .. 32, points to voice from the bank
-#MIDIChannel#=1		# 1 .. 16, 0: off, >16: omni mode
-#Volume#=100		# 0 .. 127, volume of the Voice
-#Pan#=64		# 0 .. 127, 64=centre; 0=left; 127=right
-#Detune#=0		# -99 .. 99, 0=in tune
-#Cutoff#=99		# 0 .. 99, Filter setting
-#Resonance#=0		# 0 .. 99, 
-#NoteLimitLow#=0	# 0 .. 127, C-2 .. G8, 60 for the middle C3
-#NoteLimitHigh#=127	# 0 .. 127, C-2 .. G8, 
-#NoteShift#=0		# -24 .. 24, each value is detuned by one semitone
-#ReverbSend#=0		# 0 .. 99
-#PitchBendRange#=2 # 0 .. 12
-#PitchBendStep#=0 # 0 .. 12
-#PortamentoMode#=0 # 0 .. 1
-#PortamentoGlissando#=0 # 0 .. 1
-#PortamentoTime#=0 # 0 .. 99
-#VoiceData#= # space separated hex numbers of 156 voice parameters. Example: 5F 1D 14 32 63 [....] 20 55
-#MonoMode#=0 # 0-off .. 1-On
-#ModulationWheelRange#=99 # 0..99
-#ModulationWheelTarget#=1 # 0..7
-#FootControlRange#=99 # 0..99
-#FootControlTarget#=0 # 0..7
-#BreathControlRange#=99 # 0..99
-#BreathControlTarget#=0 # 0..7
-#AftertouchRange#=99 # 0..99
-#AftertouchTarget#=0 # 0..7
+BankNumber#=0            # 0 .. 127, points to the bank from /sysex/voices/ (in MIDI 0..127 format at present)
+VoiceNumber#=1           # 1 .. 32, points to voice from the bank
+MIDIChannel#=1           # 1 .. 16, 0: off, >16: omni mode
+Volume#=100              # 0 .. 127, volume of the Voice
+Pan#=64                  # 0 .. 127, 64=centre; 0=left; 127=right
+Detune#=0                # -99 .. 99, 0=in tune
+Cutoff#=99               # 0 .. 99, Filter setting
+Resonance#=0             # 0 .. 99, 
+NoteLimitLow#=0          # 0 .. 127, C-2 .. G8, 60 for the middle C3
+NoteLimitHigh#=127       # 0 .. 127, C-2 .. G8, 
+NoteShift#=0             # -24 .. 24, each value is detuned by one semitone
+ReverbSend#=0            # 0 .. 99
+PitchBendRange#=2        # 0 .. 12
+PitchBendStep#=0         # 0 .. 12
+PortamentoMode#=0        # 0 .. 1
+PortamentoGlissando#=0   # 0 .. 1
+PortamentoTime#=0        # 0 .. 99
+VoiceData#=              # space separated hex numbers of 156 voice parameters. Example: 5F 1D 14 32 63 [....] 20 55
+MonoMode#=0              # 0-off .. 1-On
+ModulationWheelRange#=99 # 0..99
+ModulationWheelTarget#=1 # 0..7
+FootControlRange#=99     # 0..99
+FootControlTarget#=0     # 0..7
+BreathControlRange#=99   # 0..99
+BreathControlTarget#=0   # 0..7
+AftertouchRange#=99      # 0..99
+AftertouchTarget#=0      # 0..7
 ```
 
 ```
 # Effects
-#CompressorEnable=1	# 0: off, 1: on
-#ReverbEnable=1		# 0: off, 1: on
-#ReverbSize=70		# 0 .. 99
-#ReverbHighDamp=50	# 0 .. 99
-#ReverbLowDamp=50	# 0 .. 99
-#ReverbLowPass=30	# 0 .. 99
-#ReverbDiffusion=65	# 0 .. 99
-#ReverbLevel=80		# 0 .. 99
+CompressorEnable=1       # 0: off, 1: on
+ReverbEnable=1           # 0: off, 1: on
+ReverbSize=70            # 0 .. 99
+ReverbHighDamp=50        # 0 .. 99
+ReverbLowDamp=50         # 0 .. 99
+ReverbLowPass=30         # 0 .. 99
+ReverbDiffusion=65       # 0 .. 99
+ReverbLevel=80           # 0 .. 99
 ```
