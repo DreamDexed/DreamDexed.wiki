@@ -139,13 +139,14 @@ Click to open a submenu, long-press to close it.
     * **Level** Sets the amount of reverb applied overall
 * **Performance**
   * **Load** Loads a saved performance file wither from `performance.ini` or from the `performance` directory. The flag "[L]" at the upper left of the display indicate the currently loaded performance file
-    * **Default** Loads `performance.ini`
-    * **[Other entries]** Load the respective file from the `performance` directory
+    * **Default** Loads `performance.ini` from the root directory
+    * **[Other entries]** Load the respective file from the selected Bank
   * **Save** Saves the performance configuration
     * **Overwrite** Writes changes to the currently loaded performance file, overwriting it
     * **New** Create a new performance file. By default a suggested name will be generated, but it can be edited before the new file will be created. To do that, Push select (= down) button and move rotary encoder or increment/decrement (= left/right) buttons to move cursor. Select (= down) to confirm and back (= up) to abort
     * **Set as default** Saves the current performance parameters to the default `performance.ini` file, overwriting it. This performance will be loaded each time the device is turned on
   * **Delete** Deletes the currently loaded performance file. Note that the `performance.ini` default performance file cannot be deleted
+  * **Bank** Select a bank. Each bank can contain up to 128 performances. “Default” is bank 001. The currently loaded bank is marked with [L] in the top line of the display.
   * **PCCH** If `MIDIRXProgramChange=1` in `minidexed.ini` then this can be used to make Program Change messages select performances rather than individual voices. Can be set from 1 to 16, Omni (react to all MIDI channels), or Off i.e. Program Change messages act on individual TG voices.
 
 ## Notes
