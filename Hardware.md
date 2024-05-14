@@ -71,6 +71,12 @@ There is also support for SSD1306 128x32 and 128x64 i2c OLEDs. These displays ca
 ![image](https://user-images.githubusercontent.com/2480569/183244462-5aa703a7-e1ca-48e0-950f-6738bf38b7bc.png)
 ![ssd1306-128x64](https://github.com/probonopd/MiniDexed/assets/68612569/5102fb78-0008-4652-a112-3cf10465c660)
 
+## SPI ST7789 Displays
+
+There is some support for ST7789 displays.  This is not enabled by default and will need to be configured in minidexed.ini ([details here](https://github.com/probonopd/MiniDexed/wiki/Files#st7789-spi-displays)).
+
+Given the wide range of ST7789 displays available, there is no guarantee that any specific display will be supported, and some bespoke configuration is almost certainly required.  For these reasons, the use of ST7789 displays is considered an _**advanced option**_ for those wishing (and willing) to experiment.
+
 # User Interface controls
 ## Rotary Encoder
 
