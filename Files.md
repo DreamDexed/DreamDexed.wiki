@@ -123,6 +123,56 @@ If you use a SSD1306 based display, you can rotate and mirror the display in the
 * To mirror the display along the short axis, set `SSD1306LCDMirror=1`
 * To mirror the display along the long axis, set both `SSD1306LCDMirror=1` and `SSD1306LCDRotate=1`
 
+### ST7789 SPI Displays
+
+```
+# ST7789 LCD
+# SPIBus=0 for any RPi (GPIO 10,11,8,7).
+#     Note: Leave blank (default) if no SPI device required.
+# Select=0|1 for CE0 or CE1
+# Data = GPIO pin number
+# Optional: Reset, Backlight = GPIO pin numbers
+# Rotation=0,90,180,270
+# SmallFont=0 (default), 1
+#
+# For a 240 wide display set LCDColumns=15 with LCDRows=2
+SPIBus=
+ST7789Enabled=0
+ST7789Data=
+ST7789Select=
+ST7789Reset=
+ST7789Backlight=
+ST7789Width=240
+ST7789Height=240
+ST7789Rotation=0
+ST7789SmallFont=0
+```
+There is some support for ST7789 based graphical displays.  On a Raspberry Pi the default SPI bus (0) uses GPIO 10 and 11.  SPI GPIO pin 9 (MISO) is not required.  One of the chip select pins (0 or 1) should be configured.  For the default SPI bus (0) these are on GPIO 8 and 7.
+
+On a Raspberry Pi 4 or above there are additional SPI bus and pin options ([more here](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#spi-overview)).
+
+To fully control a ST7789 display also requires a data pin.  Some displays also include options for a reset pin and pin to control the backlight.
+
+The other options (width, height, rotation) should be set for the display.  SmallFont can be enabled if the display is relatively low resolution, but for displays of 240 pixels or higher is not recommended.
+
+For a 240 pixel display without SmallFonts, the display will only support 15 columns:
+```
+LCDColumns=15
+LCDRows=2
+```
+
+**Advanced SPI Options**
+
+The following advanced options should only be used if the display is not being recognised and it is known that an alternative SPI configuration is required:
+```
+SPIBus=
+SPIMode=
+SPIClocKHz=
+```
+SPIBus has already been mentioned.  SPIMode will allow one of the four SPI modes to be configured: 0, 1, 2, 3.  These related to the different combinations of clock polarity and clock phase. The default is mode 0 ([more here](https://en.wikipedia.org/wiki/Serial_Peripheral_Interface#Mode_numbers)).  SPIClockKHz permits an alternative SPI clock speed to be set (in KHz).  The default is 15000 (i.e. 15MHz).
+
+Note that it is recommended that SPI is left inactive if no SPI display is configured (the default).  Also note that given the wide range of ST7789 displays, there is no guarantees that any particular display will be supported, but feel free to add details of the configuration used to the "list of hardware" thread in the discussions ([here](https://github.com/probonopd/MiniDexed/discussions/279)) for any that are found to work.
+
 ### Buttons
 
 ```
