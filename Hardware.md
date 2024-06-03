@@ -2,6 +2,8 @@
 
 # 3d printable file
 
+![image](https://github.com/probonopd/MiniDexed/assets/2480569/f2636cff-f7b8-4b4c-baa1-b31a706721bd)
+
 [STL file for Raspberry Pi 2/3/4 with LCD and rotary encoder](https://github.com/probonopd/MiniDexed/files/9184430/RPi_2_3_4.zip)
 
 ![Internals](https://user-images.githubusercontent.com/2480569/169115034-0be57842-79f9-4c41-a8c4-9db9e43f62c1.png)
