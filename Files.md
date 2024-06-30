@@ -18,6 +18,7 @@ SampleRate=48000
 DACI2CAddress=0
 ChannelsSwapped=0
 EngineType=1
+QuadDAC8Chan=0
 ```
 
 Configures the sound device.
@@ -28,6 +29,7 @@ Configures the sound device.
 * `DACI2CAddress` can be `0` or the i2c address of your i2s DAC (some DACs are using i2c in addition to i2s for control). Leaving it at `0` will try to autodetect well-known DACs. Note that when entering an i2c address, you can use a decimal number or a hexadecimal number prefixed with `0x`
 * `ChannelsSwapped` can be set to `1` if you encounter the left and right stereo channel being swapped. Some hardware is (wrongly) swapping stereo channels
 * `EngineType` sets the synthesizer engine being used. Possible values are `1` (Modern (24-bit), default), `2` ([Mark I](https://en.wikipedia.org/wiki/Yamaha_DX7)), and `3` ([OPL Series](https://en.wikipedia.org/wiki/Yamaha_OPL))
+* `QuadDAC8Chan` is an advanced option for the **Raspberry Pi 5 only**.  It allows the use of four I2S DACs to give 8 independent mono audio channel outputs - one per tone generator (TG1 = DAC1 Left; TG2 = DAC1 Right; TG3 = DAC2 Left; etc). In this mode there are no effects and any pan or effect settings in performances are ignored.  More details [can be found here](https://diyelectromusic.com/2024/05/27/rpi-5-quad-stereo-sound-with-pcm5102a/).
 
 ### MIDI
 
