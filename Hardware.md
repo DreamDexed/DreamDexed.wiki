@@ -181,9 +181,9 @@ To run a Raspberry Pi as a USB device requires the following connections to conn
 **Important: As stated above, the Pi cannot be powered as a USB device and via independent power at the same time**.  However it is possible that the USB device link might not supply enough power for MiniDexed to run with additional peripherals.  Some users have found inventive ways to solve this problem - there is some discussion here: https://forums.raspberrypi.com/viewtopic.php?t=352564 - but this is NOT recommended for use with MiniDexed unless you already know what you are doing.
 
 USB Gadget (device) mode can be enabled at boot time via the following option in MiniDexed.ini:
-* `USBGadget=1`
+If either `USBGadget` is set to `1` or the pin specified for `USBGadgetPin` is pulled down, then USB Gadget (device) mode is enabled.
 
-The default is USBGadget=0, i.e. run in "normal" USB host mode.  MiniDexed has its own USB vendor and device ID of 0x1209 and 0cF043.  This cannot be changed without a rebuild from source.
+The default is USBGadget=0, i.e. run in "normal" USB host mode.  MiniDexed has its own USB vendor and device ID of 0x1209 and 0cF043. This cannot be changed without a rebuild from source.
 
 If USB Gadget mode is enabled on a Pi that doesn't support it, MiniDexed will halt on power up with messages displayed on the HDMI console.
 
