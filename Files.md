@@ -8,6 +8,25 @@ __Note:__ The `#` character is used to denote comments in MiniDexed `.ini` files
 
 ## minidexed.ini
 
+### System Options
+
+_These are more advanced options and do not appear by default in minidexed.ini._
+
+```
+ToneGenerators=8
+Polyphony=16
+```
+
+On a Raspberry Pi 4 or above, the number of Tone Generators can be either 8 or 16 - the default is 8.  For the Raspberry Pi V1/Zero, the number of Tone Generators is fixed at 1 - i.e. a single Tone Generator.  Pi V2, V3 and Zero 2 are fixed at 8 Tone Generators.
+
+The polyphony per Tone Generator can be adjusted for all Raspberry Pi versions.  The following are the default and maximum settings:
+* Pi V1 (inc Zero 1/W): default 8, max 8.
+* Pi V2/V3 (inc Zero 2): default 16, max 16.
+* Pi V4 (inc 400): default 24, max 32.
+* Pi V5: default 32, max 32.
+
+Adjusting these settings can lead to performance issues.  If the sound starts to glitch or crackle with certain voices or performances then try reducing the amount of polyphony.
+
 ### Sound device
 
 ```
