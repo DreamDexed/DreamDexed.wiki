@@ -55,6 +55,8 @@ Thanks __@diyelectromusic__ ([Details](https://github.com/probonopd/MiniDexed/is
 
 An an i2c "backpack" board comes with a built-in potentiometer to adjust contrast. If you are not using An an i2c "backpack" board, you can use a 10k potentiometer between the contrast pin (V0) and GND. The contrast varies with a changing environment temperature. If you don't have a 10k potentiometer at hand, a 2.2k resistor may also do the job, but you may have to experiment with the exact value. If you have a display with an i2c "backpack" PCB, there is already a contrast potentiometer installed.
 
+Note: If you have a common version of the I2C backpack it is probably using either the PCF8574 or PCF8574A expander chip.  The design of this expander usually has the three configurable address pins pulled HIGH which, with no solder bridges in place, would give them a default I2C address of either 0x27 (non-A version) or 0x3F (A version).
+
 **WARNING:** Simpler backpacks are designed to be powered by 5V and include pull-up resistors on the I2C bus to 5V too. If you have one of these you will need a 3V3 to 5V level shifter to avoid pulling up the Pi's I2C GPIO pins to 5V! Alternatively it may be possible to remove (desolder) the built-in pull-ups to 5V and add new ones to 3V3. If you're not sure what kind you have, power the LCD from 5V and GND only and measure the voltage on the I2C pins to see if it is 5V or 3V3.
 
 Non-backpack LCDs, whilst still powered by 5V, are only connected to Pi GPIO outputs, so driving them at 3V3 from the Pi is fine.
