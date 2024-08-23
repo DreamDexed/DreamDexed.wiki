@@ -125,6 +125,8 @@ PCM5102A and PCM5122 based DACs are supported.
 
 The [GY PCM5102 DAC module](https://github.com/dwhinham/mt32-pi/wiki/GY-PCM5102-DAC-module) ([schematic](https://twitter.com/todbot/status/1528074704455471104/photo/3)) (also its variant HW-823) and the [CJMCU 5102 DAC module](https://github.com/dwhinham/mt32-pi/wiki/CJMCU-5102-DAC-module) seem to be reasonably priced I2C DAC modules.
 
+**Note:** it is common for these GY-PCM5102 modules to come with no solder bridges configured.  If you connect it up and there is no sound that is one of the first things to check.  Details of the required jummper settings [can be found here](https://github.com/dwhinham/mt32-pi/wiki/GY-PCM5102-DAC-module).
+
 Once again for any DIY solution, check the IO voltages are compatible with the Pi.  In the case of the GY-PCM5102 modules, they include an on-board power stabiliser to ensure 3V3 operation (and interface) when powered by 5V.
 
 HifiBerry DACs seem to use the same chips but are much higher priced.
