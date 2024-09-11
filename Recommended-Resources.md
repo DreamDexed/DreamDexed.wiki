@@ -28,8 +28,8 @@
 
 ## Listening Examples
 
-* [Yamaha DX7 Playlist on Deezer](https://deezer.page.link/BGnDz1vLfUjVEKdy7)
+* [Yamaha DX7 Playlist on Deezer](https://deezer.page.link/BGnDz1vLfUjVEKdy7) _Dead link_
 
 ## Voice libraries
 
-* http://dxsysex.com/ "Sound Patches for Yamaha DX7 and Emulations"
+* http://dxsysex.com/ "Sound Patches for Yamaha DX7 and Emulations" _Dead link_
