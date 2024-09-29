@@ -41,6 +41,8 @@ Each parameter requires 8 MIDI CC values (one per tone generator) and several fi
 
 Which map is used for each parameter depends on the setting of MIDISystemCCVol, MIDISystemCCPan, and MIDISystemCCDetune [in minidexed.ini](https://github.com/probonopd/MiniDexed/wiki/Files#midi).  The default is 0, i.e. not enabled.
 
+Note: These are in addition to the above system-wide MIDI CC messages which will still be received by, and acted upon, but all Tone Generators configured for the MIDI channel over which they are received. It is recommended that either the above common or the below individual scheme are used.  Whilst combining the two is possible, sending the common "channel volume" (for example) will set the volume of all listening TGs back to the common setting regardless of what had previously been set individually.
+
 |Map|CC Numbers|Hex|Usage|
 |---|---|---|---|
 |1|CC#16-19,80-83|0x10-0x13,0x50-0x53|TG 1-8 Volume, Pan or Detune|
