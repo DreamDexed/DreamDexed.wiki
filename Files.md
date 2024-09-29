@@ -62,6 +62,9 @@ MIDIAutoVoiceDumpOnPC=0
 HeaderlessSysExVoices=0
 ExpandPCAcrossBanks=1
 PerformanceSelectChannel=0
+MIDISystemCCVol=0
+MIDISystemCCPan=0
+MIDISystemCCDetune=0
 
 # See https://github.com/probonopd/MiniDexed/wiki/Hardware#usb-gadget-mode
 USBGadget=0
@@ -77,6 +80,9 @@ Configures MIDI settings.
 * `HeaderlessSysExVoices` instructs MiniDexed to accept "headerless" SysEx voice bank files. Headerless files are 4096 bytes long, compared to the 4104 bytes of "headered" files.  Some voice banks from the Internet have a mix of headered and headerless.  The downside of accepting headerless files is that no validation is possible on the data and loading of voices can take longer on startup.  An alternative to accepting headerless files is to use an external utility to pre-process SysEx files to ensure they are all in a format that MiniDexed can read.
 * `ExpandPCAcrossBanks` instructs MiniDexed to accept Program Change message values 0..127 and map them onto four consecutive banks of voices.  MiniDexed assumes 32 voices per bank.  The original DX7 accepted Program Change values of 0..31 only, but the DX7II accepted 0..63 for internal memory voices and 64..127 for the voices stored on the external cartridge.  Note, if this is enabled then PC values are mapped onto the current selected bank and the next three consecutive banks, even if they are empty or not loaded (so not selectable via the MiniDexed UI menus).  If this is disabled then PC messages using values greater than 31 are ignored.
 * `PerformanceSelectChannel` determines if MIDI Program Change (PC) messages should select individual voices within a tone generator or act at the system level and select performances.  This mirrors the similarly named control on a DX7II.  Setting this to 0 (the default) means PC messages select voices on any tone generators set to the receiving MIDI channel.  Setting this to a MIDI channel (1 to 16) means PC messages on that channel will select performances.  Setting this to a value >16 selects "Omni" mode so any PC messages received select performances.  Note when in performance mode, no PC messages will be passed on to tone generators.  Note that `MIDIRXProgramChange` has to be set to 1 for this to have any affect.
+* `MIDISystemCCVol` enables separate MIDI CC control of the volume of each Tone Generator.  Ideal for use in performance mode when all TGs are responding to the same MIDI channel, this allows individual control of each TG via a series of 8 distinct MIDI CC messages - one per TG.  There are 7 fixed maps of 8 MIDI CC messages that can be chosen for any of TG volume, pan or detune: 0=not used (default); [1-7 are defined as detailed on the MIDI pages here](https://github.com/probonopd/MiniDexed/wiki/MIDI-Implementation#additional-tg-control-messages).
+* `MIDISystemCCPan` as above but for individual control of each Tone Generator's pan setting.
+* `MIDISystemCCDetuned` as above but for individual control of each Tone Generator's detuned setting.
 * `USBGadget` determines how the USB ports are used. If set to `1` then USB Gadget (device) Mode is enabled otherwise the system runs in USB Host mode.  When used as a USB Gadget MiniDexed can be plugged into other devices, e.g. a PC.  The normal mode is USB host which means other devices (e.g. keyboards, MIDI controllers) can be plugged into MiniDexed.  USB Gadget mode is only supported on certain versions of the Raspberry Pi and has some important considerations for how the system is powered.  **IMPORTANT**: Read [this](https://github.com/probonopd/MiniDexed/wiki/Hardware#usb-gadget-mode) before enabling this option.
 * `USBGadgetPin` can be used when `USBGadget=1` to allow hardware control over the USB mode.  When the pin defined with `USBGadgetPin` is pulled LOW (and `USBGadget=1`), then USB gadget mode is enabled.  If the pin is unconnected (i.e. left to be pulled HIGH) then USB host mode is assumed.
 
