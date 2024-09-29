@@ -33,6 +33,24 @@ All channel control change messages will act on a specific MIDI channel and will
 |All sound off| CC#120| 0x78|0||
 |All notes off| CC#123| 0x7B|0||
 
+### Additional TG Control Messages
+
+When in performance mode (i.e. all TGs are responding to the same MIDI channel) there is an option to provide control of the volume, pan and detune settings of each individual tone generator over MIDI.
+
+Each parameter requires 8 MIDI CC values (one per tone generator) and several fixed CC maps are possible for use as shown below. Note that apart from the General Purpose controllers (16-19 and 80-83), all of the ranges are considered "undefined" in the MIDI spec.
+
+Which map is used for each parameter is depending on the setting of MIDISystemCCVol, MIDISystemCCPan, and MIDISystemCCDetune [in minidexed.ini](https://github.com/probonopd/MiniDexed/wiki/Files#midi).
+
+|Map|CC Numbers|Hex|Usage|
+|---|---|---|---|
+|1|CC#16-19,80-83|0x10-0x13,0x50-0x53|TG 1-8 Volume, Pan or Detune|
+|2|CC#20-27|0x14-0x1B|(as above)|
+|3|CC#52-59|0x34-0x3B|(as above)|
+|4|CC#102-109|0x66-0x6D|(as above)|
+|5|CC#110-117|0x6E-0x75|(as above)|
+|6|CC#3,9,14,15,28-31|0x03,0x09,0x0E,0x0F,0x1C-0x1F|(as above)|
+|7|CC#35,41,46,47,60-63|0x23,0x29,0x2E,0x2F,0x3C-0x3F|(as above)|
+
 ## MIDI System Messages
 
 tbd
