@@ -39,7 +39,7 @@ When in performance mode (i.e. all TGs are responding to the same MIDI channel) 
 
 Each parameter requires 8 MIDI CC values (one per tone generator) and several fixed CC maps are possible for use as shown below. Note that apart from the General Purpose controllers (16-19 and 80-83), all of the ranges are considered "undefined" in the MIDI spec.
 
-Which map is used for each parameter is depending on the setting of MIDISystemCCVol, MIDISystemCCPan, and MIDISystemCCDetune [in minidexed.ini](https://github.com/probonopd/MiniDexed/wiki/Files#midi).
+Which map is used for each parameter depends on the setting of MIDISystemCCVol, MIDISystemCCPan, and MIDISystemCCDetune [in minidexed.ini](https://github.com/probonopd/MiniDexed/wiki/Files#midi).  The default is 0, i.e. not enabled.
 
 |Map|CC Numbers|Hex|Usage|
 |---|---|---|---|
