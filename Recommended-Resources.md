@@ -33,4 +33,4 @@
 ## Voice libraries
 
 * http://dxsysex.com/ "Sound Patches for Yamaha DX7 and Emulations" _Dead link_
-(https://web.archive.org/web/20220111135340/http://dxsysex.com/) _On Wayback Machine_
+https://web.archive.org/web/20220111135340/http://dxsysex.com/ _On Wayback Machine_
