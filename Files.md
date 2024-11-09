@@ -4,7 +4,7 @@ The following files affect the configuration of MiniDexed in various ways:
 * [Voice Data (.syx)](#voice-data-syx-files)
 * [performance.ini](#performanceini)
 
-__Note:__ The `#` character is used to denote comments in MiniDexed `.ini` files, not the `;` character ([details](https://github.com/rsta2/circle/discussions/409#discussioncomment-7622660)).
+__Note:__ The `#` character is used to denote comments in MinfiDexed `.ini` files, not the `;` character ([details](https://github.com/rsta2/circle/discussions/409#discussioncomment-7622660)).
 
 ## minidexed.ini
 
@@ -303,7 +303,7 @@ ProfileEnabled=0
 Configures output useful for debugging.
 
 * `MIDIDumpEnabled` can be set to `1` to print incoming MIDI messages to an attached HDMI display. This can be useful to see what MIDI data an attached device is sending to MiniDexed
-* `ProfileEnabled can be set to `1` to periodically print CPU usage information to an attached HDMI display
+* `ProfileEnabled` can be set to `1` to periodically print CPU usage information to an attached HDMI display
 
 ## cmdline.txt
 
