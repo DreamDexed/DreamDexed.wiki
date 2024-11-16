@@ -110,6 +110,107 @@ __NOTE:__ As DNS-SD service discovery a.k.a. "Bonjour", "Zeroconf" is currently 
 
 Like rtpMIDI, UDP MIDI also allows you to send MIDI data from a host computer to MiniDexed.
 
+This can be used in conjunction with the [MIDI Button Navigation](https://github.com/probonopd/MiniDexed/wiki/Files#midi-button-navigation) functionality to simulate keys being pressed on the MiniDexed device (which is neat for e.g., test automation):
+
+```
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+
+"""
+Send MIDI messages to MiniDexed to navigate the menu.
+This script is useful to automate operating the MiniDexed menu, e.g., for test automation.
+"""
+
+import sys
+import socket
+import time
+
+server_address = "minidexed.local"
+
+# This may require Apple Bonjour on Windows or Avahi on Linux to be installed to resolve the hostname
+ip_address = socket.gethostbyname(server_address)
+
+"""
+minidexed.ini has
+
+# MIDI Button Navigation
+#  Specify MIDI CC to act as a button
+#  NB: Off < 64 < ON
+# CC channel: 0=OFF; 1-16 MIDI Ch; >16 Omni
+MIDIButtonCh=17
+MIDIButtonNotes=0
+# Arrow left
+MIDIButtonPrev=46
+# Arrow right
+MIDIButtonNext=47
+# Arrow up
+MIDIButtonBack=48
+# Arrow down
+MIDIButtonSelect=49
+# Home button
+MIDIButtonHome=50
+MIDIButtonPgmUp=51
+MIDIButtonPgmDown=52
+MIDIButtonTGUp=53
+MIDIButtonTGDown=54
+"""
+
+# Virtual buttons; needs to match values in minidexed.ini
+arrow_left = 46
+arrow_right = 47
+arrow_up = 48
+arrow_down = 49
+home = 50
+pgm_up = 51
+pgm_down = 52
+tg_up = 53
+tg_down = 54
+
+def pressButton(virtual_button=arrow_right):
+    sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+    message = b'\xB0' + bytes([virtual_button]) + b'\x7F'
+    print("Sending MIDI message: ", message)
+    sock.sendto(message, (ip_address, 1999))
+    time.sleep(0.1)
+    message = b'\xB0' + bytes([virtual_button]) + b'\x00'
+    print("Sending MIDI message: ", message)
+    sock.sendto(message, (ip_address, 1999))
+    sock.close()
+    time.sleep(1) # Lower values may cause the message to be lost
+
+if __name__ == "__main__":
+    pressButton(home)
+    pressButton(arrow_left)
+    pressButton(arrow_down)
+    pressButton(arrow_down)
+    pressButton(arrow_down)
+    print("Changing program")
+    pressButton(pgm_up)
+    time.sleep(3)
+    print("Restoring program")
+    pressButton(pgm_down)
+    time.sleep(1)
+    print("Changing TG")
+    pressButton(tg_up)
+    time.sleep(3)
+    print("Restoring TG")
+    pressButton(tg_down)
+    
+    # Go to TG1 Edit Voice
+    pressButton(home)
+    pressButton(arrow_down)
+    pressButton(arrow_right)
+    # 13 times arrow right
+    for i in range(13):
+        pressButton(arrow_right)
+    pressButton(arrow_down)
+
+    time.sleep(1)
+    pressButton(home)
+    
+    sys.exit(0)
+```
+
 ## FTP
 
 FTP allows you to access the contents of the microSD card inside the Raspberry Pi over the network (e.g., to update the firmware and/or modify voices and performances without taking the microSD card out of the Raspberry Pi).
