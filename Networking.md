@@ -20,13 +20,13 @@ Circle, which MiniDexed is based on, has WLAN support for the following Raspberr
 * UDP MIDI
 * FTP (e.g., to update without taking the microSD card out of the Pi)
 
-It is possible to use MiniDexed in conjunction with Dexed on a host computer. This allows you to send voices from Dexed to MiniDexed over the network, and to use Dexed as a GUI "programmer" for MiniDexed, meaning that any changes in Dexed are immediately reflected in MiniDexed.
-
 ## rtpMIDI
 
 rtpMIDI (also known as  "AppleMIDI") allows you to send MIDI data from a host computer to MiniDexed.
 
 This allows us to send MIDI e.g., from DAWs, Dexed on the PC, or even sysex for voices from the web browser using sites like [patches.fm](https://patches.fm).
+
+It is also possible to use MiniDexed in conjunction with Dexed on a host computer. This allows you to send voices from Dexed to MiniDexed over the network, and to use Dexed as a GUI "programmer" for MiniDexed, meaning that any changes in Dexed are immediately reflected in MiniDexed.
 
 ### Windows
 
