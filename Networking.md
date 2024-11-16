@@ -1,6 +1,8 @@
-There is a [version](https://github.com/probonopd/MiniDexed/pull/747) of MiniDexed that adds networking support.
+There is an experimental [version](https://github.com/probonopd/MiniDexed/pull/747) of MiniDexed that adds networking support.
 
-__Please note:__ This functionality is not in the main release of MiniDexed yet. This page is a work in progress.
+__NOTE:__ This functionality is not in the main release of MiniDexed yet. This page is a work in progress.
+
+__NOTE:__ This is very insecure and should only be used in your private network in which you are the only user. Currently anyone on your network can access your MiniDexed device and can read the WLAN password in clear text from it.
 
 ## WLAN support
 
@@ -48,7 +50,7 @@ and Dexed like this
 
 Tested with Logic Pro 9.1.8 on Mac OS X 10.6.8. Unfortunately GarageBand does not support sending MIDI data to external MIDI devices.
 
-__Note:__ As DNS-SD service discovery a.k.a. "Bonjour", "Zeroconf" is currently disabled, you will need to enter the IP address of your MiniDexed device manually by clicking "+" under "Directory".
+__NOTE:__ As DNS-SD service discovery a.k.a. "Bonjour", "Zeroconf" is currently disabled, you will need to enter the IP address of your MiniDexed device manually by clicking "+" under "Directory".
 
 ### Linux
 
@@ -62,9 +64,7 @@ Like rtpMIDI, UDP MIDI also allows you to send MIDI data from a host computer to
 
 FTP allows you to access the contents of the microSD card inside the Raspberry Pi over the network (e.g., to update the firmware and/or modify voices and performances without taking the microSD card out of the Raspberry Pi).
 
-Username: `admin`, password: `admin`. 
-
-__Note:__ This is very insecure and should only be used in your private network in which you are the only user.
+Username: `admin`, password: `admin`.
 
 Unfortunately, the FTP clients built into Windows 11 and macOS are known not to work with the FTP implementation currently being used in MiniDexed. The following FTP clients are known to work:
 
