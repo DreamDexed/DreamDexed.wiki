@@ -34,15 +34,22 @@ In the file `minidexed.ini`, edit the configuration:
 
 ```
 # Network
-NetworkEnabled=1
+NetworkEnabled=0
 NetworkDHCP=1
 # NetworkType ( wifi ; ethernet )
 NetworkType=wifi
+NetworkHostname=MiniDexed
+NetworkIPAddress=0
+NetworkSubnetMask=0
+NetworkDefaultGateway=0
+NetworkDefaultGateway=0
 ```
 
 Set `NetworkType` to either `wifi` for WLAN or `ethernet` for wired LAN.
 
 Set `NetworkEnabled` to `1` if you would like to activate this feature.
+
+__NOTE:__ If you have more than one MiniDexed device on the same network, you need to change the values for `NetworkHostname` to unique values in order to distinguish between them.
 
 In the file `wpa_supplicant.conf`, edit the configuration:
 
