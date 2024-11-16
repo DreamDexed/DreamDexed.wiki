@@ -56,6 +56,12 @@ Uncomment the line `country=` and set the correct country code for your location
 
 __NOTE:__ This is very insecure and should only be used in your private network in which you are the only user. Currently anyone on your network can access your MiniDexed device and can read the WLAN password in clear text from it. Furthermore, anyone with physical access to the microSD card in your Raspberry Pi can read the WLAN password in clear text.
 
+If the network configuration is working, MiniDexed should show the IP address assigned to it via DHCP when booted:
+
+![image](https://github.com/user-attachments/assets/c223a197-c613-4765-8277-ec96bfd5a89a)
+
+You will need this IP address to connect to MiniDexed over the network.
+
 ## rtpMIDI
 
 rtpMIDI (also known as  "AppleMIDI") allows you to send MIDI data from a host computer to MiniDexed.
