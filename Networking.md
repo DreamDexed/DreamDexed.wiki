@@ -20,6 +20,8 @@ Circle, which MiniDexed is based on, has WLAN support for the following Raspberr
 * UDP MIDI
 * FTP (e.g., to update without taking the microSD card out of the Pi)
 
+It is possible to use MiniDexed in conjunction with Dexed on a host computer. This allows you to send voices from Dexed to MiniDexed over the network, and to use Dexed as a GUI "programmer" for MiniDexed, meaning that any changes in Dexed are immediately reflected in MiniDexed.
+
 ## rtpMIDI
 
 rtpMIDI (also known as  "AppleMIDI") allows you to send MIDI data from a host computer to MiniDexed.
@@ -30,8 +32,6 @@ This allows us to send MIDI e.g., from DAWs, Dexed on the PC, or even sysex for 
 
 RTP-MIDI on Windows 11 using loopMIDI and rtpMIDI works very nicely as described [here](https://github.com/dwhinham/mt32-pi/wiki/Networking%3A-RTP-MIDI-%28AppleMIDI%29#windows). Playing MIDI from REAPER to MiniDexed over the network.
 
-It is possible to use MiniDexed in conjunction with Dexed on a host computer. This allows you to send voices from Dexed to MiniDexed over the network, and to use Dexed as a GUI "programmer" for MiniDexed, meaning that any changes in Dexed are immediately reflected in MiniDexed.
-
 ![image](https://github.com/user-attachments/assets/9b6555d5-a987-4b4e-86d0-dd18e21ead58)
 
 and Dexed like this
@@ -40,14 +40,13 @@ and Dexed like this
 
 ### macOS
 
-
-Tested with Logic Pro 9.1.8 on Mac OS X 10.6.8
-
 * Open __Audio MIDI Setup__
 * In the __MIDI Studio__ window, double-click __Network__
 * In the __MIDI Network Setup__ window, __MiniDexed__ will appear after a while in "Directory". Set it up like below.
 
 ![mac](https://github.com/user-attachments/assets/cd7df89f-0ba2-4a90-a456-31ca87e14db4)
+
+Tested with Logic Pro 9.1.8 on Mac OS X 10.6.8. Unfortunately GarageBand does not support sending MIDI data to external MIDI devices.
 
 __Note:__ As DNS-SD service discovery a.k.a. "Bonjour", "Zeroconf" is currently disabled, you will need to enter the IP address of your MiniDexed device manually by clicking "+" under "Directory".
 
