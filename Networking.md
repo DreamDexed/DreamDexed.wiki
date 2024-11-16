@@ -96,7 +96,7 @@ __NOTE:__ As DNS-SD service discovery a.k.a. "Bonjour", "Zeroconf" is currently 
 
 ### Linux
 
-(Section to be written)
+[rtpmidid](https://github.com/davidmoreno/rtpmidid) should work, although it has not been tested yet.
 
 ## UDP MIDI
 
