@@ -229,12 +229,16 @@ ButtonPinPgmUp=0
 ButtonActionPgmUp=click
 ButtonPinPgmDown=0
 ButtonActionPgmDown=click
+ButtonPinBankUp=0
+ButtonActionBankUp=click
+ButtonPinBankDown=0
+ButtonActionBankDown=click
 ButtonPinTGUp=0
 ButtonActionTGUp=click
 ButtonPinTGDown=0
 ButtonActionTGDown=click
 ```
-The above can be used to configure optional additional buttons for program up/down and tone generator up/down selection.  Note that program up/down will act on voices if `PerformanceSelectChannel` is 0 and performances if configured for a MIDI channel.
+The above can be used to configure optional additional buttons for program up/down, bank up/down and tone generator up/down selection.  Note that program and bank up/down will act on voices if `PerformanceSelectChannel` is 0 and performances if configured for a MIDI channel.
 
 ### Timeouts
 
@@ -264,6 +268,8 @@ MIDIButtonSelect=04
 MIDIButtonHome=06
 MIDIButtonPgmUp=0
 MIDIButtonPgmDown=0
+MIDIButtonBankUp=0
+MIDIButtonBankDown=0
 MIDIButtonTGUp=0
 MIDIButtonTGDown=0
 ```
