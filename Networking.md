@@ -1,4 +1,4 @@
-There is an experimental [version](https://github.com/probonopd/MiniDexed/pull/747) of MiniDexed that adds networking support.
+There is an experimental [version](https://github.com/probonopd/MiniDexed/pull/747) of MiniDexed that adds networking support. (To get the latest experimental build, _scroll all the way down_ on that page and use the _latest _ "Build for testing".)
 
 __NOTE:__ This functionality is not in the main release of MiniDexed yet. This page is a work in progress.
 
