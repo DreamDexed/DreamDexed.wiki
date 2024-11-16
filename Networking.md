@@ -23,9 +23,10 @@ Circle, which MiniDexed is based on, has networking support for the following Ra
 
 ## Functionality
 
-* rtpMIDI a.k.a. "AppleMIDI" (currently without DNS-SD service discovery a.k.a. "Bonjour", "Zeroconf")
+* rtpMIDI a.k.a. "AppleMIDI"
 * UDP MIDI
 * FTP (e.g., to update without taking the microSD card out of the Pi)
+* DNS-SD service discovery a.k.a. "Bonjour", "Zeroconf"
 
 ## Configuration
 
@@ -100,7 +101,7 @@ and Dexed like this
 
 Tested with Logic Pro 9.1.8 on Mac OS X 10.6.8. Unfortunately GarageBand does not support sending MIDI data to external MIDI devices.
 
-__NOTE:__ As DNS-SD service discovery a.k.a. "Bonjour", "Zeroconf" is currently disabled, you will need to enter the IP address of your MiniDexed device manually by clicking "+" under "Directory".
+__NOTE:__ If DNS-SD service discovery a.k.a. "Bonjour", "Zeroconf" is not available on your machine, you will need to enter the IP address of your MiniDexed device manually by clicking "+" under "Directory".
 
 ### Linux
 
@@ -227,7 +228,6 @@ Unfortunately, the FTP clients built into Windows 11 and macOS are known not to 
 * The FTP implementation is very rudimentary and does not work with all FTP clients, especially those built natively into operating systems. A more robust (S)FTP implementation would be welcome. A pull request enabling this would be appreciated
 * FTP is always on. We should find a way to only enable it when required, either trough the menu system, or a pin configuration at boot time.  A pull request enabling this would be appreciated 
 * Currently you can only send MIDI data from the host computer to MiniDexed, not the other way around. A pull request enabling this would be appreciated
-* DNS-SD service discovery a.k.a. "Bonjour", "Zeroconf" is currently disabled. We hope that circle can be fixed upstream to allow for this feature without causing unwanted side effects such as "stuck notes"
 * rtpMIDI session initiation is not implemented; mt32-pi can only be invited to be a participant in an existing session (you must create a session on a PC or other device that supports it, and invite MiniDexed to the session)
 * MiniDexed can only participate in one rtpMIDI session at a time
 * rtpMIDI journalling is not implemented, so it is not possible to recover from packet loss. A reliable network connection is required. If your network suffers from frequent packet loss/disconnections, this feature is probably not going to work well for you
