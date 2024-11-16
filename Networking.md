@@ -19,6 +19,7 @@ Circle, which MiniDexed is based on, has networking support for the following Ra
 | Raspberry Pi 4 Model B            |                ✔                 |                ✔ (2.4 and 5GHz)                 |
 | Raspberry Pi Compute Module 3, 3+ |                ❌                 |                        ❌                        |
 | Raspberry Pi Compute Module 4     | ✔ (if provided by carrier board) | ✔ (if using a "WLAN" model, 2.4 and 5GHz) |
+| Raspberry Pi 5                    |               tbc                 |                      tbc                         |
 
 ## Functionality
 
