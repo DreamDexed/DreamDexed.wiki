@@ -42,12 +42,14 @@ NetworkHostname=MiniDexed
 NetworkIPAddress=0
 NetworkSubnetMask=0
 NetworkDefaultGateway=0
-NetworkDefaultGateway=0
+NetworkDNSServer=0
 ```
 
 Set `NetworkType` to either `wifi` for WLAN or `ethernet` for wired LAN.
 
 Set `NetworkEnabled` to `1` if you would like to activate this feature.
+
+The default configuration attempts to get an IP address and DNS server from your network via DHCP. If you prefer to use a static IP address, you can edit the `NetworkIPAddress`, `NetworkSubnetMask`, `NetworkDefaultGateway`, and `NetworkDNSServer` settings accordingly.
 
 __NOTE:__ If you have more than one MiniDexed device on the same network, you need to change the values for `NetworkHostname` to unique values in order to distinguish between them.
 
