@@ -61,5 +61,13 @@ Like rtpMIDI, UDP MIDI also allows you to send MIDI data from a host computer to
 
 ## FTP
 
-FTP allows you to access the contents of the microSD card inside the Raspberry Pi over the network (e.g., to update without taking the microSD card out of the Raspberry Pi).
+FTP allows you to access the contents of the microSD card inside the Raspberry Pi over the network (e.g., to update the firmware and/or modify voices and performances without taking the microSD card out of the Raspberry Pi).
 
+Username: `admin`, password: `admin`. 
+
+__Note:__ This is very insecure and should only be used in your private network in which you are the only user.
+
+Unfortunately, the FTP clients built into Windows 11 and macOS are known not to work with the FTP implementation currently being used in MiniDexed. The following FTP clients are known to work:
+
+* Total Commander for Windows
+* WinSCP for Windows
