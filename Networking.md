@@ -2,7 +2,7 @@ There is an experimental [version](https://github.com/probonopd/MiniDexed/pull/7
 
 __NOTE:__ This functionality is not in the main release of MiniDexed yet. This page is a work in progress.
 
-__NOTE:__ This is very insecure and should only be used in your private network in which you are the only user. Currently anyone on your network can access your MiniDexed device and can read the WLAN password in clear text from it. Furthermore, anyone with physical access to the microSD card in your Raspberry Pi can read the WLAN password in clear text.
+__NOTE:__ ⚠️ This is very insecure and should only be used in your private network in which you are the only user. Currently anyone on your network can access your MiniDexed device and can read the WLAN password in clear text from it. Furthermore, anyone with physical access to the microSD card in your Raspberry Pi can read the WLAN password in clear text.
 
 ## WLAN support
 
@@ -54,7 +54,9 @@ network={
 
 Uncomment the line `country=` and set the correct country code for your location. Replace `my-ssid` with the SSID of your WLAN and replace `my-password` with the password of your WLAN.
 
-__NOTE:__ This is very insecure and should only be used in your private network in which you are the only user. Currently anyone on your network can access your MiniDexed device and can read the WLAN password in clear text from it. Furthermore, anyone with physical access to the microSD card in your Raspberry Pi can read the WLAN password in clear text.
+**__NOTE:** Failure to set the correct country code may result in inability to connect to certain Wi-Fi networks, especially 5GHz access points.
+
+__NOTE:__ ⚠️ This is very insecure and should only be used in your private network in which you are the only user. Currently anyone on your network can access your MiniDexed device and can read the WLAN password in clear text from it. Furthermore, anyone with physical access to the microSD card in your Raspberry Pi can read the WLAN password in clear text.
 
 If the network configuration is working, MiniDexed should show the IP address assigned to it via DHCP when booted:
 
@@ -110,6 +112,14 @@ Unfortunately, the FTP clients built into Windows 11 and macOS are known not to 
 
 * Total Commander for Windows
 * WinSCP for Windows
+
+## Limitations
+
+* 
+* The FTP implementation is very rudimentary and does not work with all FTP clients, especially those built natively into operating systems. A more robust (S)FTP implementation would be welcome. A pull request enabling this would be appreciated
+* FTP is always on. We should find a way to only enable it when required, either trough the menu system, or a pin configuration at boot time.  A pull request enabling this would be appreciated 
+* Currently you can only send MIDI data from the host computer to MiniDexed, not the other way around. A pull request enabling this would be appreciated
+* DNS-SD service discovery a.k.a. "Bonjour", "Zeroconf" is currently disabled. We hope that circle can be fixed upstream to allow for this feature without causing unwanted side effects such as "stuck notes"
 
 ## Acknowledgements
 
