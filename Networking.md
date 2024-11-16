@@ -1,0 +1,65 @@
+There is a [version](https://github.com/probonopd/MiniDexed/pull/747) of MiniDexed that adds networking support.
+
+__Please note:__ This functionality is not in the main release of MiniDexed yet. This page is a work in progress.
+
+## WLAN support
+
+Circle, which MiniDexed is based on, has WLAN support for the following Raspberry Pi models:
+
+* Raspberry Pi 3A+
+* Raspberry Pi 3B
+* Raspberry Pi 4B
+* Raspberry Pi 400
+* Raspberry Pi 5
+* Raspberry Pi Zero W
+* Raspberry Pi Zero 2 W
+
+## Functionality
+
+* rtpMIDI a.k.a. "AppleMIDI" (currently without DNS-SD service discovery a.k.a. "Bonjour", "Zeroconf")
+* UDP MIDI
+* FTP (e.g., to update without taking the microSD card out of the Pi)
+
+## rtpMIDI
+
+rtpMIDI (also known as  "AppleMIDI") allows you to send MIDI data from a host computer to MiniDexed.
+
+This allows us to send MIDI e.g., from DAWs, Dexed on the PC, or even sysex for voices from the web browser using sites like [patches.fm](https://patches.fm).
+
+### Windows
+
+RTP-MIDI on Windows 11 using loopMIDI and rtpMIDI works very nicely as described [here](https://github.com/dwhinham/mt32-pi/wiki/Networking%3A-RTP-MIDI-%28AppleMIDI%29#windows). Playing MIDI from REAPER to MiniDexed over the network.
+
+It is possible to use MiniDexed in conjunction with Dexed on a host computer. This allows you to send voices from Dexed to MiniDexed over the network, and to use Dexed as a GUI "programmer" for MiniDexed, meaning that any changes in Dexed are immediately reflected in MiniDexed.
+
+![image](https://github.com/user-attachments/assets/9b6555d5-a987-4b4e-86d0-dd18e21ead58)
+
+and Dexed like this
+
+![image](https://github.com/user-attachments/assets/b8ed0dee-d992-4028-a5c3-77147100d88e)
+
+### macOS
+
+
+Tested with Logic Pro 9.1.8 on Mac OS X 10.6.8
+
+* Open __Audio MIDI Setup__
+* In the __MIDI Studio__ window, double-click __Network__
+* In the __MIDI Network Setup__ window, __MiniDexed__ will appear after a while in "Directory". Set it up like below.
+
+![mac](https://github.com/user-attachments/assets/cd7df89f-0ba2-4a90-a456-31ca87e14db4)
+
+__Note:__ As DNS-SD service discovery a.k.a. "Bonjour", "Zeroconf" is currently disabled, you will need to enter the IP address of your MiniDexed device manually.
+
+### Linux
+
+(Section to be written)
+
+## UDP MIDI
+
+Like rtpMIDI, UDP MIDI also allows you to send MIDI data from a host computer to MiniDexed.
+
+## FTP
+
+FTP allows you to access the contents of the microSD card inside the Raspberry Pi over the network (e.g., to update without taking the microSD card out of the Raspberry Pi).
+
