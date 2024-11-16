@@ -9,7 +9,7 @@ __NOTE:__ ⚠️ This is very insecure and should only be used in your private n
 Circle, which MiniDexed is based on, has networking support for the following Raspberry Pi models:
 
 
-| Model                             |             Ethernet             |                      Wi-Fi                      |
+| Model                             |             Ethernet             |                       WLAN                      |
 |-----------------------------------|:--------------------------------:|:-----------------------------------------------:|
 | Raspberry Pi Zero 2 W             |                ❌                 |                 ✔ (2.4GHz only)                 |
 | Raspberry Pi 2 Model B            |                ✔                 |                        ❌                        |
