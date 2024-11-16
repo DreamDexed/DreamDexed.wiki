@@ -135,9 +135,11 @@ ip_address = socket.gethostbyname(server_address)
 minidexed.ini has
 
 # MIDI Button Navigation
-#  Specify MIDI CC to act as a button
+#  Specify MIDI CC to act as a button (0 = ununsed, so don't use CC 0)
 #  NB: Off < 64 < ON
 # CC channel: 0=OFF; 1-16 MIDI Ch; >16 Omni
+# If MIDIButtonNotes>0 then treat MIDIButton numbers as MIDI
+# Note numbers, triggered with NoteOn/NoteOff, not CC numbers.
 MIDIButtonCh=17
 MIDIButtonNotes=0
 # Arrow left
@@ -152,8 +154,10 @@ MIDIButtonSelect=49
 MIDIButtonHome=50
 MIDIButtonPgmUp=51
 MIDIButtonPgmDown=52
-MIDIButtonTGUp=53
-MIDIButtonTGDown=54
+MIDIButtonBankUp=53
+MIDIButtonBankDown=54
+MIDIButtonTGUp=55
+MIDIButtonTGDown=56
 """
 
 # Virtual buttons; needs to match values in minidexed.ini
@@ -164,8 +168,16 @@ arrow_down = 49
 home = 50
 pgm_up = 51
 pgm_down = 52
-tg_up = 53
-tg_down = 54
+bank_up = 53
+bank_down = 54
+tg_up = 55
+tg_down = 56
+
+# Top level menu
+# [ TG1, TG2, ..., TG8, Effects, Performance ]
+
+# Menu for TG1, TG2, ..., TG8
+# [ Voice, Bank, Volume, Pan, Reverb-Send, Detune, Cutoff, Resonance, Pitch Bend, Portamento, Poly/Mono, Modulation, Channel, Edit Voice ]
 
 def pressButton(virtual_button=arrow_right):
     sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
