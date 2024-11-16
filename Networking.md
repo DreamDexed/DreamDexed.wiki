@@ -4,17 +4,21 @@ __NOTE:__ This functionality is not in the main release of MiniDexed yet. This p
 
 __NOTE:__ ⚠️ This is very insecure and should only be used in your private network in which you are the only user. Currently anyone on your network can access your MiniDexed device and can read the WLAN password in clear text from it. Furthermore, anyone with physical access to the microSD card in your Raspberry Pi can read the WLAN password in clear text.
 
-## WLAN support
+## Ethernet and WLAN support
 
-Circle, which MiniDexed is based on, has WLAN support for the following Raspberry Pi models:
+Circle, which MiniDexed is based on, has networking support for the following Raspberry Pi models:
 
-* Raspberry Pi 3A+
-* Raspberry Pi 3B
-* Raspberry Pi 4B
-* Raspberry Pi 400
-* Raspberry Pi 5
-* Raspberry Pi Zero W
-* Raspberry Pi Zero 2 W
+
+| Model                             |             Ethernet             |                      Wi-Fi                      |
+|-----------------------------------|:--------------------------------:|:-----------------------------------------------:|
+| Raspberry Pi Zero 2 W             |                ❌                 |                 ✔ (2.4GHz only)                 |
+| Raspberry Pi 2 Model B            |                ✔                 |                        ❌                        |
+| Raspberry Pi 3 Model A+           |                ❌                 |                ✔ (2.4 and 5GHz)                 |
+| Raspberry Pi 3 Model B            |                ✔                 |                 ✔ (2.4GHz only)                 |
+| Raspberry Pi 3 Model B+           |                ✔                 |                ✔ (2.4 and 5GHz)                 |
+| Raspberry Pi 4 Model B            |                ✔                 |                ✔ (2.4 and 5GHz)                 |
+| Raspberry Pi Compute Module 3, 3+ |                ❌                 |                        ❌                        |
+| Raspberry Pi Compute Module 4     | ✔ (if provided by carrier board) | ✔ (if using a "with Wi-Fi" model, 2.4 and 5GHz) |
 
 ## Functionality
 
@@ -30,8 +34,11 @@ In the file `minidexed.ini`, edit the configuration:
 # Network
 NetworkEnabled=1
 NetworkDHCP=1
+# NetworkType ( wifi ; ethernet )
 NetworkType=wifi
 ```
+
+Set `NetworkType` to either `wifi` for WLAN or `ethernet` for wired LAN.
 
 Set `NetworkEnabled` to `1` if you would like to activate this feature.
 
