@@ -2,7 +2,7 @@ There is an experimental [version](https://github.com/probonopd/MiniDexed/pull/7
 
 __NOTE:__ This functionality is not in the main release of MiniDexed yet. This page is a work in progress.
 
-__NOTE:__ This is very insecure and should only be used in your private network in which you are the only user. Currently anyone on your network can access your MiniDexed device and can read the WLAN password in clear text from it.
+__NOTE:__ This is very insecure and should only be used in your private network in which you are the only user. Currently anyone on your network can access your MiniDexed device and can read the WLAN password in clear text from it. Furthermore, anyone with physical access to the microSD card in your Raspberry Pi can read the WLAN password in clear text.
 
 ## WLAN support
 
@@ -21,6 +21,40 @@ Circle, which MiniDexed is based on, has WLAN support for the following Raspberr
 * rtpMIDI a.k.a. "AppleMIDI" (currently without DNS-SD service discovery a.k.a. "Bonjour", "Zeroconf")
 * UDP MIDI
 * FTP (e.g., to update without taking the microSD card out of the Pi)
+
+## Configuration
+
+In the file `minidexed.ini`, edit the configuration:
+
+```
+# Network
+NetworkEnabled=1
+NetworkDHCP=1
+NetworkType=wifi
+```
+
+Set `NetworkEnabled` to `1` if you would like to activate this feature.
+
+In the file `wpa_supplicant.conf`, edit the configuration:
+
+```
+#
+# wpa_supplicant.conf
+#
+
+#country=DE
+
+network={
+	ssid="my-ssid"
+	psk="my-password"
+	proto=WPA2
+	key_mgmt=WPA-PSK
+}
+```
+
+Uncomment the line `country=` and set the correct country code for your location. Replace `my-ssid` with the SSID of your WLAN and replace `my-password` with the password of your WLAN.
+
+__NOTE:__ This is very insecure and should only be used in your private network in which you are the only user. Currently anyone on your network can access your MiniDexed device and can read the WLAN password in clear text from it. Furthermore, anyone with physical access to the microSD card in your Raspberry Pi can read the WLAN password in clear text.
 
 ## rtpMIDI
 
