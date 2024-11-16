@@ -243,8 +243,3 @@ Unfortunately, the FTP clients built into Windows 11 and macOS are known not to 
 * rtpMIDI session initiation is not implemented; mt32-pi can only be invited to be a participant in an existing session (you must create a session on a PC or other device that supports it, and invite MiniDexed to the session)
 * MiniDexed can only participate in one rtpMIDI session at a time
 * rtpMIDI journalling is not implemented, so it is not possible to recover from packet loss. A reliable network connection is required. If your network suffers from frequent packet loss/disconnections, this feature is probably not going to work well for you
-
-## Acknowledgements
-
-* [dwhinham/mt32-pi](https://github.com/dwhinham/mt32-pi) for creating networking support for circle
-* [omersiar](https://github.com/omersiar) for porting networking support to MiniDexed
