@@ -110,3 +110,8 @@ Unfortunately, the FTP clients built into Windows 11 and macOS are known not to 
 
 * Total Commander for Windows
 * WinSCP for Windows
+
+## Acknowledgements
+
+* [dwhinham/mt32-pi](https://github.com/dwhinham/mt32-pi) for creating networking support for circle
+* [omersiar](https://github.com/omersiar) for porting networking support to MiniDexed
