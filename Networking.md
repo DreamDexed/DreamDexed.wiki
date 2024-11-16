@@ -52,9 +52,9 @@ network={
 }
 ```
 
-Uncomment the line `country=` and set the correct country code for your location. Replace `my-ssid` with the SSID of your WLAN and replace `my-password` with the password of your WLAN.
+Uncomment the line `country=` and set the correct [country code for your location](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2#Officially_assigned_code_elements). Replace `my-ssid` with the SSID of your WLAN and replace `my-password` with the password of your WLAN.
 
-**__NOTE:** Failure to set the correct country code may result in inability to connect to certain Wi-Fi networks, especially 5GHz access points.
+__NOTE:__ Failure to set the correct country code may result in inability to connect to certain Wi-Fi networks, especially 5GHz access points.
 
 __NOTE:__ ⚠️ This is very insecure and should only be used in your private network in which you are the only user. Currently anyone on your network can access your MiniDexed device and can read the WLAN password in clear text from it. Furthermore, anyone with physical access to the microSD card in your Raspberry Pi can read the WLAN password in clear text.
 
