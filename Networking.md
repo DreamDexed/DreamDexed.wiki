@@ -27,6 +27,7 @@ Circle, which MiniDexed is based on, has networking support for the following Ra
 * UDP MIDI
 * FTP (e.g., to update without taking the microSD card out of the Pi)
 * DNS-SD service discovery a.k.a. "Bonjour", "Zeroconf"
+* Logging over the network to a syslog server (useful for development and testing)
 
 ## Configuration
 
@@ -243,6 +244,71 @@ Unfortunately, the FTP clients built into Windows 11 and macOS are known not to 
 
 * Total Commander for Windows
 * WinSCP for Windows
+
+## Logging over the network to a syslog server
+
+This feature is work in progress.
+
+On the host machine, run a syslog server that listens to port 8514, such as the following simple one implemented in Python:
+
+```
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+
+"""
+Syslog server to receive and display syslog messages from MiniDexed.
+"""
+
+import socket
+import time
+import threading
+
+class SyslogServer:
+    def __init__(self, host='0.0.0.0', port=8514):
+        self.host = host
+        self.port = port
+        self.server = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+        self.server.bind((self.host, self.port))
+        self.start_time = None
+        self.running = True
+
+    def start(self):
+        print(f"Syslog server listening on {self.host}:{self.port}")
+        input_thread = threading.Thread(target=self.wait_for_input)
+        input_thread.daemon = True
+        input_thread.start()
+        while self.running:
+            try:
+                data, address = self.server.recvfrom(1024)
+                self.handle_message(data)
+            except KeyboardInterrupt:
+                self.running = False
+
+    def handle_message(self, data):
+        message = data[2:].decode('utf-8').strip()
+
+        if self.start_time is None:
+            self.start_time = time.time()
+            relative_time = "0:00:00.000"
+        else:
+            elapsed_time = time.time() - self.start_time
+            hours = int(elapsed_time // 3600)
+            minutes = int((elapsed_time % 3600) // 60)
+            seconds = int(elapsed_time % 60)
+            milliseconds = int((elapsed_time % 1) * 1000)
+            relative_time = f"{hours:02d}:{minutes:02d}:{seconds:02d}.{milliseconds:03d}"
+
+        print(f"{relative_time} {message}")
+
+    def wait_for_input(self):
+        input("Press any key to exit...")
+        self.running = False
+
+if __name__ == "__main__":
+    server = SyslogServer()
+    server.start()
+    print("Syslog server stopped.")
+```
 
 ## Limitations
 
