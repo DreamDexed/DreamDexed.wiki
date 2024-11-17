@@ -273,7 +273,8 @@ class SyslogServer:
         self.running = True
 
     def start(self):
-        print(f"Syslog server listening on {self.host}:{self.port}")
+        ip_address = socket.gethostbyname(socket.gethostname())
+        print(f"Syslog server listening on {ip_address}:{self.port}")
         input_thread = threading.Thread(target=self.wait_for_input)
         input_thread.daemon = True
         input_thread.start()
