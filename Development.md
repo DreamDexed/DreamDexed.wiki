@@ -19,6 +19,10 @@ tar xf *-aarch64-none-elf.tar.xz
 # tar xf *-arm-none-eabi.tar.xz
 export PATH=$(readlink -f ./gcc-*aarch64-none*/bin/):$PATH
 RPI=3 bash -ex build.sh
+
+# To rebuild
+cd src/
+make -j4
 ```
 
 ## Building locally
