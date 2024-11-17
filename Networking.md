@@ -2,7 +2,7 @@ There is an experimental [version](https://github.com/probonopd/MiniDexed/pull/7
 
 __NOTE:__ This functionality is not in the main release of MiniDexed yet. This page is a work in progress.
 
-__NOTE:__ ⚠️ This is very insecure and should only be used in your private network in which you are the only user. Currently anyone on your network can access your MiniDexed device and can read the WLAN password in clear text from it. Furthermore, anyone with physical access to the microSD card in your Raspberry Pi can read the WLAN password in clear text.
+__NOTE:__ ⚠️ This is very insecure and should only be used in your private network in which you are the only user. Currently anyone on your network can access your MiniDexed device. Furthermore, anyone with physical access to the microSD card in your Raspberry Pi can read the WLAN password in clear text.
 
 ## Ethernet and WLAN support
 
@@ -75,7 +75,7 @@ Uncomment the line `country=` and set the correct [country code for your locatio
 
 __NOTE:__ Failure to set the correct country code may result in inability to connect to certain WLANs, especially 5 GHz access points.
 
-__NOTE:__ ⚠️ This is very insecure and should only be used in your private network in which you are the only user. Currently anyone on your network can access your MiniDexed device and can read the WLAN password in clear text from it. Furthermore, anyone with physical access to the microSD card in your Raspberry Pi can read the WLAN password in clear text.
+__NOTE:__ ⚠️ This is very insecure and should only be used in your private network in which you are the only user. Currently anyone on your network can access your MiniDexed device. Furthermore, anyone with physical access to the microSD card in your Raspberry Pi can read the WLAN password in clear text.
 
 If the network configuration is working, MiniDexed should show the IP address assigned to it via DHCP when booted:
 
