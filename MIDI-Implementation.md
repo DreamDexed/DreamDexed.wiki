@@ -18,7 +18,7 @@ All channel control change messages will act on a specific MIDI channel and will
 
 |MIDI CC| Decimal| Hex| Values| Notes|
 |---|---|---|---|---|
-|Bank Select (MSB)| CC#00| 0x00| 0..127| Most significant 7-bits of the 14-bit bank number (0..16383).  When received it is saved until a BANKSEL LSB is received.|
+|Bank Select (MSB)| CC#00| 0x00| 0..127| Most significant 7-bits of the 14-bit bank number (0..16383).  When received it is saved until a BANKSEL LSB is received.  Can be configured to correspond to either voice or performance banks depending on the PerformanceSelectChannel or PCCH (see above).|
 |Mod Wheel| CC#01| 0x01| 0..127||
 |Breath Control| CC#02| 0x02| 0..127||
 |Foot Control| CC#04| 0x04| 0..127||
