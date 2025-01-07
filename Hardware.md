@@ -16,6 +16,8 @@ __Please note:__ MiniDexed can be used without any hardware attached to the Rasp
 * DAC for audio output
 * Optional link to a 3V3 compatible MIDI module
 
+![](https://user-images.githubusercontent.com/2480569/166105580-da11481c-8fc7-4375-8ab1-3031ab5c6ad0.png)
+
 Schematic:
 
 ![](https://user-images.githubusercontent.com/68612569/166874870-f8247042-0760-4091-a58d-3a1c9e6b23d0.png)
