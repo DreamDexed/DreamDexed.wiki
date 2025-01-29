@@ -11,16 +11,18 @@
 # Pinout
 
 __Please note:__ MiniDexed can be used without any hardware attached to the Raspberry Pi GPIOs. All hardware is optional and there are a number of different control schemes but this one is a good starting point:
-* 16x2 character LCD
-* Rotary encoder
-* DAC for audio output
-* Optional link to a 3V3 compatible MIDI module
+* 16x2 character LCD.
+* Rotary encoder.
+* DAC for audio output.
+* Optional link to a 3V3 compatible MIDI module.
 
 ![](https://user-images.githubusercontent.com/2480569/166105580-da11481c-8fc7-4375-8ab1-3031ab5c6ad0.png)
 
 Schematic:
 
 ![](https://user-images.githubusercontent.com/68612569/166874870-f8247042-0760-4091-a58d-3a1c9e6b23d0.png)
+
+The schematic assumes a 5V powered module - use 3V3 if you have a 3V3 powered module.
 
 Wiring diagram:
 
@@ -61,7 +63,7 @@ Note: If you have a common version of the I2C backpack it is probably using eith
 
 **WARNING:** Simpler backpacks are designed to be powered by 5V and include pull-up resistors on the I2C bus to 5V too. If you have one of these you will need a 3V3 to 5V level shifter to avoid pulling up the Pi's I2C GPIO pins to 5V! Alternatively it may be possible to remove (desolder) the built-in pull-ups to 5V and add new ones to 3V3. If you're not sure what kind you have, power the LCD from 5V and GND only and measure the voltage on the I2C pins to see if it is 5V or 3V3.
 
-Non-backpack LCDs, whilst still powered by 5V, are only connected to Pi GPIO outputs, so driving them at 3V3 from the Pi is fine.
+Non-backpack LCDs, whilst still powered by 5V, are only connected to Pi GPIO outputs, so driving them at 3V3 from the Pi should be fine ([more here](https://forum.pjrc.com/index.php?threads/3-3v-character-lcds.24206/)).
 
 Pinout with backpack assuming no level shifting is required (thanks @Banana71):
 
