@@ -22,7 +22,7 @@ Schematic:
 
 ![](https://user-images.githubusercontent.com/68612569/166874870-f8247042-0760-4091-a58d-3a1c9e6b23d0.png)
 
-The schematic assumes a 5V powered module - use 3V3 if you have a 3V3 powered module.
+The schematic assumes a 5V powered LCD module - use 3V3 if you have a 3V3 powered module.
 
 Wiring diagram:
 
@@ -61,7 +61,13 @@ An an i2c "backpack" board comes with a built-in potentiometer to adjust contras
 
 Note: If you have a common version of the I2C backpack it is probably using either the PCF8574 or PCF8574A expander chip.  The design of this expander usually has the three configurable address pins pulled HIGH which, with no solder bridges in place, would give them a default I2C address of either 0x27 (non-A version) or 0x3F (A version).
 
-**WARNING:** Simpler backpacks are designed to be powered by 5V and include pull-up resistors on the I2C bus to 5V too. If you have one of these you will need a 3V3 to 5V level shifter to avoid pulling up the Pi's I2C GPIO pins to 5V! Alternatively it may be possible to remove (desolder) the built-in pull-ups to 5V and add new ones to 3V3. If you're not sure what kind you have, power the LCD from 5V and GND only and measure the voltage on the I2C pins to see if it is 5V or 3V3.
+**WARNING:** Simpler backpacks are designed to be powered by 5V and include pull-up resistors on the I2C bus to 5V too. If you have one of these you will need a 3V3 to 5V level shifter to avoid pulling up the Pi's I2C GPIO pins to 5V! Alternatively it may be possible to remove (desolder) the built-in pull-ups. There are some that don't include pullups on the I2C line at all.
+
+If you're not sure what kind you have, power the LCD from 5V and GND only and measure the voltage on the I2C pins.  If it is 5V there are pull-ups with no built-in level shifting.  If it is 3V3 then there are pull-ups with built-in level shifting. If it reads 0, then there are (probably) no pullups at all.  Some LCDs will work fine with VCC=3V3 and some won't.  If there is no built-in level shifting, try powering from 3V3 and see if it works.
+
+The following shows two modules - one without pull-ups (red-left) and one with pullups (black-right).
+
+![LCM1602](https://github.com/user-attachments/assets/ee0c0696-4334-46a1-8b59-27fe03ee5abc)
 
 Non-backpack LCDs, whilst still powered by 5V, are only connected to Pi GPIO outputs, so driving them at 3V3 from the Pi should be fine ([more here](https://forum.pjrc.com/index.php?threads/3-3v-character-lcds.24206/)).
 
