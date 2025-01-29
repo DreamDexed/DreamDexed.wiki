@@ -104,6 +104,7 @@ Button configuration options are available for any the following:
 * Menu Prev/Next/Select
 * Back and Home
 * Program change (up/down)
+* Bank change (up/down)
 * TG select (up/down)
 
 All buttons can optionally also be triggered over MIDI using CC or Note messages.
@@ -112,7 +113,7 @@ This provides the following options for user interface controls:
 * Display with switched rotary encoder.
 * Display with rotary encoder and select/back/home.
 * Display with prev/next/select/back/home.
-* Program up/down and TG up/down (for a simple headless system that just requires voice selection).
+* Program/Bank up/down and TG up/down (for a simple headless system that just requires voice selection).
 * Display with MIDI controls for prev/next/select/back/home.
 * MIDI controls for headless operation for program and TG up/down.
 
@@ -127,7 +128,7 @@ The headphone jack on the Raspberry Pi is known to produce very low quality, noi
 
 PCM5102A and PCM5122 based DACs are supported.
 
-The [GY PCM5102 DAC module](https://github.com/dwhinham/mt32-pi/wiki/GY-PCM5102-DAC-module) ([schematic](https://twitter.com/todbot/status/1528074704455471104/photo/3)) (also its variant HW-823) and the [CJMCU 5102 DAC module](https://github.com/dwhinham/mt32-pi/wiki/CJMCU-5102-DAC-module) seem to be reasonably priced I2C DAC modules.
+The [GY PCM5102 DAC module](https://github.com/dwhinham/mt32-pi/wiki/GY-PCM5102-DAC-module) ([schematic](https://todbot.com/blog/2023/05/16/cheap-stereo-line-out-i2s-dac-for-circuitpython-arduino-synths/)) (also its variant HW-823) and the [CJMCU 5102 DAC module](https://github.com/dwhinham/mt32-pi/wiki/CJMCU-5102-DAC-module) seem to be reasonably priced I2C DAC modules.
 
 **Note:** it is common for cheap GY-PCM5102 modules to come with no solder bridges configured.  If you connect it up and there is no sound that is one of the first things to check.  Details of the required jumper settings [can be found here](https://github.com/dwhinham/mt32-pi/wiki/GY-PCM5102-DAC-module).
 
@@ -143,7 +144,7 @@ MAX98357 based Mono DACs with built-in amplifiers also work (but according to [t
 
 User reported working and non-working hardware is being discussed [here](https://github.com/probonopd/MiniDexed/discussions/279).
 
-__Please note:__ We don't know whether MiniDexed can work with other DACs. DACs that only use I2S are more likely to work than DACs that use I2S and I2C, which may require an I2C initialization sequence that is different for each DAC model. If you have your I2S+I2C DAC working in Linux, you can make a [dump](https://github.com/rsta2/circle/issues/298) of its registers as a starting point... and then get it ported to the (Circle)[https://github.com/rsta2/circle/] environment which MiniDexed is based on.
+__Please note:__ We don't know whether MiniDexed can work with other DACs. DACs that only use I2S are more likely to work than DACs that use I2S and I2C, which may require an I2C initialization sequence that is different for each DAC model. If you have your I2S+I2C DAC working in Linux, you can make a [dump](https://github.com/rsta2/circle/issues/298) of its registers as a starting point... and then get it ported to the [Circle](https://github.com/rsta2/circle/) environment which MiniDexed is based on.
 
 ## HDMI to audio
 
