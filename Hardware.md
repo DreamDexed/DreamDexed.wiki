@@ -69,6 +69,10 @@ The following shows two modules - one without pull-ups (red-left) and one with p
 
 ![LCM1602](https://github.com/user-attachments/assets/ee0c0696-4334-46a1-8b59-27fe03ee5abc)
 
+The following shows how the pull-ups are connected to the PCF85474 and how to remove them.  The Raspberry Pi has pull-ups I2C ([more here](https://learn.adafruit.com/working-with-i2c-devices/pull-up-resistors) and [here](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#inputs)) so this should be ok.  But this is considered advanced, and _"use at your own risk"_.  Different LCD boards will have the pull-ups in different positions so it is important to verify how they are connected to the PCF8574.
+
+![LCM1602-Pullups](https://github.com/user-attachments/assets/ad109ea8-b1eb-41d9-92d8-4bf28b86f264)
+
 Non-backpack LCDs, whilst still powered by 5V, are only connected to Pi GPIO outputs, so driving them at 3V3 from the Pi should be fine ([more here](https://forum.pjrc.com/index.php?threads/3-3v-character-lcds.24206/)).
 
 Pinout with backpack assuming no level shifting is required (thanks @Banana71):
