@@ -61,21 +61,21 @@ An an i2c "backpack" board comes with a built-in potentiometer to adjust contras
 
 Note: If you have a common version of the I2C backpack it is probably using either the PCF8574 or PCF8574A expander chip.  The design of this expander usually has the three configurable address pins pulled HIGH which, with no solder bridges in place, would give them a default I2C address of either 0x27 (non-A version) or 0x3F (A version).
 
-**WARNING:** Simpler backpacks are designed to be powered by 5V and include pull-up resistors on the I2C bus to 5V too. If you have one of these you will need a 3V3 to 5V level shifter to avoid pulling up the Pi's I2C GPIO pins to 5V! Alternatively it may be possible to remove (desolder) the built-in pull-ups. There are some that don't include pullups on the I2C line at all.
+**WARNING:** Some backpacks are designed to be powered by 5V and include pull-up resistors on the I2C bus to 5V too. If you have one of these you will need a 3V3 to 5V level shifter to avoid pulling up the Pi's I2C GPIO pins to 5V! Alternatively it may be possible to remove (desolder) the built-in pull-ups. There are some that don't include pullups on the I2C line at all.
 
-If you're not sure what kind you have, power the LCD from 5V and GND only and measure the voltage on the I2C pins.  If it is 5V there are pull-ups with no built-in level shifting.  If it is 3V3 then there are pull-ups with built-in level shifting. If it reads 0, then there are (probably) no pullups at all.  Some LCDs will work fine with VCC=3V3 and some won't.  If there is no built-in level shifting, try powering from 3V3 and see if it works.
+If you're not sure what kind you have, power the LCD from 5V and GND only, _without connecting it I2C to the pi_, and measure the voltage on the I2C pins.  If it is 5V there are pull-ups with no built-in level shifting.  If it is 3V3 then there are pull-ups with built-in level shifting. If it reads 0, then there are (probably) no pullups at all.  Some LCDs will work fine with VCC=3V3 and some won't.  If there is no built-in level shifting, try powering from 3V3 and see if it works and the display is visible.
 
 The following shows two modules - one without pull-ups (red-left) and one with pullups (black-right).
 
 ![LCM1602](https://github.com/user-attachments/assets/ee0c0696-4334-46a1-8b59-27fe03ee5abc)
 
-The following shows how the pull-ups are connected to the PCF85474 and how to remove them.  The Raspberry Pi has pull-ups I2C ([more here](https://learn.adafruit.com/working-with-i2c-devices/pull-up-resistors) and [here](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#inputs)) so this should be ok.  But this is considered advanced, and _"use at your own risk"_.  Different LCD boards will have the pull-ups in different positions so it is important to verify how they are connected to the PCF8574.
+The following shows how the pull-ups are connected to the PCF85474 on the black (right) module, and how to remove them.  The Raspberry Pi has pull-ups hard-wired onto I2C ([more here](https://learn.adafruit.com/working-with-i2c-devices/pull-up-resistors) and [here](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#inputs)) so this should be ok.  But this is considered advanced, and _"use at your own risk"_.  Different LCD boards will have the pull-ups in different positions so it is important to verify how they are connected to the PCF8574 before getting out a soldering iron.
 
 ![LCM1602-Pullups](https://github.com/user-attachments/assets/ad109ea8-b1eb-41d9-92d8-4bf28b86f264)
 
 Non-backpack LCDs, whilst still powered by 5V, are only connected to Pi GPIO outputs, so driving them at 3V3 from the Pi should be fine ([more here](https://forum.pjrc.com/index.php?threads/3-3v-character-lcds.24206/)).
 
-Pinout with backpack assuming no level shifting is required (thanks @Banana71):
+Pinout with I2C backpack assuming no level shifting is required (thanks @Banana71):
 
 ![](https://user-images.githubusercontent.com/104296205/197457928-df7c8fba-02d6-473b-b433-bdd2e3713bb3.png)
 
