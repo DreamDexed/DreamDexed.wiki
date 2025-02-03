@@ -13,7 +13,7 @@ Many of these have been made available by members of the MiniDexed community and
 
 ## Cases and Enclosures
 
-| Image | Item | Link | Type | License | Creator |
+| Image | Item | Type | Link | License | Creator |
 |-------|------|------|------|---------|---------|
 | <img src="https://user-images.githubusercontent.com/2480569/169115034-0be57842-79f9-4c41-a8c4-9db9e43f62c1.png" width=300 /> | Pi 2,3,4 B+, 1602 LCD, Encoder, DAC | STL | [Hardware Page](https://github.com/probonopd/MiniDexed/wiki/Hardware) | Freely Available | [probonopd](https://github.com/probonopd) |
 | <img src="https://github.com/user-attachments/assets/1768400d-6c02-4e20-acb2-0476b181404a" width=300 /> | Pi 2,3 B+, 1602 LCD, Encoder, DAC | STL | [Thingiverse](https://www.thingiverse.com/thing:5371115) | CC-BY | [romix123](https://github.com/romix123)|
@@ -24,9 +24,9 @@ Many of these have been made available by members of the MiniDexed community and
 
 ## PCBs
 
-| Image | Item | Link | Type | License | Creator |
+| Image | Item | Type | Link | License | Creator |
 |-------|------|------|------|---------|---------|
-| <img src="https://github.com/user-attachments/assets/45c571c9-140a-4bac-bb3a-1f29ea70cc44" width=300 /> | SMT/PCB for 1602 display, encoder, buttons, MIDI | [Blog Post](https://handeyeco.github.io/tech-blog/minidexed-pcb/) [GitHub](https://github.com/handeyeco/minidexed-pcb) | KiCAD | Unknown | [handeyeco](https://github.com/handeyeco) |
+| <img src="https://github.com/user-attachments/assets/45c571c9-140a-4bac-bb3a-1f29ea70cc44" width=300 /> | SMT/PCB for 1602 display, encoder, buttons, MIDI | KiCAD | [Blog Post](https://handeyeco.github.io/tech-blog/minidexed-pcb/) [GitHub](https://github.com/handeyeco/minidexed-pcb) | Unknown | [handeyeco](https://github.com/handeyeco) |
 
 
 ## DIY Kits
