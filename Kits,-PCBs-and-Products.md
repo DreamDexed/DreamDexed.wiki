@@ -3,6 +3,7 @@ The following have been designed for use with, or around, MiniDexed and have bee
 * [Cases and Enclosures](#cases-and-enclosures)
 * [PCBs](#pcbs)
 * [Kits and Products](#kits-and-products)
+* [Random other MiniDexed based Projects](#random-other-minidexed-based-projects)
 
 _**Please Note: None of these kits, products or designs, are endorsed, supported, or otherwise implied to fit any specific purpose.  They are provided as a convenience only.**_
 
@@ -43,3 +44,9 @@ We are aware of the following products that incorporate elements of MiniDexed.  
 |-------|------|------|------|---------|---------|
 | <img src="https://github.com/user-attachments/assets/3ea82bb3-9a94-4b90-b065-f01997e0c94f" width=300 /> | DT-DX Desktop Synth | Product | [Website](https://www.dtronics.nl/dt-dx) | Commercial | [Dtronics](https://www.dtronics.nl/) |
 
+## Random Other MiniDexed Based Projects
+
+Here is a collection of other MiniDexed based projects where the details have been published.
+| Image | Link | Creator |
+|-------|------|---------|
+| <img src="https://github.com/user-attachments/assets/53b4fd75-7323-4c8b-8f31-834f114aaeec" width=300 /> | [MiniDexed TX816](https://diyelectromusic.com/2023/01/22/minidexed-tx816/) | [diyelectromusic](https://github.com/diyelectromusic) |
