@@ -43,6 +43,7 @@ We are aware of the following products that incorporate elements of MiniDexed.  
 | Image | Item | Type | Link | License | Creator |
 |-------|------|------|------|---------|---------|
 | <img src="https://github.com/user-attachments/assets/3ea82bb3-9a94-4b90-b065-f01997e0c94f" width=300 /> | DT-DX Desktop Synth | Product | [Website](https://www.dtronics.nl/dt-dx) | Commercial | [Dtronics](https://www.dtronics.nl/) |
+| <img src="https://github.com/user-attachments/assets/12c60848-b663-4e7a-a7d5-1f4e2b7c966a" width=300 /> | dXeus machina EuroRack MiniDexed | Product | [Website](https://www.genxnoise.com/product-page/dxeus-machina-minidexed-eurorack-format) | Commercial | [gen X noise](https://www.genxnoise.com/) |
 
 ## Random Other MiniDexed Based Projects
 
