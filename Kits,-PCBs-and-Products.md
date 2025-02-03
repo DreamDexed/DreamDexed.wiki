@@ -2,8 +2,7 @@ The following have been designed for use with, or around, MiniDexed and have bee
 
 * [Cases and Enclosures](#cases-and-enclosures)
 * [PCBs](#pcbs)
-* [DIY Kits](#diy-kits)
-* [Products](#products)
+* [Kits and Products](#kits-and-products)
 
 _**Please Note: None of these kits, products or designs, are endorsed, supported, or otherwise implied to fit any specific purpose.  They are provided as a convenience only.**_
 
@@ -35,10 +34,11 @@ Many of these have been made available by members of the MiniDexed community and
 | <img src="https://github.com/user-attachments/assets/8f90546a-a5b9-4ce1-8fd3-e671c6a29ab1" width=300 /> | RPi 400 MiniDexed | Gerbers | [Blog](https://diyelectromusic.com/2023/12/18/rpi-400-midi-and-audio-pcb-build-guide/) [GitHub](https://github.com/diyelectromusic/sdemp_pcbs/tree/main/RPi400MIDIAudio) | MIT | [diyelectromusic](https://github.com/diyelectromusic) |
 | <img src="https://github.com/user-attachments/assets/e5f00f66-bc25-494d-903a-e5e9bede65dd" width=300 /> | RPi 5 Quad DAC MiniDexed | Gerbers | [Blog](https://diyelectromusic.com/2024/06/09/minidexed-quad-dac-pcb-build-guide/) [GitHub](https://github.com/diyelectromusic/sdemp_pcbs/tree/main/RpiQuadDACMiniDexed) | MIT | [diyelectromusic](https://github.com/diyelectromusic) |
 
-## DIY Kits
-
-## Products
+## Kits and Products
 
 We are aware of the following products that incorporate elements of MiniDexed.  _Please note that **MiniDexed does not gain from any of these products** and any queries or requests for support should be directed to the creators of these products._  They are listed here for convenience for the community.
 
+| Image | Item | Type | Link | License | Creator |
+|-------|------|------|------|---------|---------|
+| <img src="https://github.com/user-attachments/assets/3ea82bb3-9a94-4b90-b065-f01997e0c94f" width=300 /> | DT-DX Desktop Synth | Product | [Website](https://www.dtronics.nl/dt-dx) | Commercial | [Dtronics](https://www.dtronics.nl/) |
 
