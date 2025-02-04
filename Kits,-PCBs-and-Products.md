@@ -35,8 +35,7 @@ Many of these have been made available by members of the MiniDexed community and
 | <img src="https://github.com/user-attachments/assets/4233f3fb-98db-43d2-8038-e3c0ddacb71b" width=300 /> | RPi 2,3,4 Dual MiniDexed | Gerbers | [Blog](https://diyelectromusic.com/2023/07/21/rpi-dual-minidexed-pcb-part-2/) [GitHub](https://github.com/diyelectromusic/sdemp_pcbs/tree/main/RpiDualMiniDexed) | MIT | [diyelectromusic](https://github.com/diyelectromusic) |
 | <img src="https://github.com/user-attachments/assets/8f90546a-a5b9-4ce1-8fd3-e671c6a29ab1" width=300 /> | RPi 400 MiniDexed | Gerbers | [Blog](https://diyelectromusic.com/2023/12/18/rpi-400-midi-and-audio-pcb-build-guide/) [GitHub](https://github.com/diyelectromusic/sdemp_pcbs/tree/main/RPi400MIDIAudio) | MIT | [diyelectromusic](https://github.com/diyelectromusic) |
 | <img src="https://github.com/user-attachments/assets/e5f00f66-bc25-494d-903a-e5e9bede65dd" width=300 /> | RPi 5 Quad DAC MiniDexed | Gerbers | [Blog](https://diyelectromusic.com/2024/06/09/minidexed-quad-dac-pcb-build-guide/) [GitHub](https://github.com/diyelectromusic/sdemp_pcbs/tree/main/RpiQuadDACMiniDexed) | MIT | [diyelectromusic](https://github.com/diyelectromusic) |
-| ![](https://github.com/user-attachments/assets/16f38e54-e4a5-4e2d-85c3-9e0387758e8d) | "HAT" | Pimoroni Pirate Audio (multiple variants) | [Shop](https://shop.pimoroni.com/search?q=pirate%20audio) | | [Pimoroni](https://shop.pimoroni.com/) |
-| ![](https://github.com/user-attachments/assets/86f2fadb-bc21-4e8b-a696-a65a734b4832) | mt32-Pi-Midi-Hat by Chrissy | | [GitHub](https://github.com/chris-jh/mt32-pi-midi-hat) | GPL-3.0 | [Chrissy](https://github.com/chris-jh/) | 
+| <img src="https://github.com/user-attachments/assets/86f2fadb-bc21-4e8b-a696-a65a734b4832" width=300 /> | mt32-Pi-Midi-Hat by Chrissy | KiCAD | [GitHub](https://github.com/chris-jh/mt32-pi-midi-hat) | GPL-3.0 | [Chrissy](https://github.com/chris-jh/) | 
 
 ## Kits and Products
 
@@ -44,10 +43,11 @@ We are aware of the following products that incorporate elements of MiniDexed.  
 
 | Image | Item | Type | Link | License | Creator |
 |-------|------|------|------|---------|---------|
+| <img src="https://github.com/user-attachments/assets/16f38e54-e4a5-4e2d-85c3-9e0387758e8d" width=300 /> | Pimoroni Pirate Audio (multiple variants) | Product "HAT" | [Shop](https://shop.pimoroni.com/search?q=pirate%20audio) | Commercial | [Pimoroni](https://shop.pimoroni.com/) |
 | <img src="https://github.com/user-attachments/assets/3ea82bb3-9a94-4b90-b065-f01997e0c94f" width=300 /> | DT-DX Desktop Synth | Product | [Website](https://www.dtronics.nl/dt-dx) | Commercial | [Dtronics](https://www.dtronics.nl/) |
-| <img src="https://github.com/user-attachments/assets/12c60848-b663-4e7a-a7d5-1f4e2b7c966a" width=300 /> | dXeus machina EuroRack MiniDexed | Product | [Website](https://www.genxnoise.com/product-page/dxeus-machina-minidexed-eurorack-format) | Commercial | [gen X noise](https://www.genxnoise.com/) |
+| <img src="https://github.com/user-attachments/assets/12c60848-b663-4e7a-a7d5-1f4e2b7c966a" width=300 /> | dXeus machina MiniDexed | EuroRack Product | [Website](https://www.genxnoise.com/product-page/dxeus-machina-minidexed-eurorack-format) | Commercial | [gen X noise](https://www.genxnoise.com/) |
 | <img src="https://github.com/user-attachments/assets/261cbafa-82bc-45c8-b12c-2ec77c1da562" width=300 /> | USB-MIDI Module | Product | [Website](https://www.genxnoise.com/product-page/minidexed-midi-tone-module) | Commercial | [gen X noise](https://www.genxnoise.com/) |
-| ![](https://github.com/user-attachments/assets/1d81c6c7-d701-4de6-99e1-2f8f6f88b209) | Serdaco MP32L | Product  | [Website](https://www.serdashop.com/MP32L)  | Commercial | [Serdaco](https://www.serdashop.com/) |
+| <img src="https://github.com/user-attachments/assets/1d81c6c7-d701-4de6-99e1-2f8f6f88b209" width=300 /> | Serdaco MP32L Desktop Synth | Kit or Product | [Website](https://www.serdashop.com/MP32L)  | Commercial | [Serdaco](https://www.serdashop.com/) |
 
 ## Random Other MiniDexed Based Projects
 
