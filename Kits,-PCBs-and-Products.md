@@ -5,6 +5,8 @@ The following have been designed for use with, or around, MiniDexed and have bee
 * [Kits and Products](#kits-and-products)
 * [Random other MiniDexed based Projects](#random-other-minidexed-based-projects)
 
+Some of these have a matching [minidexed.ini](https://github.com/probonopd/MiniDexed/wiki/Files#minidexedini) configuration that is built as part of the release: https://github.com/probonopd/MiniDexed/tree/main/hwconfig
+
 _**Please Note: None of these kits, products or designs, are endorsed, supported, or otherwise implied to fit any specific purpose.  They are provided as a convenience only.**_
 
 _For queries, support or to find out more, please contact the individual creators themselves._
