@@ -50,6 +50,7 @@ We are aware of the following products that incorporate elements of MiniDexed.  
 | <img src="https://github.com/user-attachments/assets/12c60848-b663-4e7a-a7d5-1f4e2b7c966a" width=300 /> | dXeus machina MiniDexed | EuroRack Product | [Website](https://www.genxnoise.com/product-page/dxeus-machina-minidexed-eurorack-format) | Commercial | [gen X noise](https://www.genxnoise.com/) |
 | <img src="https://github.com/user-attachments/assets/261cbafa-82bc-45c8-b12c-2ec77c1da562" width=300 /> | USB-MIDI Module | Product | [Website](https://www.genxnoise.com/product-page/minidexed-midi-tone-module) | Commercial | [gen X noise](https://www.genxnoise.com/) |
 | <img src="https://github.com/user-attachments/assets/1d81c6c7-d701-4de6-99e1-2f8f6f88b209" width=300 /> | Serdaco MP32L Desktop Synth | Kit or Product | [Website](https://www.serdashop.com/MP32L)  | Commercial | [Serdaco](https://www.serdashop.com/) |
+| <img src="https://github.com/user-attachments/assets/2f55b841-d043-4796-aab7-51e824b5d203" width=300 /> | Headless Pi Zero | Kit | [USB Addon Board](https://duckduckgo.com/?t=h_&q=Pi+Zero+USB-A+addon+board+V1.1&iax=shopping&ia=shopping) or [USB STEM](https://zerostem.io/installation/) | Commercial | [Forum Link](https://github.com/probonopd/MiniDexed/discussions/789) |
 
 ## Random Other MiniDexed Based Projects
 
