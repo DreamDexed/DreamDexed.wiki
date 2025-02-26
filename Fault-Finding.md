@@ -55,6 +55,8 @@ On boot up of MiniDexed, one would expect to see a sequence of SD card activity 
 
 If there is no sign of SD card activity then maybe the SD card is faulty or missing some key boot files.  Try reformatting and copying the files over again, remembering to re-configure your minidexed.ini, performance.ini and any additional voice sysex and performance files.
 
+Note that the LEDs do have specific diagnostic patterns that will flash in the case of problems.  Usually this pattern will repeat every couple of seconds or so.  For a full list, see: https://www.raspberrypi.com/documentation/computers/configuration.html#led-warning-flash-codes
+
 ## Display Problems
 
 Here are some common display problems.
@@ -87,6 +89,8 @@ Here are some common display problems.
     * Are you using a known supported DAC?
     * Does your DAC need additional I2C setup information?  If so, it might not be supported.
     * Are you using a stereo 3.5mm jack?  A mono jack might short a channel to GND.
+* The audio output of the DAC is noisy.
+    * The quality of the power supply (and maybe the cable) affects the sound quality. With a power bank or a good USB power supply and cable for the Raspberry Pi, there should be no noise at the audio output.
 
 ## Encoder and Button Problems
 
