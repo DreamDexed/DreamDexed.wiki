@@ -49,7 +49,19 @@ GPIO Pin Summary:
 | 24 | 18 | LCD D6 |
 | 25 | 22 | LCD D7 |
 
-Thanks __@diyelectromusic__ ([Details](https://github.com/probonopd/MiniDexed/issues/163#issuecomment-1118229067))
+The above configuration will largely work with the default minidexed.ini just with the following changes:
+```
+SoundDevice=i2s
+```
+
+To use the I2C version of the displays (although see the notes below about pull-ups and logic voltage leves), requires setting the I2C addresses of the "backpack" as follows:
+```
+# For 1602 displays
+LCDI2CAddress=0x00
+# For SSD1306 displays
+SSD1306LCDI2CAddress=0x0
+```
+The encoder is enabled by default.
 
 # Display
 
