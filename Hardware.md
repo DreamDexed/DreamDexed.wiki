@@ -61,7 +61,7 @@ LCDI2CAddress=0x00
 # For SSD1306 displays
 SSD1306LCDI2CAddress=0x0
 ```
-The encoder is enabled by default.
+A switched encoder is enabled by default with click="select"; longpress="back"; double click="home".
 
 # Display
 
