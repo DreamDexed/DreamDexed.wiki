@@ -86,11 +86,20 @@ Configures MIDI settings.
 * `USBGadget` determines how the USB ports are used. If set to `1` then USB Gadget (device) Mode is enabled otherwise the system runs in USB Host mode.  When used as a USB Gadget MiniDexed can be plugged into other devices, e.g. a PC.  The normal mode is USB host which means other devices (e.g. keyboards, MIDI controllers) can be plugged into MiniDexed.  USB Gadget mode is only supported on certain versions of the Raspberry Pi and has some important considerations for how the system is powered.  **IMPORTANT**: Read [this](https://github.com/probonopd/MiniDexed/wiki/Hardware#usb-gadget-mode) before enabling this option.
 * `USBGadgetPin` can be used when `USBGadget=1` to allow hardware control over the USB mode.  When the pin defined with `USBGadgetPin` is pulled LOW (and `USBGadget=1`), then USB gadget mode is enabled.  If the pin is unconnected (i.e. left to be pulled HIGH) then USB host mode is assumed.
 
+### LCD
+
+```
+# LCD
+LCDEnabled=1
+```
+Set this to `1` if a HD44780 or SSD1306 display is attached.
+
+* If no LCD is attached, `LCDEnabled` can be set to `0`
+
 ### HD44780 LCD
 
 ```
 # HD44780 LCD
-LCDEnabled=1
 LCDPinEnable=17
 LCDPinRegisterSelect=4
 LCDPinReadWrite=0
@@ -102,8 +111,6 @@ LCDI2CAddress=0x00
 ```
 
 Configures the pinout for the optional HD44780 LCD.
-
-* If no HD44780 LCD is attached, `LCDEnabled` can be set to `0`
 
 To use a HD44780 device with __i2c__ (requiring only 4 wires instead of many), set
 
