@@ -22,6 +22,7 @@ Many of these have been made available by members of the MiniDexed community and
 | <img src="https://user-images.githubusercontent.com/98769097/168778776-4f99fa90-39c9-49a4-81ed-5c6f34d238c1.jpg" width=300 /> | Pi 4, DAC HAT, Encoder | STL | [Thinkiverse](https://www.thingiverse.com/thing:5387567/files) | CC-BY | [gstrug](https://github.com/gstrug) |
 | <img src="https://github.com/user-attachments/assets/8fb85eee-6a03-4547-9852-5b4d34726845" width=300 /> | Pi 3 B+, OLED Display, Switches, Batteries | STEP | [Printables](https://www.printables.com/model/359937-minidexed-case-w-rpi-3-batteries-switches-screen) | CC BY-NC | [zsoltmar](https://github.com/zsoltmar) |
 | <img src="https://github.com/user-attachments/assets/74a9fc44-9b0e-4a99-a633-a4fb3959dc07" width=300 /> | Pi 2,3 B+, OLED Display, Encoder | STL | [ZIP File](https://github.com/user-attachments/files/16631244/DX-56.zip) ([with added logo](https://github.com/user-attachments/files/16656840/DX-56wLogo.zip)) | Freely Available | [iluvsa](https://github.com/iluvsa) |
+| <img src="https://github.com/user-attachments/assets/2830b54a-528a-4492-9fcf-988fc4c5b7d6" width=300 /> | Pi 3 B+, 1602 LCD, Encoder, DAC | STL | [Thingiverse](https://www.thingiverse.com/thing:6965282) | CC-BY-NC | [b1tfl0w](https://github.com/b1tfl0w) |
 
 
 ## PCBs
