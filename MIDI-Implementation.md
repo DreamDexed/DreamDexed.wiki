@@ -24,6 +24,7 @@ All channel control change messages will act on a specific MIDI channel and will
 |Foot Control| CC#04| 0x04| 0..127||
 |Channel Volume| CC#07| 0x07| 0..127|Local volume for a specific MIDI channel|
 |Pan| CC#10| 0x0A | 0..127||
+|Expression| CC#11| 0x0B| 0..127| Acts as a modulator for channel volume (or optionally system volume - see [MIDIGlobalExpression](https://github.com/probonopd/MiniDexed/wiki/Files#midi)).|
 |Bank Select (LSB)| CC#32| 0x20| 0..127| Least significant 7-bits of the 14-bit bank number (0..16383) (see [Voice Data Syx Files](https://github.com/probonopd/MiniDexed/wiki/Files#voice-data-syx-files)).  Note the bank is changed as soon as the LSB is received using whatever MSB is remembered from the last MSB received (or 0 if no MSB was sent).|
 |Sustain| CC#64| 0x40| 0..127| <=63 = OFF; >=64 = ON|
 |Sound Controller 2| CC#71| 0x47| 0..127| Filter resonance|
