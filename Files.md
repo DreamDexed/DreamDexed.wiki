@@ -65,6 +65,7 @@ PerformanceSelectChannel=0
 MIDISystemCCVol=0
 MIDISystemCCPan=0
 MIDISystemCCDetune=0
+MIDIGlobalExpression=0
 
 # See https://github.com/probonopd/MiniDexed/wiki/Hardware#usb-gadget-mode
 USBGadget=0
@@ -83,6 +84,10 @@ Configures MIDI settings.
 * `MIDISystemCCVol` enables separate MIDI CC control of the volume of each Tone Generator.  Ideal for use in performance mode when all TGs are responding to the same MIDI channel, this allows individual control of each TG via a series of 8 distinct MIDI CC messages - one per TG.  There are 7 fixed maps of 8 MIDI CC messages that can be chosen for any of TG volume, pan or detune: 0=not used (default); [1-7 are defined as detailed on the MIDI pages here](https://github.com/probonopd/MiniDexed/wiki/MIDI-Implementation#additional-tg-control-messages).
 * `MIDISystemCCPan` as above but for individual control of each Tone Generator's pan setting.
 * `MIDISystemCCDetuned` as above but for individual control of each Tone Generator's detuned setting.
+* `MIDIGlobalExpression` if non-zero causes MiniDexed to respond to MIDI CC 11 (Expression) on the specified channel (1-16) as a global setting across all tone generators. If omitted or set to 0, Expression is a per MIDI channel-only setting.
+
+USB MIDI Settings.
+
 * `USBGadget` determines how the USB ports are used. If set to `1` then USB Gadget (device) Mode is enabled otherwise the system runs in USB Host mode.  When used as a USB Gadget MiniDexed can be plugged into other devices, e.g. a PC.  The normal mode is USB host which means other devices (e.g. keyboards, MIDI controllers) can be plugged into MiniDexed.  USB Gadget mode is only supported on certain versions of the Raspberry Pi and has some important considerations for how the system is powered.  **IMPORTANT**: Read [this](https://github.com/probonopd/MiniDexed/wiki/Hardware#usb-gadget-mode) before enabling this option.
 * `USBGadgetPin` can be used when `USBGadget=1` to allow hardware control over the USB mode.  When the pin defined with `USBGadgetPin` is pulled LOW (and `USBGadget=1`), then USB gadget mode is enabled.  If the pin is unconnected (i.e. left to be pulled HIGH) then USB host mode is assumed.
 
