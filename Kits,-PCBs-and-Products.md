@@ -46,7 +46,7 @@ We are aware of the following products that incorporate elements of MiniDexed.  
 
 | Image | Item | Type | Link | License | Creator |
 |-------|------|------|------|---------|---------|
-| <img src="https://github.com/user-attachments/assets/16f38e54-e4a5-4e2d-85c3-9e0387758e8d" width=300 /> | Pimoroni Pirate Audio (multiple variants) | Product "HAT" | [Shop](https://shop.pimoroni.com/search?q=pirate%20audio) | Commercial | [Pimoroni](https://shop.pimoroni.com/) |
+| <img src="https://github.com/user-attachments/assets/16f38e54-e4a5-4e2d-85c3-9e0387758e8d" width=300 /> | Pimoroni Pirate Audio (multiple variants).  Note: Need to set GPIO 25 in config.txt to enable audio. | Product "HAT" | [Shop](https://shop.pimoroni.com/search?q=pirate%20audio) | Commercial | [Pimoroni](https://shop.pimoroni.com/) |
 | <img src="https://github.com/user-attachments/assets/3ea82bb3-9a94-4b90-b065-f01997e0c94f" width=300 /> | DT-DX Desktop Synth | Product | [Website](https://www.dtronics.nl/dt-dx) | Commercial | [Dtronics](https://www.dtronics.nl/) |
 | <img src="https://github.com/user-attachments/assets/12c60848-b663-4e7a-a7d5-1f4e2b7c966a" width=300 /> | dXeus machina MiniDexed | EuroRack Product | [Website](https://www.genxnoise.com/product-page/dxeus-machina-minidexed-eurorack-format) | Commercial | [gen X noise](https://www.genxnoise.com/) |
 | <img src="https://github.com/user-attachments/assets/261cbafa-82bc-45c8-b12c-2ec77c1da562" width=300 /> | USB-MIDI Module | Product | [Website](https://www.genxnoise.com/product-page/minidexed-midi-tone-module) | Commercial | [gen X noise](https://www.genxnoise.com/) |
