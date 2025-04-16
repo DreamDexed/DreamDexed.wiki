@@ -1,5 +1,6 @@
 The following files affect the configuration of MiniDexed in various ways:
 * [minidexed.ini](#minidexedini)
+* [config.txt](#configtxt)
 * [cmdline.txt](#cmdlinetxt)
 * [Voice Data (.syx)](#voice-data-syx-files)
 * [performance.ini](#performanceini)
@@ -322,6 +323,16 @@ Configures output useful for debugging.
 
 * `MIDIDumpEnabled` can be set to `1` to print incoming MIDI messages to an attached HDMI display. This can be useful to see what MIDI data an attached device is sending to MiniDexed
 * `ProfileEnabled` can be set to `1` to periodically print CPU usage information to an attached HDMI display
+
+## config.txt
+
+For most cases the Raspberry Pi config.txt configuration shouldn't need to be changed, but it can be useful in some cases.
+
+The Pimoroni Audio boards, for example, have an "audio enable" GPIO pin which isn't directly supported by MiniDexed, but it can be pre-enabled automatically by the Raspberry Pi firmware by adding the following to config.txt.
+
+```
+gpio=25=op,dh
+```
 
 ## cmdline.txt
 
