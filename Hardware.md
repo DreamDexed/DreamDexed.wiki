@@ -101,6 +101,10 @@ There is also support for SSD1306 128x32 and 128x64 i2c OLEDs. These displays ca
 ![image](https://user-images.githubusercontent.com/2480569/183244462-5aa703a7-e1ca-48e0-950f-6738bf38b7bc.png)
 ![ssd1306-128x64](https://github.com/probonopd/MiniDexed/assets/68612569/5102fb78-0008-4652-a112-3cf10465c660)
 
+## SSD1305 i2c OLED
+
+SSD1305 is a larger variant of SSD1306. In minidexed.ini you can set `SSD1306LCDWidth=132`. For details, please see [here](https://github.com/probonopd/MiniDexed/issues/808).
+
 ## SPI ST7789 Displays
 
 There is some support for ST7789 displays.  This is not enabled by default and will need to be configured in minidexed.ini ([details here](https://github.com/probonopd/MiniDexed/wiki/Files#st7789-spi-displays)).
