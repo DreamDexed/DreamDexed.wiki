@@ -319,3 +319,6 @@ if __name__ == "__main__":
 * rtpMIDI session initiation is not implemented; mt32-pi can only be invited to be a participant in an existing session (you must create a session on a PC or other device that supports it, and invite MiniDexed to the session)
 * MiniDexed can only participate in one rtpMIDI session at a time
 * rtpMIDI journalling is not implemented, so it is not possible to recover from packet loss. A reliable network connection is required. If your network suffers from frequent packet loss/disconnections, this feature is probably not going to work well for you
+* Edge cases to be fixed on RPi Zero 2:
+  * If firmware folder is missing and `wlan` is configured, it hangs at boot (works if network is disabled altogether though)
+  * If `ethernet` is configured, it hangs on main screen (works if network is disabled altogether though) (RPi Zero 2 doesn't have Ethernet)
