@@ -1,6 +1,6 @@
-There is an experimental [version](https://github.com/probonopd/MiniDexed/pull/747) of MiniDexed that adds networking support. (To get the latest experimental build, _scroll all the way down_ on that page and use the _latest_ "Build for testing".)
+The continuous builds of MiniDexed have experimental networking support.
 
-__NOTE:__ This functionality is not in the main release of MiniDexed yet. This page is a work in progress.
+__NOTE:__ This functionality is not in the releases of MiniDexed yet. This page is a work in progress.
 
 __NOTE:__ ⚠️ This is very insecure and should only be used in your private network in which you are the only user. Currently anyone on your network can access your MiniDexed device. Furthermore, anyone with physical access to the microSD card in your Raspberry Pi can read the WLAN password in clear text.
 
@@ -37,8 +37,8 @@ In the file `minidexed.ini`, edit the configuration:
 # Network
 NetworkEnabled=0
 NetworkDHCP=1
-# NetworkType ( wifi ; ethernet )
-NetworkType=wifi
+# NetworkType ( wlan; ethernet )
+NetworkType=wlan
 NetworkHostname=MiniDexed
 NetworkIPAddress=0
 NetworkSubnetMask=0
@@ -46,7 +46,7 @@ NetworkDefaultGateway=0
 NetworkDNSServer=0
 ```
 
-Set `NetworkType` to either `wifi` for WLAN or `ethernet` for wired LAN.
+Set `NetworkType` to either `wlan` for WLAN or `ethernet` for wired LAN.
 
 Set `NetworkEnabled` to `1` if you would like to activate this feature.
 
