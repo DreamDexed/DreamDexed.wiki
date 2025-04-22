@@ -53,8 +53,6 @@ The default configuration attempts to get an IP address and DNS server from your
 
 __NOTE:__ If you have more than one MiniDexed device on the same network, you need to change the value for `NetworkHostname` to unique values in order to distinguish between them.
 
-Set `NetworkSyslogEnabled` to `1` if you have a syslog server running (e.g., on your desktop computer) on which you would receive log messages (which would normally be printed to HDMI). You need to specify the IP address of the computer running the syslog server at `NetworkSyslogServerIPAddress`. You can use any compatible syslog server, e.g., the provided minimal one written in Python.
-
 In the file `wpa_supplicant.conf`, edit the configuration:
 
 ```
@@ -252,69 +250,11 @@ Unfortunately, the FTP clients built into Windows 11 and macOS are known not to 
 
 Sending the command `BYE` over FTP will reboot the system. This can be useful, e.g., to trigger a reboot after a firmware or configuration upload.
 
+You can use [`updater.py`](../../blob/main/updater.py) provided in this repository. It will **automatically** download the latest release or continuous (experiemental) build of MiniDexed, scan the network for MiniDexed devices, and upload the firmware, and optional the performances, then reboot MiniDexed.
+
 ## Logging over the network to a syslog server
 
-On the host machine, run a syslog server that listens to port 8514, such as the following simple one implemented in Python:
-
-```
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-
-"""
-Syslog server to receive and display syslog messages from MiniDexed.
-"""
-
-import socket
-import time
-import threading
-
-class SyslogServer:
-    def __init__(self, host='0.0.0.0', port=8514):
-        self.host = host
-        self.port = port
-        self.server = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
-        self.server.bind((self.host, self.port))
-        self.start_time = None
-        self.running = True
-
-    def start(self):
-        ip_address = socket.gethostbyname(socket.gethostname())
-        print(f"Syslog server listening on {ip_address}:{self.port}")
-        input_thread = threading.Thread(target=self.wait_for_input)
-        input_thread.daemon = True
-        input_thread.start()
-        while self.running:
-            try:
-                data, address = self.server.recvfrom(1024)
-                self.handle_message(data)
-            except KeyboardInterrupt:
-                self.running = False
-
-    def handle_message(self, data):
-        message = data[2:].decode('utf-8').strip()
-
-        if self.start_time is None:
-            self.start_time = time.time()
-            relative_time = "0:00:00.000"
-        else:
-            elapsed_time = time.time() - self.start_time
-            hours = int(elapsed_time // 3600)
-            minutes = int((elapsed_time % 3600) // 60)
-            seconds = int(elapsed_time % 60)
-            milliseconds = int((elapsed_time % 1) * 1000)
-            relative_time = f"{hours:02d}:{minutes:02d}:{seconds:02d}.{milliseconds:03d}"
-
-        print(f"{relative_time} {message}")
-
-    def wait_for_input(self):
-        input("Press any key to exit...")
-        self.running = False
-
-if __name__ == "__main__":
-    server = SyslogServer()
-    server.start()
-    print("Syslog server stopped.")
-```
+Set `NetworkSyslogEnabled` to `1` to enable logging over the network and specify the IP address of the computer running the syslog server at `NetworkSyslogServerIPAddress`. You can run any syslog server that listens to port 8514, such as [`syslogserver.py`](../../blob/main/syslogserver.py) provided in this repository. 
 
 ## Limitations
 
