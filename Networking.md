@@ -326,4 +326,3 @@ if __name__ == "__main__":
 * Edge cases to be fixed on RPi Zero 2:
   * If firmware folder is missing and `wlan` is configured, it hangs at boot (works if network is disabled altogether though)
   * If `ethernet` is configured, it hangs on main screen (works if network is disabled altogether though) (RPi Zero 2 doesn't have Ethernet)
-* During FTP operations, sound generation is degraded; maybe it should be disabled during FTP operations and something should be shown on the display
