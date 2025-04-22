@@ -44,7 +44,7 @@ NetworkIPAddress=0
 NetworkSubnetMask=0
 NetworkDefaultGateway=0
 NetworkDNSServer=0
-NetworkSyslogEnabled=1
+NetworkSyslogEnabled=0
 NetworkSyslogServerIPAddress=0
 ```
 
@@ -55,6 +55,8 @@ Set `NetworkEnabled` to `1` if you would like to activate this feature.
 The default configuration attempts to get an IP address and DNS server from your network via DHCP. If you prefer to use a static IP address, you can edit the values for `NetworkIPAddress`, `NetworkSubnetMask`, `NetworkDefaultGateway`, and `NetworkDNSServer` accordingly.
 
 __NOTE:__ If you have more than one MiniDexed device on the same network, you need to change the value for `NetworkHostname` to unique values in order to distinguish between them.
+
+Set `NetworkSyslogEnabled` to `1` if you have a syslog server running (e.g., on your desktop computer) on which you would receive log messages (which would normally be printed to HDMI). You need to specify the IP address of the computer running the syslog server at `NetworkSyslogServerIPAddress`. You can use any compatible syslog server, e.g., the provided minimal one written in Python.
 
 In the file `wpa_supplicant.conf`, edit the configuration:
 
