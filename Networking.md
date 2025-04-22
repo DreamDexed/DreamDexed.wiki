@@ -250,7 +250,7 @@ Unfortunately, the FTP clients built into Windows 11 and macOS are known not to 
 
 Sending the command `BYE` over FTP will reboot the system. This can be useful, e.g., to trigger a reboot after a firmware or configuration upload.
 
-You can use [`updater.py`](../blob/main/updater.py) provided in this repository. It will **automatically** download the latest release or continuous (experiemental) build of MiniDexed, scan the network for MiniDexed devices, and upload the firmware, and optional the performances, then reboot MiniDexed.
+You can use [`updater.py`](../blob/main/updater.py) provided in this repository. It will **automatically** download (at the choice of the user) either the latest release or the latest continuous (experiemental) build of MiniDexed, scan the network for MiniDexed devices, and upload the firmware, and (optionally) the performances, then reboot MiniDexed.
 
 ## Logging over the network to a syslog server
 
