@@ -249,9 +249,9 @@ Unfortunately, the FTP clients built into Windows 11 and macOS are known not to 
 * Total Commander for Windows
 * WinSCP for Windows
 
-## Logging over the network to a syslog server
+Sending the command `BYE` over FTP will reboot the system. This can be useful, e.g., to trigger a reboot after a firmware or configuration upload.
 
-This feature is work in progress.
+## Logging over the network to a syslog server
 
 On the host machine, run a syslog server that listens to port 8514, such as the following simple one implemented in Python:
 
