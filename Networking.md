@@ -1,9 +1,5 @@
 The continuous builds of MiniDexed have experimental networking support.
 
-__NOTE:__ This functionality is not in the releases of MiniDexed yet. This page is a work in progress.
-
-__NOTE:__ ⚠️ This is very insecure and should only be used in your private network in which you are the only user. Currently anyone on your network can access your MiniDexed device. Furthermore, anyone with physical access to the microSD card in your Raspberry Pi can read the WLAN password in clear text.
-
 ## Ethernet and WLAN support
 
 Circle, which MiniDexed is based on, has networking support for the following Raspberry Pi models:
@@ -49,9 +45,9 @@ NetworkSyslogEnabled=0
 NetworkSyslogServerIPAddress=0
 ```
 
-Set `NetworkType` to either `wlan` for WLAN or `ethernet` for wired LAN.
-
 Set `NetworkEnabled` to `1` if you would like to activate any networking functionality.
+
+Set `NetworkType` to either `wlan` for WLAN or `ethernet` for wired LAN.
 
 The default configuration attempts to get an IP address and DNS server from your network via DHCP. If you prefer to use a static IP address, you can edit the values for `NetworkIPAddress`, `NetworkSubnetMask`, `NetworkDefaultGateway`, and `NetworkDNSServer` accordingly.
 
