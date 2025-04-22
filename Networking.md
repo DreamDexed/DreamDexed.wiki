@@ -37,13 +37,15 @@ In the file `minidexed.ini`, edit the configuration:
 # Network
 NetworkEnabled=0
 NetworkDHCP=1
-# NetworkType ( wlan; ethernet )
+# NetworkType ( wlan ; ethernet )
 NetworkType=wlan
 NetworkHostname=MiniDexed
 NetworkIPAddress=0
 NetworkSubnetMask=0
 NetworkDefaultGateway=0
 NetworkDNSServer=0
+NetworkSyslogEnabled=1
+NetworkSyslogServerIPAddress=0
 ```
 
 Set `NetworkType` to either `wlan` for WLAN or `ethernet` for wired LAN.
