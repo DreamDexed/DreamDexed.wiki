@@ -44,13 +44,14 @@ NetworkIPAddress=0
 NetworkSubnetMask=0
 NetworkDefaultGateway=0
 NetworkDNSServer=0
+NetworkFTPEnabled=0
 NetworkSyslogEnabled=0
 NetworkSyslogServerIPAddress=0
 ```
 
 Set `NetworkType` to either `wlan` for WLAN or `ethernet` for wired LAN.
 
-Set `NetworkEnabled` to `1` if you would like to activate this feature.
+Set `NetworkEnabled` to `1` if you would like to activate any networking functionality.
 
 The default configuration attempts to get an IP address and DNS server from your network via DHCP. If you prefer to use a static IP address, you can edit the values for `NetworkIPAddress`, `NetworkSubnetMask`, `NetworkDefaultGateway`, and `NetworkDNSServer` accordingly.
 
@@ -239,6 +240,10 @@ if __name__ == "__main__":
 ```
 
 ## FTP
+
+Set `NetworkFTPEnabled` to `1` to enable FTP access.
+
+__NOTE:__ ⚠️ This is very insecure and should only be used in your private network in which you are the only user. FTP uses no encryption, and everyone can log into your device.
 
 FTP allows you to access the contents of the microSD card inside the Raspberry Pi over the network (e.g., to update the firmware and/or modify voices and performances without taking the microSD card out of the Raspberry Pi).
 
