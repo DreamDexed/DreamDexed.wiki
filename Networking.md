@@ -319,9 +319,8 @@ if __name__ == "__main__":
 ## Limitations
 
 * The FTP implementation is very rudimentary and does not work with all FTP clients, especially those built natively into operating systems. A more robust (S)FTP implementation would be welcome. A pull request enabling this would be appreciated
-* FTP is always on. We should find a way to only enable it when required, either trough the menu system, or a pin configuration at boot time.  A pull request enabling this would be appreciated 
 * Currently you can only send MIDI data from the host computer to MiniDexed, not the other way around. A pull request enabling this would be appreciated
-* rtpMIDI session initiation is not implemented; mt32-pi can only be invited to be a participant in an existing session (you must create a session on a PC or other device that supports it, and invite MiniDexed to the session)
+* rtpMIDI session initiation is not implemented; MiniDexed can only be invited to be a participant in an existing session (you must create a session on a PC or other device that supports it, and invite MiniDexed to the session)
 * MiniDexed can only participate in one rtpMIDI session at a time
 * rtpMIDI journalling is not implemented, so it is not possible to recover from packet loss. A reliable network connection is required. If your network suffers from frequent packet loss/disconnections, this feature is probably not going to work well for you
 * Edge cases to be fixed on RPi Zero 2:
