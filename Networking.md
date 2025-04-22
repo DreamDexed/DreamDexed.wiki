@@ -250,11 +250,11 @@ Unfortunately, the FTP clients built into Windows 11 and macOS are known not to 
 
 Sending the command `BYE` over FTP will reboot the system. This can be useful, e.g., to trigger a reboot after a firmware or configuration upload.
 
-You can use [`updater.py`](../../blob/main/updater.py) provided in this repository. It will **automatically** download the latest release or continuous (experiemental) build of MiniDexed, scan the network for MiniDexed devices, and upload the firmware, and optional the performances, then reboot MiniDexed.
+You can use [`updater.py`](../blob/main/updater.py) provided in this repository. It will **automatically** download the latest release or continuous (experiemental) build of MiniDexed, scan the network for MiniDexed devices, and upload the firmware, and optional the performances, then reboot MiniDexed.
 
 ## Logging over the network to a syslog server
 
-Set `NetworkSyslogEnabled` to `1` to enable logging over the network and specify the IP address of the computer running the syslog server at `NetworkSyslogServerIPAddress`. You can run any syslog server that listens to port 8514, such as [`syslogserver.py`](../../blob/main/syslogserver.py) provided in this repository. 
+Set `NetworkSyslogEnabled` to `1` to enable logging over the network and specify the IP address of the computer running the syslog server at `NetworkSyslogServerIPAddress`. You can run any syslog server that listens to port 8514, such as [`syslogserver.py`](../blob/main/syslogserver.py) provided in this repository. 
 
 ## Limitations
 
