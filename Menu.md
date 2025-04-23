@@ -137,6 +137,8 @@ Click to open a submenu, long-press to close it.
     * **Low pass** Sets the output/master lowpass filter, useful for darkening the reverb sound
     * **Diffusion** Lower settings will make the reverb tail more "echoey", optimal value 0.65
     * **Level** Sets the amount of reverb applied overall
+* **Master Volume**
+  * Can be set graphically from 0 bars (silent) to 14 bars (loudest). This affects the instrument as a whole, with all its tone generators
 * **Performance**
   * **Load** Loads a saved performance file wither from `performance.ini` or from the `performance` directory. The flag "[L]" at the upper left of the display indicate the currently loaded performance file
     * **Default** Loads `performance.ini` from the root directory
