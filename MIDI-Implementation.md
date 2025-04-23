@@ -71,3 +71,58 @@ F0 7F 7F 04 01 ll mm F7
 ll (LSM) = ignored
 mm (MSB) = master volume level
 ```
+
+### TX816/TX216 Performance MIDI System Exclusive Messages
+
+| Byte | Value | Description                                              |
+|------|-------|----------------------------------------------------------|
+| 0    | F0    | SysEx start                                              |
+| 1    | 43    | Yamaha manufacturer ID                                   |
+| 2    | 10    | Channel number (0x10 = ch 1, 0x11 = ch 2, etc.)          |
+| 3    | 04    | Group (0x04 = performance parameter change)              |
+| 4    | p     | Parameter number (see table below)                       |
+| 5    | val   | Value for parameter                                      |
+| 6    | F7    | SysEx end                                                |
+
+| p  | Parameter                     | val   | Notes                                           |
+|----|-------------------------------|-------|-------------------------------------------------|
+| 0  |                               |       |                                                 |
+| 1  | Source Select                 | 1–16  | Selects MIDI receive channel 1 to 16            |
+| 2  | Poly/Mono                     | 0–1   |                                                 |
+| 3  | Pitch Bend Range              | 0–12  |                                                 |
+| 4  | Pitch Bend Step               | 0–12  |                                                 |
+| 5  | Portamento Time               | 0–99  |                                                 |
+| 6  | Portamento/Glissando          | 0–1   |                                                 |
+| 7  | Portamento Mode               | 0–1   | Sustain-key pitch 0: retain, 1: follow          |
+| 8  |                               |       |                                                 |
+| 9  | Modulation Wheel Sensitivity  | 0–15  |                                                 |
+| 10 | Modulation Wheel Assign       | 0–7   | Bit 0: Pitch, bit 1: Amplitude, bit 2: EG bias  |
+| 11 | Foot Controller Sensitivity   | 0–15  |                                                 |
+| 12 | Foot Controller Assign        | 0–7   | Bit 0: Pitch, bit 1: Amplitude, bit 2: EG bias  |
+| 13 | After Touch Sensitivity       | 0–15  |                                                 |
+| 14 | After Touch Assign            | 0–7   | Bit 0: Pitch, bit 1: Amplitude, bit 2: EG bias  |
+| 15 | Breath Controller Sensitivity | 0–15  |                                                 |
+| 16 | Breath Controller Assign      | 0–7   | Bit 0: Pitch, bit 1: Amplitude, bit 2: EG bias  |
+|    |                               |       |                                                 |
+| 26 | Audio Output Level Attenuator | 0–7   |                                                 |
+|    |                               |       |                                                 |
+| 64 | Master Tuning                 | 0–127 | Concert Pitch at 64                             |
+
+Examples:
+
+  Portamento Time = 0 and 2, MIDI Ch = 1 for Tone Generator 1 (TG1):
+  f0 43 10 04 05 00 f7   -->  p=5, val=0
+  f0 43 10 04 05 02 f7   -->  p=5, val=2
+
+  Detune first 4 TGs differently:
+  f0 43 10 04 40 2f f7   -->  p=64, val=47
+  f0 43 11 04 40 37 f7   -->  p=64, val=55
+  f0 43 12 04 40 40 f7   -->  p=64, val=64 # Concert Pitch
+  f0 43 13 04 40 48 f7   -->  p=64, val=72
+
+  Set TG4 to Poly and Mono (tested, works)
+  f0 43 13 04 02 00 f7   -->  p=2, val=0
+  f0 43 13 04 02 01 f7   -->  p=2, val=1
+
+  ModWheel Sensitivity for TG4:
+  f0 43 13 04 09 01 f7   -->  p=9, val=1
