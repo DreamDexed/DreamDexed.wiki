@@ -107,22 +107,3 @@ mm (MSB) = master volume level
 | 26 | Audio Output Level Attenuator | 0–7   |                                                 |
 |    |                               |       |                                                 |
 | 64 | Master Tuning                 | 0–127 | Concert Pitch at 64                             |
-
-Examples:
-
-Portamento Time = 0 and 2, MIDI Ch = 1 for Tone Generator 1 (TG1)
-* `f0 43 10 04 05 00 f7`   -->  p=5, val=0
-* `f0 43 10 04 05 02 f7`   -->  p=5, val=2
-
-Detune first 4 TGs differently
-* `f0 43 10 04 40 2f f7`   -->  p=64, val=47
-* `f0 43 11 04 40 37 f7`   -->  p=64, val=55
-* `f0 43 12 04 40 40 f7`   -->  p=64, val=64 # Concert Pitch
-* `f0 43 13 04 40 48 f7`   -->  p=64, val=72
-
-Set TG4 to Poly and Mono
-* `f0 43 13 04 02 00 f7`   -->  p=2, val=0
-* `f0 43 13 04 02 01 f7`   -->  p=2, val=1
-
-ModWheel Sensitivity for TG4
-* `f0 43 13 04 09 01 f7`   -->  p=9, val=1
