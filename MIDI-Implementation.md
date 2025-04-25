@@ -107,3 +107,16 @@ mm (MSB) = master volume level
 | 26 | Audio Output Level Attenuator | 0–7   |                                                 |
 |    |                               |       |                                                 |
 | 64 | Master Tuning                 | 0–127 | Concert Pitch at 64                             |
+
+NOTE: In Yamaha TX816/DX7 SysEx messages, the third byte after `F0 43` specifies the MIDI channel using the formula `0x10 + (MIDI channel number - 1)`.
+
+**Examples:**
+
+| MIDI Channel | SysEx Byte (hex) |
+|--------------|------------------|
+| 1            | 0x10             |
+| 2            | 0x11             |
+| ...          | ...              |
+| 16           | 0x1F             |
+
+**Note:** This is a Yamaha-specific quirk and is not the same as the standard MIDI channel numbering.
