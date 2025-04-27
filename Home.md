@@ -10,11 +10,11 @@ Select a page from the right-hand side of this page.
 
 # MiniDexed - Quick Start Guide
 
-NOTE: This Quick Start Guide assumes a Raspberry Pi 2, Zero 2 or later, with Rotary Encoder and Display. Other hardware configurations are possible.
+__NOTE:__ This Quick Start Guide assumes a Raspberry Pi 2, Zero 2 or later, with Rotary Encoder and Display. Other hardware configurations are possible.
 
 ## First Things First
 
-So you just finished assembling your MiniDexed?  
+So you just finished [assembling](Hardware) your MiniDexed?  
 Your soldering blisters have been medically treated, sweet sounds are coming from the DAC, and your display and encoder are alive and kicking?
 
 Power up your MiniDexed and set your MIDI keyboard to **MIDI Channel 1**.
