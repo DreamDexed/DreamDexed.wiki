@@ -145,3 +145,6 @@ For everything else, check out the other pages in the MiniDexed wiki.
 And if you get stuck or have questions, the 👉 [MiniDexed Discussions](../../discussions) are there to help you.
 
 
+## Acknowledgment
+
+This Quick Start Guide was written by [__Banana71__](https://github.com/Banana71).
