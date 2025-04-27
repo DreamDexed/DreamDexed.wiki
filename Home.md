@@ -147,4 +147,4 @@ And if you get stuck or have questions, the 👉 [MiniDexed Discussions](../../d
 
 ## Acknowledgment
 
-This Quick Start Guide was written by [__Banana71__](https://github.com/Banana71).
+This miniDexed - Quick Start Guide was written by [__Banana71__](https://github.com/Banana71).
