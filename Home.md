@@ -114,8 +114,7 @@ An overview of the top two menu levels (there are [many more](Menu)! 😅):
 - Edit Voice
 
 ### Second Level under Effects
-- Compress
-- Reverb
+- Compress - Reverb
 
 ### Second Level under Master Volume
 - Master Volume (with volume bar)
