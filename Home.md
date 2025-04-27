@@ -90,7 +90,7 @@ Settings for each Tone Generator (**TG1–TG8**) can be adjusted individually in
 
 ## Menu Overview
 
-An overview of the top two menu levels (there are many more! 😅):
+An overview of the top two menu levels (there are [many more](Menu)! 😅):
 
 ### Top Menu Level
 ```
