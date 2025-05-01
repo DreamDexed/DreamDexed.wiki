@@ -151,6 +151,119 @@ Click to open a submenu, long-press to close it.
   * **Bank** Select a bank. Each bank can contain up to 128 performances. “Default” is bank 001. The currently loaded bank is marked with [L] in the top line of the display.
   * **PCCH** If `MIDIRXProgramChange=1` in `minidexed.ini` then this can be used to make Program Change messages select performances rather than individual voices. Can be set from 1 to 16, Omni (react to all MIDI channels), or Off i.e. Program Change messages act on individual TG voices.
 
+## Menu structure
+
+```
+MiniDexed
+├── TGn
+│   ├── Voice
+│   ├── Bank
+│   ├── Volume
+│   ├── Pan
+│   ├── Reverb-Send
+│   ├── Detune
+│   ├── Cutoff
+│   ├── Resonance
+│   ├── Unison
+│   │   ├── Voices
+│   │   ├── Detune
+│   │   └── Spread
+│   ├── Pitch Bend
+│   │   ├── Bend Range
+│   │   └── Bend Step
+│   ├── Portamento
+│   │   ├── Mode
+│   │   ├── Glissando
+│   │   └── Time
+│   ├── Poly/Mono
+│   ├── Modulation
+│   │   ├── Mod. Wheel
+│   │   │   ├── Range
+│   │   │   ├── Pitch
+│   │   │   ├── Amplitude
+│   │   │   └── EG Bias
+│   │   ├── Foot Control
+│   │   │   ├── Range
+│   │   │   ├── Pitch
+│   │   │   ├── Amplitude
+│   │   │   └── EG Bias
+│   │   ├── Breath Control
+│   │   │   ├── Range
+│   │   │   ├── Pitch
+│   │   │   ├── Amplitude
+│   │   │   └── EG Bias
+│   │   └── Aftertouch
+│   │       ├── Range
+│   │       ├── Pitch
+│   │       ├── Amplitude
+│   │       └── EG Bias
+│   ├── Channel
+│   └── Edit Voice
+│       ├── OPn
+│       │   ├── Output Level
+│       │   ├── Freq Coarse
+│       │   ├── Freq Fine
+│       │   ├── Osc Detune
+│       │   ├── Osc Mode
+│       │   ├── EG Rate 1
+│       │   ├── EG Rate 2
+│       │   ├── EG Rate 3
+│       │   ├── EG Rate 4
+│       │   ├── EG Level 1
+│       │   ├── EG Level 2
+│       │   ├── EG Level 3
+│       │   ├── EG Level 4
+│       │   ├── Break Point
+│       │   ├── L Key Depth
+│       │   ├── R Key Depth
+│       │   ├── L Key Scale
+│       │   ├── R Key Scale
+│       │   ├── Rate Scaling
+│       │   ├── A Mod Sens.
+│       │   ├── K Vel. Sens.
+│       │   └── Enable
+│       ├── Algorithm
+│       ├── Feedback
+│       ├── P EG Rate 1
+│       ├── P EG Rate 2
+│       ├── P EG Rate 3
+│       ├── P EG Rate 4
+│       ├── P EG Level 1
+│       ├── P EG Level 2
+│       ├── P EG Level 3
+│       ├── P EG Level 4
+│       ├── Osc Key Sync
+│       ├── LFO Speed
+│       ├── LFO Delay
+│       ├── LFO PMD
+│       ├── LFO AMD
+│       ├── LFO Sync
+│       ├── LFO Wave
+│       ├── P Mod Sens.
+│       ├── Transpose
+│       └── Name
+├── Effects
+│   ├── Compress
+│   └── Reverb
+│       ├── Enable
+│       ├── Size
+│       ├── High damp
+│       ├── Low damp
+│       ├── Low pass
+│       ├── Diffusion
+│       └── Level
+├── Master Volume
+└── Performance
+    ├── Load
+    ├── Save
+    │   ├── Overwrite
+    │   ├── New
+    │   └── Save as default
+    ├── Delete
+    ├── Bank
+    └── PCCH
+```
+
 ## Notes
 
 * Screenshots generated with http://avtanski.net/projects/lcd/
