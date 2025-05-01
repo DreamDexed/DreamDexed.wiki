@@ -153,6 +153,11 @@ Click to open a submenu, long-press to close it.
 
 ## Menu structure
 
+<!-- 
+Do not remove this comment:
+List the full menu structure as an ASCII tree, using TGn and OPn for brevity, and include all submenu levels. Enclose the result in triple backticks.
+-->
+
 ```
 MiniDexed
 ├── TGn
