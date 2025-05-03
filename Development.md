@@ -98,7 +98,17 @@ rm -r boot
 sudo dd if="${IMG}" of=/dev/mmcblk0 bs=512k status=progress && sync
 ```
 
+## Updating over the network
+
+During development, it can be very beneficial to update over the network, like this:
+
+```
+ make -j && ../updater.py --ip 192.168.xxx.xxx --version 3 && ../syslogserver.py
+```
+
 ## Booting over the network
+
+An alternative way is to boot the kernel directly over the network. For this, the MiniDexed does not even need to have networking enabled.
 
 https://github.com/probonopd/CircleNetboot can be used to boot images over the network without the need to swap SD cards for each build.
 
