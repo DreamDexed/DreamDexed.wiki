@@ -307,16 +307,6 @@ Configures output useful for debugging.
 * `MIDIDumpEnabled` can be set to `1` to print incoming MIDI messages to an attached HDMI display. This can be useful to see what MIDI data an attached device is sending to MiniDexed
 * `ProfileEnabled` can be set to `1` to periodically print CPU usage information to an attached HDMI display
 
-## config.txt
-
-For most cases the Raspberry Pi config.txt configuration shouldn't need to be changed, but it can be useful in some cases.
-
-The Pimoroni Audio boards, for example, have an "audio enable" GPIO pin which isn't directly supported by MiniDexed, but it can be pre-enabled automatically by the Raspberry Pi firmware by adding the following to config.txt.
-
-```
-gpio=25=op,dh
-```
-
 ### Advanced Options
 
 _These are more advanced options and do not appear by default in minidexed.ini._
@@ -335,6 +325,16 @@ The polyphony per Tone Generator can be adjusted for all Raspberry Pi versions. 
 * Pi V5: default 32, max 32.
 
 Adjusting these settings can lead to performance issues.  If the sound starts to glitch or crackle with certain voices or performances then try reducing the amount of polyphony.
+
+## config.txt
+
+For most cases the Raspberry Pi config.txt configuration shouldn't need to be changed, but it can be useful in some cases.
+
+The Pimoroni Audio boards, for example, have an "audio enable" GPIO pin which isn't directly supported by MiniDexed, but it can be pre-enabled automatically by the Raspberry Pi firmware by adding the following to config.txt.
+
+```
+gpio=25=op,dh
+```
 
 ## cmdline.txt
 
