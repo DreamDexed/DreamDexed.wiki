@@ -120,3 +120,27 @@ mm (MSB) = master volume level
 | 16           | 0x1F             |
 
 **NOTE:** This is a Yamaha-specific quirk and is not the same as the standard MIDI channel numbering.
+
+The following commands can be helpful to switch between addressing all TGs at once (e.g., for playing with a MIDI keyboard that sends on only one MIDI channel) vs. for programming (where you want to reach each channel separately).
+
+```
+# Set TG1 to MIDI channel 1, TG2 to MIDI channel 2, ..., TG8 to MIDI channel 8
+F0 43 10 04 01 00 F7
+F0 43 11 04 01 01 F7
+F0 43 12 04 01 02 F7
+F0 43 13 04 01 03 F7
+F0 43 14 04 01 04 F7
+F0 43 15 04 01 05 F7
+F0 43 16 04 01 06 F7
+F0 43 17 04 01 07 F7
+
+# Set all TGs to MIDI channel 1
+F0 43 10 04 01 00 F7
+F0 43 11 04 01 00 F7
+F0 43 12 04 01 00 F7
+F0 43 13 04 01 00 F7
+F0 43 14 04 01 00 F7
+F0 43 15 04 01 00 F7
+F0 43 16 04 01 00 F7
+F0 43 17 04 01 00 F7
+```
