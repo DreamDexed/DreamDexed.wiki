@@ -1,5 +1,7 @@
 The continuous builds of MiniDexed have experimental networking support.
 
+The optional [MiniDexed Service Utility](https://github.com/probonopd/MiniDexed_Service_Utility) for PC provides a convenient way to use the networking features (including syslog server, updating,...).
+
 ## Ethernet and WLAN support
 
 Circle, which MiniDexed is based on, has networking support for the following Raspberry Pi models:
@@ -245,6 +247,7 @@ Username: `admin`, password: `admin`.
 
 Unfortunately, the FTP clients built into Windows 11 and macOS are known not to work with the FTP implementation currently being used in MiniDexed. The following FTP clients are known to work:
 
+* [MiniDexed Service Utility](https://github.com/probonopd/MiniDexed_Service_Utility) for PC
 * Total Commander for Windows
 * WinSCP for Windows
 
@@ -254,7 +257,7 @@ You can use [`updater.py`](../blob/main/updater.py) provided in this repository.
 
 ## Logging over the network to a syslog server
 
-Set `NetworkSyslogEnabled` to `1` to enable logging over the network and specify the IP address of the computer running the syslog server at `NetworkSyslogServerIPAddress`. You can run any syslog server that listens to port 8514, such as [`syslogserver.py`](../blob/main/syslogserver.py) provided in this repository. 
+Set `NetworkSyslogEnabled` to `1` to enable logging over the network and specify the IP address of the computer running the syslog server at `NetworkSyslogServerIPAddress`. You can run any syslog server that listens to port 8514, such as [`syslogserver.py`](../blob/main/syslogserver.py) provided in this repository or the [MiniDexed Service Utility](https://github.com/probonopd/MiniDexed_Service_Utility) for PC.
 
 ## Limitations
 
