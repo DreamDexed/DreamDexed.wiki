@@ -121,7 +121,9 @@ mm (MSB) = master volume level
 
 **NOTE:** This is a Yamaha-specific quirk and is not the same as the standard MIDI channel numbering.
 
-The following commands can be helpful to switch between addressing all TGs at once (e.g., for playing with a MIDI keyboard that sends on only one MIDI channel) vs. for programming (where you want to reach each channel separately).
+**NOTE:** On MiniDexed, there is the following exception: For the Source Select message, the third byte after `F0 43` specifies the Tone Generator (TG), __NOT__ the MIDI channel. This is useful to be able to assign MIDI channels to Tone Generators regardless of which MIDI channel they are currently set to.
+
+The following commands illustrate this. They can be helpful to switch between addressing all TGs at once (e.g., for playing with a MIDI keyboard that sends on only one MIDI channel) vs. for programming (where you want to reach each channel separately).
 
 ```
 # Set TG1 to MIDI channel 1, TG2 to MIDI channel 2, ..., TG8 to MIDI channel 8
