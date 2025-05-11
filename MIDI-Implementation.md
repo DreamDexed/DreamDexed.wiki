@@ -64,8 +64,7 @@ tbd
 
 ## MIDI System Exclusive Messages
 
-⚠️ **Important: SysEx MIDI Byte Limitation**
-Every byte in a SysEx message must be 7-bit clean — i.e., between `0x00` and `0x7F` (0–127).
+⚠️ **Important:** SysEx MIDI Byte Limitation: Every byte in a SysEx message must be 7-bit clean — i.e., between `0x00` and `0x7F` (0–127).
 
 ### Master Volume
 
