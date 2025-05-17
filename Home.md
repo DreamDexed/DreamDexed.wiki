@@ -80,7 +80,35 @@ Anyone who has equipped their device with buttons or operates it with the help o
 
 ## Menu table
 
-![TG Table](https://github.com/user-attachments/assets/9df0ddc1-809f-49c3-84c3-cb6ecc7b9ab2)
+| TG1         | TG2         | TG3         | TG4         | TG5         | TG6         | TG7         | TG8         |
+|-------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|
+| Voice       | Voice       | Voice       | Voice       | Voice       | Voice       | Voice       | Voice       |
+| Bank        | Bank        | Bank        | Bank        | Bank        | Bank        | Bank        | Bank        |
+| Volume      | Volume      | Volume      | Volume      | Volume      | Volume      | Volume      | Volume      |
+| Pan         | Pan         | Pan         | Pan         | Pan         | Pan         | Pan         | Pan         |
+| ReverbSend  | ReverbSend  | ReverbSend  | ReverbSend  | ReverbSend  | ReverbSend  | ReverbSend  | ReverbSend  |
+| Detune      | Detune      | Detune      | Detune      | Detune      | Detune      | Detune      | Detune      |
+| Cutoff      | Cutoff      | Cutoff      | Cutoff      | Cutoff      | Cutoff      | Cutoff      | Cutoff      |
+| Resonance   | Resonance   | Resonance   | Resonance   | Resonance   | Resonance   | Resonance   | Resonance   |
+| Pitch Bend  | Pitch Bend  | Pitch Bend  | Pitch Bend  | Pitch Bend  | Pitch Bend  | Pitch Bend  | Pitch Bend  |
+| Portamento  | Portamento  | Portamento  | Portamento  | Portamento  | Portamento  | Portamento  | Portamento  |
+| Poly/Mono   | Poly/Mono   | Poly/Mono   | Poly/Mono   | Poly/Mono   | Poly/Mono   | Poly/Mono   | Poly/Mono   |
+| Modulation  | Modulation  | Modulation  | Modulation  | Modulation  | Modulation  | Modulation  | Modulation  |
+| Midi Channel| Midi Channel| Midi Channel| Midi Channel| Midi Channel| Midi Channel| Midi Channel| Midi Channel|
+| Edit Voice  | Edit Voice  | Edit Voice  | Edit Voice  | Edit Voice  | Edit Voice  | Edit Voice  | Edit Voice  |
+
+| Effects      | Master Vol.   | Performance |
+|--------------|---------------|-------------|
+| Compress     | Master Vol.   | Load        |
+| On/Off       |               | Save        |
+| Reverb       |               | Overwrite   |
+| Enable       |               | New         |
+| Size         |               | Save as default |
+| High damp    |               | Delete      |
+| Low damp     |               | Bank        |
+| Low pass     |               | PCCH        |
+| Diffusion    |               |             |
+| Level        |               |             |
 
 It takes some practice to master the operation with only one encoder.
 
