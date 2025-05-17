@@ -10,141 +10,114 @@ Select a page from the right-hand side of this page.
 
 # MiniDexed - Quick Start Guide
 
+A brief introduction to using the miniDexed
+
 __NOTE:__ This Quick Start Guide assumes a Raspberry Pi 2, Zero 2 or later, with Rotary Encoder and Display. Other hardware configurations are possible.
 
-## First Things First
+## What is miniDexed?
 
-So you just finished [assembling](Hardware) your MiniDexed?  
-Your soldering blisters have been medically treated, sweet sounds are coming from the DAC, and your display and encoder are alive and kicking?
+The **miniDexed** is a DIY synthesizer that emulates eight DX7s, an 8-channel mixer, reverb, and a compressor as acting a limiter — all running on a Raspberry Pi (version 2 or higher).
+
+The DX7 simulation is based on the excellent open-source software Dexed.
+## TG – Tone Generator
+In miniDexed, each Dexed instance is referred to as a Tone Generator (TG) — labeled TG1 to TG8. For each TG, you can adjust the sound (DX7 patch), volume, panning, reverb send, detune, cutoff, resonance, pitch bend, portamento, poly/mono mode, modulation, and the MIDI channel.
+## Voice
+A Voice refers to a single DX7 patch. Voices are stored in SysEx banks, which can be copied to the SD card. Each bank contains 32 voices.
+
+**Example**: The four DX7II Factory banks
+
+```
+D:\sysex\voice\000001_DX7IIVox32.syx
+D:\sysex\voice\000002_DX7IIVox32b.syx 
+D:\sysex\voice\000003_DX7IIVox64.syx 
+D:\sysex\voice\000004_DX7IIVox64b.syx 
+```
+Refer to the miniDexed Wiki for required file name formats.
+
+## Performance
+A Performance stores the complete configuration of all 8 Tone Generators, plus the reverb settings. Performances are organized into banks, each capable of holding up to 128 Performances. They are saved on the SD card.
+
+**Example**: The performances banks included with the miniDexed
+
+```
+D:\performance\001_Seed
+D:\performance\002_Greenhouse
+D:\performance\003_Oasis
+D:\performance\128_Laboratory
+```
+Performances from the Laboratory bank
+```
+D:\performance\128_Laboratory\000001_INIT-Multitim..ini
+D:\performance\128_Laboratory\000002_MultiTimbral.ini
+D:\performance\128_Laboratory\000003_pure DX7.ini
+D:\performance\128_Laboratory\000004_Single.ini
+D:\performance\128_Laboratory\000005_DoubleLayer.ini
+D:\performance\128_Laboratory\000006_Quadro.ini
+D:\performance\128_Laboratory\000007_OctaThin.ini
+D:\performance\128_Laboratory\000008_OctaFat.ini
+D:\performance\128_Laboratory\000009_1TG Perf..ini
+D:\performance\128_Laboratory\000010_Drum Map.ini
+```
+
+## Getting Started
 
 Power up your MiniDexed and set your MIDI keyboard to **MIDI Channel 1**.
 
-The top-level menu displays:
-
-```
-TG1 – TG2 – TG3 – TG4 – TG5 – TG6 – TG7 – TG8 – Effects – Master Volume – Performance
-```
-
-- **TG** stands for Tone Generator, corresponding to a TF module of a Yamaha TX816 — effectively, each TG represents one instance of Dexed.
-- Arrows `< >` on the second display line indicate whether a menu point or a parameter can be accessed by turning the encoder left or right.
-
-## The Mighty Encoder
-
+### Using the Encoder
 With the encoder, you control everything:
+* Rotate: Move through the Top-Level menu or adjust a parameter.
+* Short press: Enter a submenu.
+* Long press: Go up one livel in the menu
+* Press and Turn:  Switch TGs in the submenus like Voice, Bank, Volume, Pan, ReverbSend, Detune, Cutoff, Resonance, Midi Channel. 
+* Double-click: Don’t panic - that's the Home function! Return to the top-level menu at “TG1”.
+Anyone who has equipped their miniDexed with buttons or operates it with the help of a MIDI controller will of course have to rethink this accordingly.
 
-- **Turn the encoder**: Move sideways through the menu or tweak a parameter.
-- **Short press**: Dive one level deeper into the menu.
-- **Long press**: Jump one level up.
-- **Double-click**: Don't panic — that's the **Home** function! Return to the top-level menu at “TG1”.
+## Menu table
+
+![TG Table](https://github.com/user-attachments/assets/9df0ddc1-809f-49c3-84c3-cb6ecc7b9ab2)
+
+It takes some practice to master the operation with only one encoder but it gets better with time, believe me😅
+
+## Loading a Performance
+* At the top-level menu, navigate to Performance.
+* Press the encoder once to open the submenu, the display will show "Performance" and "Load".
+* Press the encoder again to access the Performance selection.
+* Rotate to select a Performance and press to load it.
+## Change the Performance Bank
+* At the top-level menu, navigate to Performance.
+* Press the encoder once to open the submenu
+* Navigate to Bank 
+* Press the encoder again to access the Bank selection.
+* Rotate to select a Performance Bank and press to load it.
+* The quickest way to access the „Performance Load menu“ from here is this: Long press – rotate left to "Load" then short press and you'll be back in the Performance Load menu.
 
 ## Master Volume
-
-- Rotate the encoder to scroll through the top-level menu until you reach **Master Volume**.
-- Press the encoder once to select it.
-- The first line of the display will show "Master Volume"; the second line will display a volume bar.
-- Rotate the encoder to adjust the output volume.
-- Long-press the encoder to return to the previous menu level.
-
-## Performance
-
-### What is a Performance?
-
-A **Performance** saves all settings for the eight Tone Generators:
-- Voice
-- Volume
-- MIDI channel
-- Reverb Send
-- Pan
-- Detune
-- And much more!
-
-The provided Performances are configured for **single-player operation**, meaning sounds are layered and split, and accessible via **MIDI Channel 1**.
-
-### Loading a Performance
-
-- At the top-level menu, rotate the encoder to select **Performance**.
-- Press the encoder once: the display will show "Performance" and "Load".
-- Press the encoder again to access the Performance selection.
-- Rotate to select a Performance and press to load it.
-
-🎸 **Keep on rockin’!**
-
-### Performance Banks
-
-- MiniDexed organizes Performances into **Banks**.
-- Each Bank can hold up to **128 Performances**.
-- In the menu under **Performance → Bank**, you can load different Banks.
+* Start from the top level menu and navitgate to Master Volume.
+* Press once: "Master Volume" appears with a volume bar.
+* Rotate to set the level.
+* Long-press to return to the previous menu.
 
 ## Multitimbral Operation
+The miniDexed can be used in a variety of ways. The included Performances are mostly single-player sounds, meaning the tone generators are layered and all play the same notes as those played by the MIDI keyboard. However, it is also possible to control multitimbral sounds from a DAW. 
+The Performance "MultiTimbral" in Bank 128_Laboratory is a good starting point for using a DAW or sequncer. Each TG is assigned its own MIDI channel:
+* TG1 → MIDI Channel 1
+* TG2 → MIDI Channel 2
+* ...
+* TG8 → MIDI Channel 8
+Each Tone Generator can be edited independently.
+![Performance Tables](https://github.com/user-attachments/assets/627c80b1-31b3-4a6e-b558-4eea620f91e0)
 
-The Performance "**MultiTimbral**" in **Bank 128_Laboratory** is a perfect starting point if you want to fire different DX7 sounds from a sequencer.
+## Usefull Links
+MiniDexed Homepage - [https://github.com/probonopd/MiniDexed](https://github.com/probonopd/MiniDexed)
 
-The channel mapping is as follows:
+MiniDexed Wiki - [https://github.com/probonopd/MiniDexed/wiki](https://github.com/probonopd/MiniDexed/wiki)
 
-- TG1 → MIDI Channel 1
-- TG2 → MIDI Channel 2
-- ...
-- TG8 → MIDI Channel 8
+Dexed Homepage - [https://asb2m10.github.io/dexed/](https://asb2m10.github.io/dexed/)
 
-Settings for each Tone Generator (**TG1–TG8**) can be adjusted individually in their respective menus.
+Sounds for miniDexed - [https://github.com/Banana71/Soundplantage](https://github.com/Banana71/Soundplantage)
 
-## Menu Overview
-
-An overview of the top two menu levels (there are [many more](Menu)! 😅):
-
-### Top Menu Level
-```
-<TG1 – TG2 – TG3 – TG4 – TG5 – TG6 – TG7 – TG8 – Effects – Master Volume – Performance>
-```
-
-### Second Level under TG1 – TG8
-- Voice
-- Bank
-- Volume
-- Pan
-- Reverb-Send
-- Detune
-- Cutoff
-- Resonance
-- Pitch Bend
-- Portamento
-- Poly/Mono
-- Modulation
-- Channel
-- Edit Voice
-
-### Second Level under Effects
-- Compress 
-- Reverb
-
-### Second Level under Master Volume
-- Master Volume (with volume bar)
-
-### Second Level under Performance
-- Load
-- Save
-- Delete
-- Bank
-- PCCH
-
-## A Quick Tip
-
-Want your MiniDexed to **always boot** straight into your favorite sound?  
-Maybe a piano? Maybe lush strings?
-
-Here's how:
-
-1. Load the Performance you want.
-2. Go to the menu: **Performance → Save → Save as default**.
-3. Done! Your MiniDexed will now automatically load your chosen Performance every time you power it on.
-
-## Notes
-
-For everything else, check out the other pages in the MiniDexed wiki.
-
-And if you get stuck or have questions, the 👉 [MiniDexed Discussions](../../discussions) are there to help you.
-
+👉 For further questions, visit the [MiniDexed Discussion Forum](https://github.com/probonopd/MiniDexed/discussions)
 
 ## Acknowledgment
-
 This miniDexed - Quick Start Guide was written by [__Banana71__](https://github.com/Banana71).
+
