@@ -195,6 +195,7 @@ MiniDexed as a drum machine, TG1 - TG8 receive on MIDI channel 1, different soun
 | NoteLimitHigh | 36    | 38          | 42          | 44          | 46          | 51          | 56          | 41          |
 | ReverbSend | 32       | 32          | 32          | 32          | 39          | 43          | 31          | 42          |
 
+These tables do not contain all the parameters of a performance, they are only intended for easy understanding. The NoteLimitLow and NoteLimitHigh lines are not yet accessible from the MiniDexed menu.
 ## Useful Links
 
 * MiniDexed Homepage - [https://github.com/probonopd/MiniDexed](https://github.com/probonopd/MiniDexed)
