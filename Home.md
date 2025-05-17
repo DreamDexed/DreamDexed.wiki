@@ -143,8 +143,59 @@ The Performance "MultiTimbral" in Bank 128_Laboratory is a good starting point f
 * TG2 → MIDI Channel 2
 * ...
 * TG8 → MIDI Channel 8
+
+### Laboratory 128:002 – MultiTimbral.ini 
+
+*The tone generators TG1-8 receive on MIDI channels 1-8.*
+
 Each Tone Generator can be edited independently.
-![Performance Tables](https://github.com/user-attachments/assets/627c80b1-31b3-4a6e-b558-4eea620f91e0)
+
+|         | TG1         | TG2         | TG3         | TG4         | TG5         | TG6         | TG7         | TG8         |
+|---------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|
+| Voice   | FENDERHODE  | BR TRUMPET  | FLUTE 1     | LESLIE      | CLAV ENS    | B.J. STRG   | FRETLESS 1  | VIBE 2      |
+| MIDIChannel | 1       | 2           | 3           | 4           | 5           | 6           | 7           | 8           |
+| Volume  | 64          | 48          | 53          | 53          | 64          | 64          | 64          | 64          |
+| Pan     | 3           | 3           | 3           | 3           | 3           | 3           | 3           | 3           |
+| Detune  | 0           | 0           | 0           | 0           | 0           | 0           | 0           | 0           |
+| Cutoff  | 99          | 99          | 99          | 99          | 99          | 99          | 99          | 99          |
+| Resonance | 0         | 0           | 0           | 0           | 0           | 0           | 0           | 0           |
+| NoteLimitLow | 0      | 0           | 0           | 0           | 0           | 0           | 0           | 0           |
+| NoteLimitHigh | 127   | 127         | 127         | 127         | 127         | 127         | 127         | 127         |
+| ReverbSend | 99       | 99          | 99          | 99          | 99          | 99          | 99          | 99          |
+
+### Laboratory 128:003 – pure DX7  
+
+*Only TG1 receives on MIDI channel 1; the MiniDexed in „DX7 mode“*
+
+|         | TG1         | TG2         | TG3         | TG4         | TG5         | TG6         | TG7         | TG8         |
+|---------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|
+| Voice   | INIT miniD  | INIT miniD  | INIT miniD  | INIT miniD  | INIT miniD  | INIT miniD  | INIT miniD  | INIT miniD  |
+| MIDIChannel | 1       | 0           | 0           | 0           | 0           | 0           | 0           | 0           |
+| Volume  | 64          | 48          | 48          | 48          | 48          | 48          | 48          | 48          |
+| Pan     | 3           | 3           | 3           | 3           | 3           | 3           | 3           | 3           |
+| Detune  | 0           | 0           | 0           | 0           | 0           | 0           | 0           | 0           |
+| Cutoff  | 99          | 99          | 99          | 99          | 99          | 99          | 99          | 99          |
+| Resonance | 0         | 0           | 0           | 0           | 0           | 0           | 0           | 0           |
+| NoteLimitLow | 0      | 0           | 0           | 0           | 0           | 0           | 0           | 0           |
+| NoteLimitHigh | 127   | 127         | 127         | 127         | 127         | 127         | 127         | 127         |
+| ReverbSend | 99       | 99          | 99          | 99          | 99          | 99          | 99          | 99          |
+
+### Laboratory 128:010 – DrumMap.ini
+
+*MiniDexed as a drum machine, TG1 - TG8 receive on MIDI channel 1, different sounds split on the keyboard*
+
+|         | TG1         | TG2         | TG3         | TG4         | TG5         | TG6         | TG7         | TG8         |
+|---------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|
+| Voice   | TR-Kick     | TR-Snr.Gat  | TR-clHat    | TR-clHat    | TR-clHat    | DM-Ride     | TR-Ambos    | TR-Toms     |
+| MIDIChannel | 1       | 1           | 1           | 1           | 1           | 1           | 1           | 1           |
+| Volume  | 127         | 77          | 34          | 32          | 40          | 42          | 56          | 77          |
+| Pan     | 64          | 56          | 56          | 56          | 56          | 56          | 77          | 64          |
+| Detune  | 0           | 0           | 0           | 0           | 0           | 0           | 0           | 0           |
+| Cutoff  | 99          | 99          | 99          | 99          | 99          | 99          | 99          | 99          |
+| Resonance | 0         | 0           | 0           | 0           | 0           | 0           | 0           | 0           |
+| NoteLimitLow | 36     | 38          | 42          | 44          | 46          | 51          | 56          | 41          |
+| NoteLimitHigh | 36    | 38          | 42          | 44          | 46          | 51          | 56          | 41          |
+| ReverbSend | 32       | 32          | 32          | 32          | 39          | 43          | 31          | 42          |
 
 ## Useful Links
 
