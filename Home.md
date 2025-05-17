@@ -138,7 +138,7 @@ It takes some practice to master the operation with only one encoder.
 ## Multitimbral Operation
 
 MiniDexed can be used in a variety of ways. The included Performances are mostly single-player sounds, meaning the tone generators are layered and all play the same notes as those played by the MIDI keyboard. However, it is also possible to control multitimbral sounds from a DAW. 
-The Performance "MultiTimbral" in Bank 128_Laboratory is a good starting point for using a DAW or sequncer. Each TG is assigned its own MIDI channel:
+The Performance "MultiTimbral" in Bank 128_Laboratory is a good starting point for using a DAW or sequencer. Each TG is assigned its own MIDI channel:
 * TG1 → MIDI Channel 1
 * TG2 → MIDI Channel 2
 * ...
@@ -146,9 +146,7 @@ The Performance "MultiTimbral" in Bank 128_Laboratory is a good starting point f
 
 ### Laboratory 128:002 – MultiTimbral.ini 
 
-*The tone generators TG1-8 receive on MIDI channels 1-8.*
-
-Each Tone Generator can be edited independently.
+The tone generators TG1-8 receive on MIDI channels 1-8 and can be edited individually:
 
 |         | TG1         | TG2         | TG3         | TG4         | TG5         | TG6         | TG7         | TG8         |
 |---------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|
@@ -165,7 +163,7 @@ Each Tone Generator can be edited independently.
 
 ### Laboratory 128:003 – pure DX7  
 
-*Only TG1 receives on MIDI channel 1; the MiniDexed in „DX7 mode“*
+Only TG1 receives on MIDI channel 1; MiniDexed in "DX7 mode:"
 
 |         | TG1         | TG2         | TG3         | TG4         | TG5         | TG6         | TG7         | TG8         |
 |---------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|
@@ -182,7 +180,7 @@ Each Tone Generator can be edited independently.
 
 ### Laboratory 128:010 – DrumMap.ini
 
-*MiniDexed as a drum machine, TG1 - TG8 receive on MIDI channel 1, different sounds split on the keyboard*
+MiniDexed as a drum machine, TG1 - TG8 receive on MIDI channel 1, different sounds split on the keyboard:
 
 |         | TG1         | TG2         | TG3         | TG4         | TG5         | TG6         | TG7         | TG8         |
 |---------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|
