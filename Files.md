@@ -466,3 +466,59 @@ ReverbLowPass=30         # 0 .. 99
 ReverbDiffusion=65       # 0 .. 99
 ReverbLevel=80           # 0 .. 99
 ```
+
+### **MiniDexed Performance File Parameter Specification**
+
+Each performance file contains up to 8 Tone Generator (TG) sections, each with the following parameters, plus a global effects section at the end.
+
+**Tone Generator Parameters (per TG, 1–8)**
+
+| Parameter                | Type      | Bytes | Min   | Max   | Default | Notes                                                      |
+|--------------------------|-----------|-------|-------|-------|---------|------------------------------------------------------------|
+| BankNumber               | uint8     | 1     | 0     | 127   | 0       | Voice bank number (used if VoiceData is empty)             |
+| VoiceNumber              | uint8     | 1     | 1     | 32    | 1       | 1-based in file, 0-based internal (used if VoiceData empty)|
+| MIDIChannel              | uint8     | 1     | 0     | 255   | 0       | 0=off, 1–16=channel, >16=omni                             |
+| Volume                   | uint8     | 1     | 0     | 127   | 100     | MIDI volume                                                |
+| Pan                      | uint8     | 1     | 0     | 127   | 64      | MIDI pan (center=64)                                       |
+| Detune                   | int8      | 1     | -99   | 99    | 0       |                                                            |
+| Cutoff                   | uint8     | 1     | 0     | 99    | 99      | Filter cutoff                                              |
+| Resonance                | uint8     | 1     | 0     | 99    | 0       | Filter resonance                                           |
+| NoteLimitLow             | uint8     | 1     | 0     | 127   | 0       | Lowest MIDI note                                           |
+| NoteLimitHigh            | uint8     | 1     | 0     | 127   | 127     | Highest MIDI note                                          |
+| NoteShift                | int8      | 1     | -24   | 24    | 0       | Note transposition                                         |
+| ReverbSend               | uint8     | 1     | 0     | 99    | 50      | Reverb send amount                                         |
+| PitchBendRange           | uint8     | 1     | 0     | 12    | 2       | Pitch bend range (semitones)                               |
+| PitchBendStep            | uint8     | 1     | 0     | 12    | 0       | Pitch bend step (semitones)                                |
+| PortamentoMode           | uint8     | 1     | 0     | 1     | 0       | 0=off, 1=on                                                |
+| PortamentoGlissando      | uint8     | 1     | 0     | 1     | 0       | 0=off, 1=on                                                |
+| PortamentoTime           | uint8     | 1     | 0     | 99    | 0       | Portamento time                                            |
+| VoiceData                | string    | 156   | —     | —     | ""      | 156 bytes, space-separated hex, takes precedence if present|
+| MonoMode                 | bool      | 1     | 0     | 1     | 0       | 0=poly, 1=mono                                             |
+| ModulationWheelRange     | uint8     | 1     | 0     | 99    | 99      |                                                            |
+| ModulationWheelTarget    | uint8     | 1     | 0     | 7     | 1       |                                                            |
+| FootControlRange         | uint8     | 1     | 0     | 99    | 99      |                                                            |
+| FootControlTarget        | uint8     | 1     | 0     | 7     | 0       |                                                            |
+| BreathControlRange       | uint8     | 1     | 0     | 99    | 99      |                                                            |
+| BreathControlTarget      | uint8     | 1     | 0     | 7     | 0       |                                                            |
+| AftertouchRange          | uint8     | 1     | 0     | 99    | 99      |                                                            |
+| AftertouchTarget         | uint8     | 1     | 0     | 7     | 0       |                                                            |
+
+**Global Effects Parameters**
+
+| Parameter           | Type   | Bytes | Min | Max | Default | Notes                |
+|---------------------|--------|-------|-----|-----|---------|----------------------|
+| CompressorEnable    | bool   | 1     | 0   | 1   | 1       | 0=off, 1=on          |
+| ReverbEnable        | bool   | 1     | 0   | 1   | 1       | 0=off, 1=on          |
+| ReverbSize          | uint8  | 1     | 0   | 99  | 70      |                      |
+| ReverbHighDamp      | uint8  | 1     | 0   | 99  | 50      |                      |
+| ReverbLowDamp       | uint8  | 1     | 0   | 99  | 50      |                      |
+| ReverbLowPass       | uint8  | 1     | 0   | 99  | 30      |                      |
+| ReverbDiffusion     | uint8  | 1     | 0   | 99  | 65      |                      |
+| ReverbLevel         | uint8  | 1     | 0   | 99  | 99      |                      |
+
+**Notes:**
+- All parameters are stored as key=value pairs in the INI file.
+- Each TG section is repeated for TG1–TG8.
+- If `VoiceData` is present (non-empty), `BankNumber` and `VoiceNumber` are ignored for that TG.
+- All values are decimal except `VoiceData`, which is a space-separated hex string (156 bytes).
+- Defaults are used if a parameter is missing from the file.
