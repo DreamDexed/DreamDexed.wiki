@@ -23,7 +23,7 @@ Many of these have been made available by members of the MiniDexed community and
 | <img src="https://github.com/user-attachments/assets/8fb85eee-6a03-4547-9852-5b4d34726845" width=300 /> | Pi 3 B+, OLED Display, Switches, Batteries | STEP | [Printables](https://www.printables.com/model/359937-minidexed-case-w-rpi-3-batteries-switches-screen) | CC BY-NC | [zsoltmar](https://github.com/zsoltmar) |
 | <img src="https://github.com/user-attachments/assets/74a9fc44-9b0e-4a99-a633-a4fb3959dc07" width=300 /> | Pi 2,3 B+, OLED Display, Encoder | STL | [ZIP File](https://github.com/user-attachments/files/16631244/DX-56.zip) ([with added logo](https://github.com/user-attachments/files/16656840/DX-56wLogo.zip)) | Freely Available | [iluvsa](https://github.com/iluvsa) |
 | <img src="https://github.com/user-attachments/assets/2830b54a-528a-4492-9fcf-988fc4c5b7d6" width=300 /> | Pi 3 B+, 1602 LCD, Encoder, DAC | STL | [Thingiverse](https://www.thingiverse.com/thing:6965282) | CC-BY-NC | [b1tfl0w](https://github.com/b1tfl0w) |
-|  <img src="https://github.com/user-attachments/assets/ffe527e5-c295-4d72-aa1b-73385ae8576f" width=300 /> | Pi 2,3,4 A+ or B+, 1602 or SSD1306 displays, Encoder, DAC (matching PCBs below) | STL, OpenSCAD | [Details](https://diyelectromusic.com/2025/06/06/minidexed-3d-printed-cases/) | CC-BY-NC | [diyelectromusic](https://github.com/diyelectromusic) |
+|  <img src="https://github.com/user-attachments/assets/ffe527e5-c295-4d72-aa1b-73385ae8576f" width=300 /> | Pi 2,3,4 A+ or B+, 1602 or SSD1306 displays, Encoder, DAC (matching PCBs below) | STL, OpenSCAD | [Details](https://diyelectromusic.com/2025/06/06/minidexed-3d-printed-cases/) | MIT | [diyelectromusic](https://github.com/diyelectromusic) |
 
 ## PCBs
 
