@@ -19,7 +19,7 @@ Circle, which MiniDexed is based on, has networking support for the following Ra
 | Raspberry Pi Compute Module 4     | ✔ (if provided by carrier board) | ✔ (if using a "WLAN" model, 2.4 and 5GHz) |
 | Raspberry Pi 5                    |               tbc                 |                      tbc                         |
 
-__NOTE:__ Circle, which MiniDexed is built on, uses a [fork](https://github.com/rsta2/hostap/tree/hostap_0_7_0-circle) of hostapd 0.7, which is affected by [Hostapd CVEs](https://www.cvedetails.com/vulnerability-list/vendor_id-12005/product_id-22495/W1.fi-Hostapd.html?page=1&order=1). This makes WLAN enabled devices using Circle vulnerable. **It is not recommended to use the WLAN support until this has been fixed.** For details, please see https://github.com/rsta2/circle/issues/601#issuecomment-3094475939
+__NOTE:__ Circle, which MiniDexed is built on, uses a [fork](https://github.com/rsta2/hostap/tree/hostap_0_7_0-circle) of hostapd 0.7, which is affected by [Hostapd CVEs](https://www.cvedetails.com/vulnerability-list/vendor_id-12005/product_id-22495/W1.fi-Hostapd.html?page=1&order=1) and possibly also Broadcom [security flaws](https://github.com/rsta2/circle/issues/602). This makes WLAN enabled devices using Circle vulnerable. **It is not recommended to use the WLAN support until this has been fixed.** For details, please see https://github.com/rsta2/circle/issues/601#issuecomment-3094475939
 
 ## Functionality
 
