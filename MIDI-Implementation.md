@@ -1,4 +1,4 @@
-MiniDexed recognises the following MIDI commands (taken from the source file: https://github.com/probonopd/MiniDexed/blob/main/src/mididevice.cpp).
+MiniDexed recognises the following MIDI commands (taken from the source file: https://github.com/probonopd/MiniDexed/blob/main/src/midi.h).
 
 ## MIDI Channel Voice Messages 
 
@@ -22,17 +22,25 @@ All channel control change messages will act on a specific MIDI channel and will
 |Mod Wheel| CC#01| 0x01| 0..127||
 |Breath Control| CC#02| 0x02| 0..127||
 |Foot Control| CC#04| 0x04| 0..127||
+|Portamento Time| CC#05| 0x05| 0..127||
 |Channel Volume| CC#07| 0x07| 0..127|Local volume for a specific MIDI channel|
 |Pan| CC#10| 0x0A | 0..127||
 |Expression| CC#11| 0x0B| 0..127| Acts as a modulator for channel volume (or optionally system volume - see [MIDIGlobalExpression](https://github.com/probonopd/MiniDexed/wiki/Files#midi)).|
 |Bank Select (LSB)| CC#32| 0x20| 0..127| Least significant 7-bits of the 14-bit bank number (0..16383) (see [Voice Data Syx Files](https://github.com/probonopd/MiniDexed/wiki/Files#voice-data-syx-files)).  Note the bank is changed as soon as the LSB is received using whatever MSB is remembered from the last MSB received (or 0 if no MSB was sent).|
 |Sustain| CC#64| 0x40| 0..127| <=63 = OFF; >=64 = ON|
+|Portamento| CC#65| 0x41| 0...127| <=63 = OFF; >=64 = ON|
+|Sostenuto| CC#66| 0x42| 0...127| <=63 = OFF; >=64 = ON|
+|Hold2| CC#69| 0x45| 0...127| <=63 = OFF; >=64 = ON|
 |Sound Controller 2| CC#71| 0x47| 0..127| Filter resonance|
 |Sound Controller 5| CC#74| 0x4A| 0..127| Filter cut-off|
 |Effects 1 Depth| CC#91| 0x5B| 0..127| Reverb level|
 |Effects 4 Depth| CC#94| 0x5E| 0..127| Detune|
 |All sound off| CC#120| 0x78|0||
 |All notes off| CC#123| 0x7B|0||
+|Omni mode off| CC#124| 0x7C|0||
+|Omni mode on| CC#125| 0x7D|0||
+|Mono mode on| CC#126| 0x7E|0||
+|Poly mode on| CC#127| 0x7F|0||
 
 ### Additional TG Control Messages
 
