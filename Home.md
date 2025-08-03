@@ -42,7 +42,7 @@ Refer to the MiniDexed Wiki for required file name formats.
 
 A Performance stores the complete configuration of all 8 Tone Generators, plus the reverb settings. Performances are organized into banks, each capable of holding up to 128 Performances. They are saved on the SD card.
 
-**Example**: The performances banks included with MiniDexed
+The following Performance Banks are included:
 
 ```
 D:\performance\001_Seed
