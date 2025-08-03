@@ -26,7 +26,7 @@ Notes:
 * FS: Foot Switch (Sustain)
 * FC: Foot Controller (Modulation)
 
-## **Creating MiniDexed Performances using Dexed**
+## **Sound Design with MiniDexed**
 
 _"How I use Dexed for convenient editing"_ - 
 _Peter (Banana71)_
