@@ -1,5 +1,7 @@
 Please note that this page is a work in progress. Feel free to edit!
 
+## Libraries
+
 |Original instrument|Type|Names|Original demo|Download|Support|Notes|Converted by|
 |---|---|---|---|---|---|---|---|
 |DX1 = DX5|Factory performances|`DOUBLE HORN SECTION (DETUNED)` <br> ... <br>`BOMBS AWAY!!`|[YAMAHA DX5 Demo & Review [Remaster]](https://www.youtube.com/watch?v=YP51cV90YZI) by Katsunori Ujiie|[Converted](https://github.com/BobanSpasic/MDX_Vault/tree/main/DX5)|[ ] Pan <br> [ ] Eff <br> [ ] AT <br> [ ] BC <br> [ ] FS <br> [ ] FC|So far the original factory performances are [missing](https://yamahamusicians.com/forum/viewtopic.php?t=14512), thus reconstructed from two corrupted files. The conversion may have bugs. Converted using [MDX_PerfConv](https://github.com/BobanSpasic/MDX_PerfConv)|[BobanSpasic](https://github.com/BobanSpasic/)|
@@ -23,3 +25,42 @@ Notes:
 * BC: Breath Controller
 * FS: Foot Switch (Sustain)
 * FC: Foot Controller (Modulation)
+
+## **Creating MiniDexed Performances using Dexed**
+
+_"How I use Dexed for convenient editing"_ - 
+_Peter (Banana71)_
+
+To create MiniDexed performances, I mainly use the standalone version of Dexed.
+While MiniDexed allows you to access every parameter of a patch, editing becomes quite cumbersome—especially when you're working with layers using the same patch. With Dexed, you can edit all tone generators (TGs) assigned to the same MIDI channel simultaneously, which is much more efficient.
+
+**Important: Correct MIDI routing in Dexed**
+
+Go to **Options > Audio/MIDI Settings**..., and configure the following:
+
+**Audio Output:** Select any audio output (even if you don't intend to use audio output—Dexed’s MIDI interface won’t work properly without an audio device selected).
+
+**Active MIDI Inputs**: Choose the MIDI input where your MIDI keyboard is connected.
+
+**MIDI Output:** Select the MIDI output that is connected to your miniDexed (in this example, it's the MiniDexed itself).
+
+![Image](https://github.com/user-attachments/assets/effcd00e-e08d-41a3-a3ba-cc15256e9598)
+
+To ensure parameter changes are actually sent to MiniDexed, you also need to configure the **DX7 Out** and **DX7 Channel** under the **PARM** section (bottom left of the Dexed interface):
+
+**DX7 Out:** This must match the MIDI interface connected to your MiniDexed.
+
+**DX7 Channel:** This must match the TG (tone generator) channel on your MiniDexed that you want to edit.
+
+![Image](https://github.com/user-attachments/assets/470e9f08-7a86-4dc6-9424-2c71fff69d3c)
+
+## Additional Advantages of Using Dexed with miniDexed
+
+- I have all my DX7 banks stored on my PC, which makes it much easier for me to keep track of everything and maintain a clear overview.
+1. Browsing through DX7 banks is also more convenient on the computer. Here's how I typically do it:
+
+2. I load, for example, the template "**128:005 - DoubleLayer**" on the miniDexed.
+
+3. In Dexed, I click on **CRT**, select a bank, and then send individual patches to the MiniDexed with a simple **left-click**.
+
+![Image](https://github.com/user-attachments/assets/92475204-59b5-47c2-ab9e-1b27ddaae27e)
