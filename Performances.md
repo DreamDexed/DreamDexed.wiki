@@ -54,13 +54,13 @@ To ensure parameter changes are actually sent to MiniDexed, you also need to con
 
 ![Image](https://github.com/user-attachments/assets/470e9f08-7a86-4dc6-9424-2c71fff69d3c)
 
-## Additional Advantages of Using Dexed with miniDexed
+**Additional Advantages of Using Dexed with miniDexed**
 
-- I have all my DX7 banks stored on my PC, which makes it much easier for me to keep track of everything and maintain a clear overview.
-1. Browsing through DX7 banks is also more convenient on the computer. Here's how I typically do it:
+You can store all DX7 banks on PC, which makes it much easier to keep track of everything and maintain a clear overview.
+- The annoying renaming of sysex files is no longer necessary
+- Browsing through DX7 banks is also more convenient on the computer
 
-2. I load, for example, the template "**128:005 - DoubleLayer**" on the miniDexed.
-
-3. In Dexed, I click on **CRT**, select a bank, and then send individual patches to the MiniDexed with a simple **left-click**.
+1. Load, for example, the template "**128:005 - DoubleLayer**" on the miniDexed.
+2. In Dexed, click on **CRT**, select a bank, and then send individual patches to the MiniDexed with a simple **left-click**.
 
 ![Image](https://github.com/user-attachments/assets/92475204-59b5-47c2-ab9e-1b27ddaae27e)
