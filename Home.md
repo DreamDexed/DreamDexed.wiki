@@ -1,4 +1,4 @@
-Welcome to the MiniDexed wiki!
+Welcome to the DreamDexed wiki!
 
 Select a page from the right-hand side of this page.
 
@@ -8,21 +8,21 @@ Select a page from the right-hand side of this page.
 ![green-MiniDexed-small](https://user-images.githubusercontent.com/2480569/169109422-3bea5b13-3a31-4f22-9c05-42ade11cafea.jpg)
 -->
 
-# MiniDexed - Quick Start Guide
+# DreamDexed - Quick Start Guide
 
-A brief introduction to using MiniDexed
+A brief introduction to using DreamDexed
 
 __NOTE:__ This Quick Start Guide assumes a Raspberry Pi 2, Zero 2 or later, with Rotary Encoder and Display. Other hardware configurations are possible.
 
-## What is MiniDexed?
+## What is DreamDexed?
 
-**MiniDexed** is a synthesizer that emulates eight DX7s, an 8-channel mixer, reverb, and a compressor as acting a limiter — all running on a Raspberry Pi (version 2 or higher).
+**DreamDexed** is a synthesizer that emulates eight DX7s, an 8-channel mixer, reverb, and a compressor as acting a limiter — all running on a Raspberry Pi (version 2 or higher).
 
 The DX7 simulation is based on the excellent open-source software Dexed.
 
 ## TG – Tone Generator
 
-In MiniDexed, each Dexed instance is referred to as a Tone Generator (TG) — labeled TG1 to TG8. For each TG, you can adjust the sound (DX7 patch), volume, panning, reverb send, detune, cutoff, resonance, pitch bend, portamento, poly/mono mode, modulation, and the MIDI channel.
+In DreamDexed, each Dexed instance is referred to as a Tone Generator (TG) — labeled TG1 to TG8. For each TG, you can adjust the sound (DX7 patch), volume, panning, reverb send, detune, cutoff, resonance, pitch bend, portamento, poly/mono mode, modulation, and the MIDI channel.
 
 ## Voice
 
@@ -36,7 +36,7 @@ D:\sysex\voice\000002_DX7IIVox32b.syx
 D:\sysex\voice\000003_DX7IIVox64.syx 
 D:\sysex\voice\000004_DX7IIVox64b.syx 
 ```
-Refer to the MiniDexed Wiki for required file name formats.
+Refer to the DreamDexed Wiki for required file name formats.
 
 ## Performance
 
@@ -137,7 +137,7 @@ It takes some practice to master the operation with only one encoder.
 
 ## Multitimbral Operation
 
-MiniDexed can be used in a variety of ways. The included Performances are mostly single-player sounds, meaning the tone generators are layered and all play the same notes as those played by the MIDI keyboard. However, it is also possible to control multitimbral sounds from a DAW. 
+DreamDexed can be used in a variety of ways. The included Performances are mostly single-player sounds, meaning the tone generators are layered and all play the same notes as those played by the MIDI keyboard. However, it is also possible to control multitimbral sounds from a DAW. 
 The Performance "MultiTimbral" in Bank 128_Laboratory is a good starting point for using a DAW or sequencer. Each TG is assigned its own MIDI channel:
 * TG1 → MIDI Channel 1
 * TG2 → MIDI Channel 2
@@ -163,7 +163,7 @@ The tone generators TG1-8 receive on MIDI channels 1-8 and can be edited individ
 
 ### Laboratory 128:003 – pure DX7  
 
-Only TG1 receives on MIDI channel 1; MiniDexed in "DX7 mode:"
+Only TG1 receives on MIDI channel 1; DreamDexed in "DX7 mode:"
 
 |         | TG1         | TG2         | TG3         | TG4         | TG5         | TG6         | TG7         | TG8         |
 |---------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|
@@ -180,7 +180,7 @@ Only TG1 receives on MIDI channel 1; MiniDexed in "DX7 mode:"
 
 ### Laboratory 128:010 – DrumMap.ini
 
-MiniDexed as a drum machine, TG1 - TG8 receive on MIDI channel 1, different sounds split on the keyboard:
+DreamDexed as a drum machine, TG1 - TG8 receive on MIDI channel 1, different sounds split on the keyboard:
 
 |         | TG1         | TG2         | TG3         | TG4         | TG5         | TG6         | TG7         | TG8         |
 |---------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|
@@ -196,18 +196,18 @@ MiniDexed as a drum machine, TG1 - TG8 receive on MIDI channel 1, different soun
 | ReverbSend | 32       | 32          | 32          | 32          | 39          | 43          | 31          | 42          |
 
 These tables do not contain all the parameters of a performance, they are only intended for easy understanding. 
-The NoteLimitLow and NoteLimitHigh lines are not yet accessible from the MiniDexed menu.
+The NoteLimitLow and NoteLimitHigh lines are not yet accessible from the DreamDexed menu.
 ## Useful Links
 
-* MiniDexed Homepage - [https://github.com/probonopd/MiniDexed](https://github.com/probonopd/MiniDexed)
+* DreamDexed Homepage - [https://github.com/DreamDexed/DreamDexed](https://github.com/DreamDexed/DreamDexed)
 
-* MiniDexed Wiki - [https://github.com/probonopd/MiniDexed/wiki](https://github.com/probonopd/MiniDexed/wiki)
+* DreamDexed Wiki - [https://github.com/DreamDexed/DreamDexed/wiki](https://github.com/DreamDexed/DreamDexed/wiki)
 
 * Dexed Homepage - [https://asb2m10.github.io/dexed/](https://asb2m10.github.io/dexed/)
 
-* Sounds for MiniDexed - [https://github.com/Banana71/Soundplantage](https://github.com/Banana71/Soundplantage)
+* Sounds for DreamDexed - [https://github.com/Banana71/Soundplantage](https://github.com/Banana71/Soundplantage)
 
-* 👉 For further questions, visit the [MiniDexed Discussion Forum](https://github.com/probonopd/MiniDexed/discussions)
+* 👉 For further questions, visit the [DreamDexed Discussion Forum](https://github.com/DreamDexed/DreamDexed/discussions)
 
 ## Acknowledgments
-This MiniDexed - Quick Start Guide was written by [__Banana71__](https://github.com/Banana71).
+This DreamDexed - Quick Start Guide was written by [__Banana71__](https://github.com/Banana71).
