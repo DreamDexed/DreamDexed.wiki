@@ -40,7 +40,7 @@ DreamDexed
                                                ↓  
                                               Master-EQ  
                                                ↓  
-                                              Master-Compressor
+                                              Master-Compressor (Limiter)
                                                ↓  
                                               Master-Volume                                              
                                                ↓
