@@ -17,11 +17,11 @@ MiniDexed
                             Mixdown of all TGs  
                              ↓  
                             Compressor 
-                            (Non-parameterizable Limiter)
+                            (Non-parameterizable-Limiter)
                              ↓  
-                            Master Volume
+                            Master-Volume
                              ↓  
-                            Stereo Out
+                            Stereo-Out
 ```
 
 ### Audio signal path of the DreamDexed (so far)
@@ -38,13 +38,13 @@ DreamDexed
                                                ↓  
                                               Mixdown of all TGs  
                                                ↓  
-                                              Master EQ  
+                                              Master-EQ  
                                                ↓  
-                                              Master Compressor
+                                              Master-Compressor
                                                ↓  
-                                              Master Volume                                              
+                                              Master-Volume                                              
                                                ↓
-                                              Stereo Out
+                                              Stereo-Out
 ```
 
 ---
