@@ -1,4 +1,4 @@
-### Audio signal path of the MiniDexed:
+### Audio signal path of the MiniDexed
 
 ```
 MiniDexed  
@@ -19,7 +19,7 @@ MiniDexed
                             Stereo Out
 ```
 
-### Audio signal path of the DreamDexed (so far):
+### Audio signal path of the DreamDexed (so far)
 ```
 DreamDexed  
    ├─ TG1 → Pan → Reverb-Send → EQ → Compressor  
@@ -41,7 +41,7 @@ DreamDexed
 ```
 
 ---
-### DreamDexed EQ:
+### DreamDexed EQ
 
 The following parameters can be edited for each EQ:
 
@@ -56,7 +56,7 @@ EQ Mid-High Freq (500 Hz - 18 kHz)
 
 ---
 
-### DreamDexed Compressor:
+### DreamDexed Compressor
 
 The following parameters can be edited for each compressor:
 
