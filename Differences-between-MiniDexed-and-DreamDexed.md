@@ -3,7 +3,7 @@ The DreamDexed has a 3-band EQ and a compressor for each TG, and there is anothe
 
 ### Audio signal path of the MiniDexed
 
-```
+```ruby
 MiniDexed  
    ├─ TG1 → Pan → Reverb-Send 
    ├─ TG2 → Pan → Reverb-Send
@@ -25,7 +25,7 @@ MiniDexed
 ```
 
 ### Audio signal path of the DreamDexed (so far)
-```
+```ruby
 DreamDexed  
    ├─ TG1 → Pan → Reverb-Send → EQ → Compressor  
    ├─ TG2 → Pan → Reverb-Send → EQ → Compressor  
@@ -52,7 +52,7 @@ DreamDexed
 
 The following parameters can be edited for each EQ:
 
-```
+```ruby
 EQ Low (-24 dB - +24 dB)
 EQ Mid (-24 dB - +24 dB)
 EQ High (-24 dB - +24 dB)
@@ -67,7 +67,7 @@ EQ Mid-High Freq (500 Hz - 18 kHz)
 
 The following parameters can be edited for each compressor:
 
-```
+```ruby
 Compressor Enable (On/Off)
 Compressor Pre Gain (-20 dB - +20 dB)
 Compressor Attack Time (0 ms - 1000 ms)
