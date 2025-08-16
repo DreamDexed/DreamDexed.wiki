@@ -16,6 +16,8 @@ MiniDexed
                             Compressor 
                             (Non-parameterizable Limiter)
                              ↓  
+                            Master Volume
+                             ↓  
                             Stereo Out
 ```
 
@@ -36,6 +38,8 @@ DreamDexed
                                               Master EQ  
                                                ↓  
                                               Master Compressor
+                                               ↓  
+                                              Master Volume                                              
                                                ↓
                                               Stereo Out
 ```
