@@ -1,3 +1,6 @@
+The DreamDexed has a 3-band EQ and a compressor for each TG, and there is another master EQ and a fully editable master compressor in front of the stereo output.
+
+
 ### Audio signal path of the MiniDexed
 
 ```
