@@ -76,3 +76,6 @@ Compressor Threshold (-60 dBFS - 0 dBFS)
 Compressor Ratio (1:1 - 20:1)
 ```
 
+### Note Limit + Note Shift
+
+The DreamDexed can now set the keyboard range for each TG via the UI. The Note Limit menu item has been added to the TG menu.
