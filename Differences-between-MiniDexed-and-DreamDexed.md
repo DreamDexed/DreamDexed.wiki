@@ -244,3 +244,159 @@ C-2 ...................................................... G8
                     Split Point (C3)
 ```
 ---
+
+## Under Construction
+
+### DreamDexed Chorus  
+
+The **DreamDexed** includes a **Chorus effect** modeled after the legendary **Roland Juno-60 Chorus**.  
+It adds width, depth, and a lush modulation to the sound by slightly detuning and delaying the signal against itself.  
+
+Just like the original hardware, the DreamDexed Chorus is intentionally kept simple:  
+there are only two chorus variants, and **both can be enabled at the same time** for a richer effect.  
+
+This effect is still **under construction** 🚧, so details may change in future updates.  
+
+---
+
+### Parameters  
+
+- **ChorusEnable1**  
+  - Values: **On / Off**  
+  - Enables the first chorus mode.  
+
+- **ChorusEnable2**  
+  - Values: **On / Off**  
+  - Enables the second chorus mode.  
+
+- **ChorusLFORate1**  
+  - Range: **0 – 100**  
+  - Controls the modulation speed (LFO rate) of Chorus 1.  
+
+- **ChorusLFORate2**  
+  - Range: **0 – 100**  
+  - Controls the modulation speed (LFO rate) of Chorus 2.  
+
+---
+
+### Practical Uses  
+
+- **Classic Juno Sound:** Enable Chorus 1 or 2 for lush, wide pads.  
+- **Dual Mode Richness:** Activate both modes simultaneously for the iconic Juno-60 dual chorus character.  
+- **Subtle Width:** Use a single mode with a slower LFO rate for gentle stereo widening.  
+- **Dramatic Modulation:** Increase one or both LFO rates for a more animated and extreme effect.  
+
+---
+
+### Example Setup: Warm Pad Chorus  
+
+- **ChorusEnable1:** On  
+- **ChorusEnable2:** Off  
+- **ChorusLFORate1:** 50  
+- **ChorusLFORate2:** (unused)  
+
+**Result:**  
+Adds a smooth, wide chorus to pads or strings, reminiscent of the original Juno-60 character.  
+
+---
+
+### Example Setup: Rich Dual Chorus  
+
+- **ChorusEnable1:** On  
+- **ChorusEnable2:** On  
+- **ChorusLFORate1:** 40  
+- **ChorusLFORate2:** 83  
+
+**Result:**  
+Both chorus circuits run in parallel, producing a wide and animated stereo effect – perfect for lush pads, leads, and evolving textures.  
+
+
+---
+
+## DreamDexed Delay  
+
+The **DreamDexed** features a built-in **stereo delay effect** that can be used to add depth, space, and rhythmic echoes to the sound. The delay is applied after the mixdown stage, affecting the overall stereo output.  
+
+This effect is still **under construction** 🚧, so its behavior and parameters may change in future updates.  
+
+---
+
+### Parameters  
+
+- **DelayMix**  
+  - Range: **100:0 Off – 0:100 Wet**  
+  - Controls the balance between dry (unprocessed) and wet (delayed) signal.  
+
+- **DelayMode**  
+  - Values: **Dual, Crossover, PingPong**  
+  - Defines the operating mode of the delay.  
+
+- **DelayTimeL**  
+  - Range: **0 – 1000 ms** or **1/1 – 1/32T (tempo-synced)**  
+  - Sets the delay time for the **left channel**.  
+
+- **DelayTimeR**  
+  - Range: **0 – 1000 ms** or **1/1 – 1/32T (tempo-synced)**  
+  - Sets the delay time for the **right channel**.  
+
+- **DelayTempo**  
+  - Range: **30 – 240 BPM**  
+  - Synchronizes the delay time to tempo (if enabled).  
+
+- **DelayFeedback**  
+  - Range: **0 – 100**  
+  - Determines how much of the delayed signal is fed back into the input.  
+  - Higher values create repeating echoes; extreme settings can create self-oscillation.  
+
+- **DelayHighCut**  
+  - Range: **20 Hz – 20.0 kHz**  
+  - Simulates an analog-style delay by reducing high frequencies in the echoes.  
+  - Lower values = darker repeats.  
+
+---
+
+### Practical Uses  
+
+- **Stereo Echoes:** Different left/right times create a wide stereo image.  
+- **Ping-Pong Delay:** Echoes bounce between left and right channels for rhythmic movement.  
+- **Tempo-Synced Rhythms:** Keep echoes locked to the project tempo for tight grooves.  
+- **Analog/Tape Feel:** Combine high feedback with a lower high-cut for warm, dark echoes.  
+
+---
+
+### Example Setup: Stereo Ping-Pong Delay  
+
+- **DelayMix:** 40  
+- **DelayMode:** PingPong  
+- **DelayTimeL:** 1/4  
+- **DelayTimeR:** 1/8T  
+- **DelayTempo:** 120 BPM  
+- **DelayFeedback:** 45  
+- **DelayHighCut:** 6.0 kHz  
+
+**Result:**  
+The signal bounces alternately left and right in sync with the tempo. Echoes gradually darken, creating a warm spatial effect that enhances leads and arpeggios without cluttering the mix.  
+ 
+
+---
+
+### Practical Uses  
+
+- **Stereo Echoes:** Create wide stereo effects by setting different left and right delay times.  
+- **Tempo-Synced Rhythms:** Lock the delay to tempo for tight rhythmic repeats.  
+- **Analog Feel:** Use high feedback with a lower high-cut for warm, tape-style echo effects.  
+
+---
+
+### Example Setup: Stereo Ping-Pong Delay  
+
+- **DelayMix:** 40  
+- **DelayMode:** 1 (stereo / ping-pong)  
+- **DelayTimeL:** 350 ms  
+- **DelayTimeR:** 500 ms  
+- **DelayTempo:** 120 BPM  
+- **DelayFeedback:** 45  
+- **DelayHighCut:** 60  
+
+**Result:**  
+The signal is repeated alternately left and right, synced to the beat, with gradually darkening echoes for a smooth spatial effect.  
