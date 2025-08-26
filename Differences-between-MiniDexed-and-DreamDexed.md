@@ -105,7 +105,7 @@ Note Limit Shift (-24 - +24)
 
 This feature makes DreamDexed setups more flexible, allowing for complex performance configurations similar to workstation keyboards or multi-timbral synths.
 
-## Example Setup: Bass + Lead Split at C3  
+### Example Setup: Bass + Lead Split at C3  
 
 You want to play a **bass sound** with your left hand and a **lead sound** with your right hand on the same keyboard. The split point is **C3**:  
 
