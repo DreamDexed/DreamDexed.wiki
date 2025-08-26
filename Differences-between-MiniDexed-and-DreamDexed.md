@@ -196,7 +196,7 @@ Result: The bass sound becomes punchier and more consistent, with reduced peaks 
 
 ## Note Limit + Note Shift
 
-The DreamDexed allows you to define a playable note range for each Tone Generator (TG) directly from the user interface. This is especially useful when layering or splitting sounds across the keyboard.
+The DreamDexed allows you to define a playable note range for each Tone Generator (TG) directly from the **user interface**. This is especially useful when layering or splitting sounds across the keyboard.
 
 **Limit section has been added to the TG menu and offers three parameters:**
 
