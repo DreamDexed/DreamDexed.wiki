@@ -80,7 +80,7 @@ Compressor Makeup Gain (-20 dB - +20 dB)
 
 ## Note Limit + Note Shift
 
-The DreamDexed allows you to define a playable note range for each Tone Generator (TG) directly from the user interface. This is especially useful when layering or splitting sounds across the keyboard. The new Note Limit section has been added to the TG menu and offers three parameters:
+The DreamDexed allows you to define a playable note range for each Tone Generator (TG) directly from the user interface. This is especially useful when layering or splitting sounds across the keyboard.
 
 **Limit section has been added to the TG menu and offers three parameters:**
 
