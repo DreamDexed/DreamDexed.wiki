@@ -221,6 +221,18 @@ Range: –24 … +24 semitones
 
 This feature makes DreamDexed setups more flexible, allowing for complex performance configurations similar to workstation keyboards or multi-timbral synths.
 
+### Special Feature: Note Input via Keyboard 🎹 
+
+The **Note Limit Low** and **Note Limit High** parameters can be set in two ways:  
+
+1. **Standard Input:**  
+   - Use the encoder to scroll through the full MIDI note range (0–127, C-2 … G8).  
+
+2. **Direct Note Input (new):**  
+   - Press the encoder once → the system will capture the **last note played on the connected keyboard** and assign it directly as the Note Limit value.  
+
+This makes it fast and convenient to set split points or ranges without manually dialing in values. Simply play the desired note on your keyboard and confirm.  
+
 ### Example Setup: Bass + Lead Split at C3  
 
 You want to play a **bass sound** with your left hand and a **lead sound** with your right hand on the same keyboard. The split point is **C3**:  
