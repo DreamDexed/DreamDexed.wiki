@@ -105,4 +105,26 @@ Note Limit Shift (-24 - +24)
 
 This feature makes DreamDexed setups more flexible, allowing for complex performance configurations similar to workstation keyboards or multi-timbral synths.
 
+## Example Setup: Bass + Lead Split at C3  
+
+You want to play a **bass sound** with your left hand and a **lead sound** with your right hand on the same keyboard. The split point is **C3**:  
+
+- **TG1 (Bass)**  
+  - **Note Limit Low:** 0 (C-2)  
+  - **Note Limit High:** 59 (B2)  
+  - **Note Shift:** 0  
+  - → TG1 will only respond up to **B2**, giving you the bass range.  
+
+- **TG2 (Lead)**  
+  - **Note Limit Low:** 60 (C3)  
+  - **Note Limit High:** 127 (G8)  
+  - **Note Shift:** –12  
+  - → TG2 will respond from **C3 upwards**, but shifted **one octave down**.  
+  - This way the lead sound doesn’t become too shrill in the high registers.  
+
+```ruby
+|<------ TG1: Bass ------>| |<------ TG2: Lead (−12) ------>|
+C-2 ...................................................... G8
+                    Split Point (C3)
+```
 ---
