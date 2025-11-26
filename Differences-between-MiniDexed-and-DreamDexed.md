@@ -187,7 +187,102 @@ The signal bounces alternately left and right in sync with the tempo. Echoes gra
 The signal is repeated alternately left and right, synced to the beat, with gradually darkening echoes for a smooth spatial effect.  
 
 ---
+## DreamDexed CloudSeed2 Reverb
 
+The **CloudSeed2 Reverb** is a powerful, high-quality **Algorithmic Reverb** effect available as a selection in any of the Master or Send FX slots. It is designed to create lush, dense, and evolving spatial textures, ranging from realistic halls to vast, complex ambient soundscapes. Its architecture includes highly customizable Input Filters, Multitap Delay, Early and Late Diffusion stages, and advanced decay shaping via dedicated EQs.
+
+---
+
+### CloudSeed2 Main Parameters
+
+The top-level menu focuses on the core mix and feedback controls.
+
+| Parameter | Description |
+| :--- | :--- |
+| **Load Preset** | Allows loading saved presets to quickly set up complex reverb spaces. |
+| **Dry Out** | Controls the level of the unprocessed (dry) signal. |
+| **Early Out** | Sets the output level of the early reflections (initial room response). |
+| **Late Out** | Sets the output level of the late reflections (main reverb decay). |
+| **Early FB** | Controls the feedback level within the early diffusion stage. |
+| **Late FB** | Controls the feedback level within the late diffusion stage. |
+| **Tap Decay** | Adjusts the decay rate of the integrated multitap delay. |
+| **Late Decay** | Controls the overall decay time of the late reverb lines. |
+| **Late Lines** | Sets the number of late reverberation lines used in the algorithm (Contributes to density). |
+| **Bypass** | Toggles the effect On/Off. |
+
+---
+
+### CloudSeed2 Sub-Menus (Advanced Controls)
+
+The CloudSeed2 effect provides dedicated sub-menus for detailed control over various internal stages:
+
+#### 1. Input
+
+Controls how the input signal is prepared before entering the main reverb engine.
+
+| Parameter | Description |
+| :--- | :--- |
+| **Interpolation** | Sets the quality of delay line interpolation (Higher quality uses more CPU). |
+| **L/R Input Mix** | Balances the mix between the left and right input channels feeding the reverb. |
+| **High Cut Enabled** | Enables a high-cut filter on the input signal. |
+| **High Cut** | Sets the frequency of the input high-cut filter. |
+| **Low Cut Enabled** | Enables a low-cut filter on the input signal. |
+| **Low Cut** | Sets the frequency of the input low-cut filter. |
+
+#### 2. Multitap Delay
+
+A configurable delay before the early reflections begin, useful for simulating large spaces or creating rhythmic echoes within the reverb tail.
+
+| Parameter | Description |
+| :--- | :--- |
+| **Enabled** | Toggles the multitap delay On/Off. |
+| **Count** | Sets the number of taps used. |
+| **Decay** | Controls the decay rate of the taps. |
+| **Predelay** | Sets the initial delay time before the first tap. |
+| **Length** | Sets the maximum length/span of the multitap delay. |
+
+#### 3. Early Diffusion & Late Diffusion
+
+These modules control the initial scattering (Early) and subsequent build-up (Late) of the sound field, crucial for defining the reverb's character and density.
+
+| Parameter | Description |
+| :--- | :--- |
+| **Enabled** | Toggles the diffusion stage On/Off. |
+| **Stage Count** | Sets the number of diffusion stages (higher count = denser sound). |
+| **Delay** | Sets the base delay time for the diffusion stages. |
+| **Feedback** | Controls the regeneration within the diffusion stage. |
+| **Mod Amount** | Sets the depth of modulation applied to the diffusion delays. |
+| **Mod Rate** | Sets the speed of modulation. |
+
+#### 4. Late Lines
+
+Provides specific control over the delay lines that constitute the main decaying reverb tail.
+
+| Parameter | Description |
+| :--- | :--- |
+| **Mode** | Selects the operational mode for the late lines. |
+| **Count** | Sets the number of late lines (affects density and CPU usage). |
+| **Size** | Adjusts the perceived size of the reverberant space. |
+| **Decay** | Controls the length of the decay time for the late lines. |
+| **Mod Amt** | Sets the depth of modulation applied to the late lines. |
+| **Mod Rate** | Sets the speed of modulation. |
+
+#### 5. EQ (Low Shelf, High Shelf, Low Pass)
+
+Dedicated equalizers are embedded within the reverb feedback path to shape the decay over time (e.g., to create a darker, warmer, or brighter tail).
+
+| Menu | Parameter | Description |
+| :--- | :--- | :--- |
+| **Low Shelf** | **Enable** | Toggles the low shelf EQ On/Off. |
+| | **Freq** | Sets the corner frequency for the low shelf. |
+| | **Gain** | Boosts or cuts low frequencies in the reverb tail. |
+| **High Shelf** | **Enable** | Toggles the high shelf EQ On/Off. |
+| | **Freq** | Sets the corner frequency for the high shelf. |
+| | **Gain** | Boosts or cuts high frequencies in the reverb tail. |
+| **Low Pass** | **Enable** | Toggles the low pass filter On/Off. |
+| | **Cutoff** | Sets the cutoff frequency of the low pass filter (for darkening the sound). |
+
+---
 ## DreamDexed EQ  
 
 The **DreamDexed** includes a flexible **3-band equalizer** that can be edited individually for each **Tone Generator (TG)**. An EQ (equalizer) allows you to boost or cut specific frequency ranges in order to shape the tonal balance of a sound.  
