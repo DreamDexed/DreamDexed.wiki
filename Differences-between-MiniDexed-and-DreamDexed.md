@@ -40,7 +40,75 @@ FX Bus Chains:
     FX2 Send Mix → FX2-Slot1 → FX2-Slot2 → FX2-Slot3 → FX2-Return (fed back into Mixdown)
 ```
 
+## Flexible Effect Routing (SendFX and MasterFX)
+
+DreamDexed introduces a flexible effects architecture based on assignable slots, available for both the Master Bus and the two independent Send FX Busses (FX1 and FX2).
+
+**Effect Slots**
+
+Additionally, each Send FX bus (FX1 and FX2) also features three serial slots (FXn-Slot1/2/3).
+The Master Bus features three slots for serial effects (MasterFX-Slot1/2/3), allowing you to define a custom effect chain for the final stereo output.
+
+**Available Effect Types**
+
+Any effect slot (Send or Master) can be loaded with one of the following effect types, enabling complex signal chains:
+
+- **None:** No effect is applied (bypasses the slot).
+- **YKChorus:** A digital recreation of the classic Roland Juno-60 Chorus (see DreamDexed Chorus section for parameters).
+- **DreamDelay:** A versatile Stereo Delay effect (see DreamDexed Delay section for parameters).
+- **plateReverb:** The original, resource-efficient Plate Reverb from the MiniDexed.
+- **CloudSeed2:** A powerful, high-quality Algorithmic Reverb for lush, dense textures.
+- **Compressor:** A fully editable Compressor (identical to the per-TG unit).
+- **EQ:** A fully editable 3-band Equalizer (identical to the per-TG unit).
+
 ---
+
+## DreamDexed YChorus
+
+The DreamDexed includes the **YKChorus** effect, modeled after the legendary **Roland Juno-60 Chorus**. This effect is available as a selection in any of the Master or Send FX slots. It adds width, depth, and a lush modulation to the sound by slightly detuning and delaying the signal against itself.
+
+Just like the original hardware, the DreamDexed Chorus is intentionally kept simple: there are only two chorus variants, and both can be enabled at the same time for a richer effect.
+
+### Parameters  
+
+- **ChorusEnable1**  
+  - Values: **On / Off**  
+  - Enables the first chorus mode.  
+
+- **ChorusEnable2**  
+  - Values: **On / Off**  
+  - Enables the second chorus mode.  
+
+- **ChorusLFORate1**  
+  - Range: **0 – 100**  
+  - Controls the modulation speed (LFO rate) of Chorus 1.  
+
+- **ChorusLFORate2**  
+  - Range: **0 – 100**  
+  - Controls the modulation speed (LFO rate) of Chorus 2.
+
+### Practical Uses  
+
+- **Classic Juno Sound:** Enable Chorus 1 or 2 for lush, wide pads.  
+- **Dual Mode Richness:** Activate both modes simultaneously for the iconic Juno-60 dual chorus character.  
+- **Subtle Width:** Use a single mode with a slower LFO rate for gentle stereo widening.  
+- **Dramatic Modulation:** Increase one or both LFO rates for a more animated and extreme effect.  
+
+---
+
+### Example Setup: Warm Pad Chorus  
+
+- **ChorusEnable1:** On  
+- **ChorusEnable2:** Off  
+- **ChorusLFORate1:** 50  
+- **ChorusLFORate2:** (unused)  
+
+**Result:**  
+Adds a smooth, wide chorus to pads or strings, reminiscent of the original Juno-60 character.  
+
+---
+---
+
 ## DreamDexed EQ  
 
 The **DreamDexed** includes a flexible **3-band equalizer** that can be edited individually for each **Tone Generator (TG)**. An EQ (equalizer) allows you to boost or cut specific frequency ranges in order to shape the tonal balance of a sound.  
@@ -279,39 +347,7 @@ there are only two chorus variants, and **both can be enabled at the same time**
 
 ---
 
-### Practical Uses  
 
-- **Classic Juno Sound:** Enable Chorus 1 or 2 for lush, wide pads.  
-- **Dual Mode Richness:** Activate both modes simultaneously for the iconic Juno-60 dual chorus character.  
-- **Subtle Width:** Use a single mode with a slower LFO rate for gentle stereo widening.  
-- **Dramatic Modulation:** Increase one or both LFO rates for a more animated and extreme effect.  
-
----
-
-### Example Setup: Warm Pad Chorus  
-
-- **ChorusEnable1:** On  
-- **ChorusEnable2:** Off  
-- **ChorusLFORate1:** 50  
-- **ChorusLFORate2:** (unused)  
-
-**Result:**  
-Adds a smooth, wide chorus to pads or strings, reminiscent of the original Juno-60 character.  
-
----
-
-### Example Setup: Rich Dual Chorus  
-
-- **ChorusEnable1:** On  
-- **ChorusEnable2:** On  
-- **ChorusLFORate1:** 40  
-- **ChorusLFORate2:** 83  
-
-**Result:**  
-Both chorus circuits run in parallel, producing a wide and animated stereo effect – perfect for lush pads, leads, and evolving textures.  
-
-
----
 
 ## DreamDexed Delay  
 
