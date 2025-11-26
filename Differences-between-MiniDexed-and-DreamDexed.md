@@ -7,26 +7,31 @@ This provides much greater control over the sound, both on the individual **Tone
 **MiniDexed Signal Path**
 ```ruby
 MiniDexed  
-   ├─ TG1 → Pan → Reverb-Send 
+   ├─ TG1 → Compressor → Pan → Master
+                             → Reverb-Send
    ...
-   └─ TG8 → Pan → Reverb-Send 
-                             ↓  
-                            Mixdown of all TGs  
-                             ↓  
-                            Compressor 
-                            (Non-parameterizable-Limiter)
-                             ↓  
-                            Master-Volume
-                             ↓  
-                            Stereo-Out
+   └─ TG8 → Compressor → Pan → Master
+                             → Reverb-Send 
+
+                                                            ↓  
+                                                        Mixdown of all TGs and Reverb return
+                                                            ↓  
+                                                        Master-Volume
+                                                            ↓  
+                                                        Stereo-Out
 ```
 
 **DreamDexed Signal Path**
 ```ruby
 DreamDexed  
-   ├─ TG1 → Pan → FX1-Send → FX2-Send → EQ → Compressor  
+   ├─ TG1 → EQ → Compressor → Pan → Master
+                                  → FX1-Send
+                                  → FX2-Send
    ...
-   └─ TG8 → Pan → FX1-Send → FX2-Send → EQ → Compressor  
+   └─ TG8 → EQ → Compressor → Pan → Master
+                                  → FX1-Send
+                                  → FX2-Send
+
                                                             ↓  
                                                         Mixdown of all TGs and FX Returns
                                                             ↓  
