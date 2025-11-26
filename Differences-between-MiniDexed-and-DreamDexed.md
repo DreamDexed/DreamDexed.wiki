@@ -412,3 +412,17 @@ The signal bounces alternately left and right in sync with the tempo. Echoes gra
 
 **Result:**  
 The signal is repeated alternately left and right, synced to the beat, with gradually darkening echoes for a smooth spatial effect.  
+
+---
+
+## TG-Link
+
+Every TG has a TG-Link parameter.
+default: -
+Possible values: - A B C D
+If you modify a parameter whose TG belongs to a TG-Link,
+the parameter of the TGs belonging to the group will also be modified.
+
+Except Pan, MasterTune and TG-Link parameters.
+
+---
