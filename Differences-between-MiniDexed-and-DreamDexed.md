@@ -482,3 +482,26 @@ When you change an editable parameter (e.g., EQ High, Release Time, LFO Depth) o
 - Pan (Stereo Position)
 - Detune (TG Pitch Adjustment)
 - TG-Link (The grouping parameter itself)
+
+---
+
+## Status Menu (System Monitoring)
+
+The DreamDexed firmware includes a **Status Menu** for real-time monitoring of critical system parameters, which is particularly useful for verifying performance on various hardware platforms (Raspberry Pi).
+
+<html>
+<body>
+
+Menu Item | Function | Description
+-- | -- | --
+**CPU Temp** | `ShowCPUTemp` | Displays the current CPU temperature in Celsius (°C) and the configured maximum allowed temperature (e.g., `55/85 C`).
+**CPU Speed** | `ShowCPUSpeed` | Displays the current operating CPU frequency in MHz and the configured maximum frequency (e.g., `600/1500 MHz`).
+
+
+</body>
+
+</html>
+
+
+
+
