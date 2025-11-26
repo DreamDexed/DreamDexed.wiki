@@ -69,7 +69,11 @@ The DreamDexed includes the **YKChorus** effect, modeled after the legendary **R
 
 Just like the original hardware, the DreamDexed Chorus is intentionally kept simple: there are only two chorus variants, and both can be enabled at the same time for a richer effect.
 
-### Parameters  
+**Parameters**
+  
+- **YKChorusMix**
+  - Range: **100:0 Off – 0:100 Wet**
+  - Controls the balance between dry (unprocessed) and wet (delayed) signal.
 
 - **ChorusEnable1**  
   - Values: **On / Off**  
@@ -87,17 +91,16 @@ Just like the original hardware, the DreamDexed Chorus is intentionally kept sim
   - Range: **0 – 100**  
   - Controls the modulation speed (LFO rate) of Chorus 2.
 
-### Practical Uses  
+**Practical Uses**  
 
 - **Classic Juno Sound:** Enable Chorus 1 or 2 for lush, wide pads.  
 - **Dual Mode Richness:** Activate both modes simultaneously for the iconic Juno-60 dual chorus character.  
 - **Subtle Width:** Use a single mode with a slower LFO rate for gentle stereo widening.  
 - **Dramatic Modulation:** Increase one or both LFO rates for a more animated and extreme effect.  
 
----
+**Example Setup: Warm Pad Chorus**  
 
-### Example Setup: Warm Pad Chorus  
-
+- **Mix Dry:Wet:** 100:40
 - **ChorusEnable1:** On  
 - **ChorusEnable2:** Off  
 - **ChorusLFORate1:** 50  
@@ -107,6 +110,82 @@ Just like the original hardware, the DreamDexed Chorus is intentionally kept sim
 Adds a smooth, wide chorus to pads or strings, reminiscent of the original Juno-60 character.  
 
 ---
+
+## DreamDexed Delay  
+
+The **DreamDexed** features a built-in **stereo delay effect** that can be used to add depth, space, and rhythmic echoes to the sound. The delay is applied after the mixdown stage, affecting the overall stereo output.  
+
+**Parameters ** 
+
+- **DelayMix**  
+  - Range: **100:0 Off – 0:100 Wet**  
+  - Controls the balance between dry (unprocessed) and wet (delayed) signal.  
+
+- **DelayMode**  
+  - Values: **Dual, Crossover, PingPong**  
+  - Defines the operating mode of the delay.  
+
+- **DelayTimeL**  
+  - Range: **0 – 1000 ms** or **1/1 – 1/32T (tempo-synced)**  
+  - Sets the delay time for the **left channel**.  
+
+- **DelayTimeR**  
+  - Range: **0 – 1000 ms** or **1/1 – 1/32T (tempo-synced)**  
+  - Sets the delay time for the **right channel**.  
+
+- **DelayTempo**  
+  - Range: **30 – 240 BPM**  
+  - Synchronizes the delay time to tempo (if enabled).  
+
+- **DelayFeedback**  
+  - Range: **0 – 100**  
+  - Determines how much of the delayed signal is fed back into the input.  
+  - Higher values create repeating echoes; extreme settings can create self-oscillation.  
+
+- **DelayHighCut**  
+  - Range: **20 Hz – 20.0 kHz**  
+  - Simulates an analog-style delay by reducing high frequencies in the echoes.  
+  - Lower values = darker repeats.  
+
+**Practical Uses**  
+
+- **Stereo Echoes:** Different left/right times create a wide stereo image.  
+- **Ping-Pong Delay:** Echoes bounce between left and right channels for rhythmic movement.  
+- **Tempo-Synced Rhythms:** Keep echoes locked to the project tempo for tight grooves.  
+- **Analog/Tape Feel:** Combine high feedback with a lower high-cut for warm, dark echoes.  
+
+**Example Setup: Stereo Ping-Pong Delay**  
+
+- **DelayMix:** 40  
+- **DelayMode:** PingPong  
+- **DelayTimeL:** 1/4  
+- **DelayTimeR:** 1/8T  
+- **DelayTempo:** 120 BPM  
+- **DelayFeedback:** 45  
+- **DelayHighCut:** 6.0 kHz  
+
+**Result:**  
+The signal bounces alternately left and right in sync with the tempo. Echoes gradually darken, creating a warm spatial effect that enhances leads and arpeggios without cluttering the mix.  
+
+**Practical Uses**  
+
+- **Stereo Echoes:** Create wide stereo effects by setting different left and right delay times.  
+- **Tempo-Synced Rhythms:** Lock the delay to tempo for tight rhythmic repeats.  
+- **Analog Feel:** Use high feedback with a lower high-cut for warm, tape-style echo effects.  
+
+**Example Setup: Stereo Ping-Pong Delay**  
+
+- **DelayMix:** 40  
+- **DelayMode:** 1 (stereo / ping-pong)  
+- **DelayTimeL:** 350 ms  
+- **DelayTimeR:** 500 ms  
+- **DelayTempo:** 120 BPM  
+- **DelayFeedback:** 45  
+- **DelayHighCut:** 60  
+
+**Result:**  
+The signal is repeated alternately left and right, synced to the beat, with gradually darkening echoes for a smooth spatial effect.  
+
 ---
 
 ## DreamDexed EQ  
@@ -151,18 +230,14 @@ EQ Mid-High Freq (500 Hz - 18 kHz)
   - Sets the center frequency for the **Mid/High** band.  
   - Example: Set to 3 kHz for presence, or 10 kHz for brightness.  
 
----
-
-### Practical Uses  
+**Practical Uses**  
 
 - **Bass Enhancement:** Increase *EQ Low* around 60–120 Hz for a fuller bass sound.  
 - **Cutting Mud:** Reduce *EQ Mid* around 200–400 Hz to clean up muddy mixes.  
 - **Adding Presence:** Boost *EQ Mid* around 2–4 kHz to make leads cut through the mix.  
 - **Smooth Highs:** Adjust *EQ High* around 8–12 kHz for clarity or air.  
 
----
-
-### Example Setup: Bright Synth Lead  
+**Example Setup: Bright Synth Lead ** 
 
 - **EQ Low:** –3 dB  
 - **EQ Mid:** +4 dB  
@@ -171,12 +246,10 @@ EQ Mid-High Freq (500 Hz - 18 kHz)
 - **Low-Mid Freq:** 1 kHz  
 - **Mid-High Freq:** 5 kHz  
 
-Result: The lead sound becomes more present and bright, with reduced low-end rumble, enhanced mids for body, and sparkling highs.  
-
-
-
+**Result:** The lead sound becomes more present and bright, with reduced low-end rumble, enhanced mids for body, and sparkling highs.  
 
 ---
+
 ## DreamDexed Compressor  
 
 The **DreamDexed** includes a built-in **compressor** that can be configured individually for each **Tone Generator (TG)**. A compressor evens out the dynamic range of a signal: louder sounds are reduced in level while quieter sounds can be brought up, resulting in a more balanced and controlled output.  
@@ -228,18 +301,14 @@ Compressor Makeup Gain (-20 dB - +20 dB)
   - Used to compensate for the level reduction caused by the compressor.  
   - *Fun fact: This is the only “makeup” where you don’t have to wait for your partner to get ready.* 😉  
 
----
-
-### Practical Uses  
+**Practical Uses**  
 
 - **Taming Dynamics:** Prevent sudden peaks when layering multiple TGs.  
 - **Punchy Bass:** Add compression with fast attack and medium release for tighter bass sounds.  
 - **Softer Pads:** Use slower attack and longer release to smooth out sustained sounds.  
 - **Parallel Style:** Apply heavy compression on one TG and blend with an uncompressed TG for creative textures.  
 
----
-
-### Example Setup: Tight Bass Sound  
+**Example Setup: Tight Bass Sound**  
 
 - **Enable:** On  
 - **Pre Gain:** +6 dB  
@@ -249,9 +318,7 @@ Compressor Makeup Gain (-20 dB - +20 dB)
 - **Release:** 150 ms  
 - **Makeup Gain:** +3 dB  
 
-Result: The bass sound becomes punchier and more consistent, with reduced peaks and a strong low-end presence. 
-
---- 
+**Result:** The bass sound becomes punchier and more consistent, with reduced peaks and a strong low-end presence. 
 
 ## Note Limit + Note Shift
 
@@ -314,140 +381,23 @@ You want to play a **bass sound** with your left hand and a **lead sound** with 
 C-2 ...................................................... G8
                     Split Point (C3)
 ```
----
-
-### DreamDexed Chorus  
-
-The **DreamDexed** includes a **Chorus effect** modeled after the legendary **Roland Juno-60 Chorus**.  
-It adds width, depth, and a lush modulation to the sound by slightly detuning and delaying the signal against itself.  
-
-Just like the original hardware, the DreamDexed Chorus is intentionally kept simple:  
-there are only two chorus variants, and **both can be enabled at the same time** for a richer effect.  
-
 
 ---
 
-### Parameters  
+## TG-Link (Tone Generator Parameter Linking)
 
-- **ChorusEnable1**  
-  - Values: **On / Off**  
-  - Enables the first chorus mode.  
+The **TG-Link** feature allows you to group multiple Tone Generators (TGs) so that editing a parameter on one TG in the group automatically applies the same change to all other TGs in that group. This is **highly useful** for managing layered sounds or parallel setups.
 
-- **ChorusEnable2**  
-  - Values: **On / Off**  
-  - Enables the second chorus mode.  
+Every TG has a TG-Link parameter in the TG menu.
 
-- **ChorusLFORate1**  
-  - Range: **0 – 100**  
-  - Controls the modulation speed (LFO rate) of Chorus 1.  
+**Parameter:** TG-Link
 
-- **ChorusLFORate2**  
-  - Range: **0 – 100**  
-  - Controls the modulation speed (LFO rate) of Chorus 2.  
+- **Default Value:** - (No Link)
+- **Possible Values:** A, B, C, D (Assign the TG to one of four link groups)
 
----
+When you change an editable parameter (e.g., EQ High, Release Time, LFO Depth) on a TG assigned to group A, all other TGs also assigned to group A will receive the identical parameter value.
 
-
-
-## DreamDexed Delay  
-
-The **DreamDexed** features a built-in **stereo delay effect** that can be used to add depth, space, and rhythmic echoes to the sound. The delay is applied after the mixdown stage, affecting the overall stereo output.  
-
----
-
-### Parameters  
-
-- **DelayMix**  
-  - Range: **100:0 Off – 0:100 Wet**  
-  - Controls the balance between dry (unprocessed) and wet (delayed) signal.  
-
-- **DelayMode**  
-  - Values: **Dual, Crossover, PingPong**  
-  - Defines the operating mode of the delay.  
-
-- **DelayTimeL**  
-  - Range: **0 – 1000 ms** or **1/1 – 1/32T (tempo-synced)**  
-  - Sets the delay time for the **left channel**.  
-
-- **DelayTimeR**  
-  - Range: **0 – 1000 ms** or **1/1 – 1/32T (tempo-synced)**  
-  - Sets the delay time for the **right channel**.  
-
-- **DelayTempo**  
-  - Range: **30 – 240 BPM**  
-  - Synchronizes the delay time to tempo (if enabled).  
-
-- **DelayFeedback**  
-  - Range: **0 – 100**  
-  - Determines how much of the delayed signal is fed back into the input.  
-  - Higher values create repeating echoes; extreme settings can create self-oscillation.  
-
-- **DelayHighCut**  
-  - Range: **20 Hz – 20.0 kHz**  
-  - Simulates an analog-style delay by reducing high frequencies in the echoes.  
-  - Lower values = darker repeats.  
-
----
-
-### Practical Uses  
-
-- **Stereo Echoes:** Different left/right times create a wide stereo image.  
-- **Ping-Pong Delay:** Echoes bounce between left and right channels for rhythmic movement.  
-- **Tempo-Synced Rhythms:** Keep echoes locked to the project tempo for tight grooves.  
-- **Analog/Tape Feel:** Combine high feedback with a lower high-cut for warm, dark echoes.  
-
----
-
-### Example Setup: Stereo Ping-Pong Delay  
-
-- **DelayMix:** 40  
-- **DelayMode:** PingPong  
-- **DelayTimeL:** 1/4  
-- **DelayTimeR:** 1/8T  
-- **DelayTempo:** 120 BPM  
-- **DelayFeedback:** 45  
-- **DelayHighCut:** 6.0 kHz  
-
-**Result:**  
-The signal bounces alternately left and right in sync with the tempo. Echoes gradually darken, creating a warm spatial effect that enhances leads and arpeggios without cluttering the mix.  
- 
-
----
-
-### Practical Uses  
-
-- **Stereo Echoes:** Create wide stereo effects by setting different left and right delay times.  
-- **Tempo-Synced Rhythms:** Lock the delay to tempo for tight rhythmic repeats.  
-- **Analog Feel:** Use high feedback with a lower high-cut for warm, tape-style echo effects.  
-
----
-
-### Example Setup: Stereo Ping-Pong Delay  
-
-- **DelayMix:** 40  
-- **DelayMode:** 1 (stereo / ping-pong)  
-- **DelayTimeL:** 350 ms  
-- **DelayTimeR:** 500 ms  
-- **DelayTempo:** 120 BPM  
-- **DelayFeedback:** 45  
-- **DelayHighCut:** 60  
-
-**Result:**  
-The signal is repeated alternately left and right, synced to the beat, with gradually darkening echoes for a smooth spatial effect.  
-
----
-
-## TG-Link
-
-Every TG has a TG-Link parameter.
-
-default: -
-
-Possible values: - A B C D
-
-If you modify a parameter whose TG belongs to a TG-Link,
-the parameter of the TGs belonging to the group will also be modified.
-
-Except Pan, MasterTune and TG-Link parameters.
-
----
+**Exceptions:** The linking function does not apply to the following parameters, which must be edited individually, even if TGs are linked:
+- Pan (Stereo Position)
+- Detune (TG Pitch Adjustment)
+- TG-Link (The grouping parameter itself)
