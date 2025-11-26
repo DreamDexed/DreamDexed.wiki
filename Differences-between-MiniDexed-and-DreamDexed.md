@@ -29,24 +29,22 @@ MiniDexed
 **DreamDexed Signal Path**
 ```ruby
 DreamDexed  
-   ├─ TG1 → Pan → Reverb-Send → EQ → Compressor  
-   ├─ TG2 → Pan → Reverb-Send → EQ → Compressor  
-   ├─ TG3 → Pan → Reverb-Send → EQ → Compressor  
-   ├─ TG4 → Pan → Reverb-Send → EQ → Compressor  
-   ├─ TG5 → Pan → Reverb-Send → EQ → Compressor  
-   ├─ TG6 → Pan → Reverb-Send → EQ → Compressor  
-   ├─ TG7 → Pan → Reverb-Send → EQ → Compressor  
-   └─ TG8 → Pan → Reverb-Send → EQ → Compressor  
-                                               ↓  
-                                              Mixdown of all TGs  
-                                               ↓  
-                                              Master-EQ  
-                                               ↓  
-                                              Master-Compressor (Limiter)
-                                               ↓  
-                                              Master-Volume                                              
-                                               ↓
-                                              Stereo-Out
+   ├─ TG1 → Pan → FX1-Send → FX2-Send → EQ → Compressor  
+   ├─ TG2 → Pan → FX1-Send → FX2-Send → EQ → Compressor  
+   ├─ TG3 → Pan → FX1-Send → FX2-Send → EQ → Compressor  
+   ├─ TG4 → Pan → FX1-Send → FX2-Send → EQ → Compressor  
+   ├─ TG5 → Pan → FX1-Send → FX2-Send → EQ → Compressor  
+   ├─ TG6 → Pan → FX1-Send → FX2-Send → EQ → Compressor  
+   ├─ TG7 → Pan → FX1-Send → FX2-Send → EQ → Compressor  
+   └─ TG8 → Pan → FX1-Send → FX2-Send → EQ → Compressor  
+                                                  ↓  
+                                                  Mixdown of all TGs  
+                                                  ↓  
+                                                  MasterFX - Slot1 - Slot2 - Slot3
+                                                  ↓  
+                                                  Master-Volume                                              
+                                                  ↓
+                                                  Stereo-Out
 ```
 
 ---
@@ -257,8 +255,6 @@ C-2 ...................................................... G8
 ```
 ---
 
-## 🚧 Under Construction
-
 ### DreamDexed Chorus  
 
 The **DreamDexed** includes a **Chorus effect** modeled after the legendary **Roland Juno-60 Chorus**.  
@@ -267,7 +263,6 @@ It adds width, depth, and a lush modulation to the sound by slightly detuning an
 Just like the original hardware, the DreamDexed Chorus is intentionally kept simple:  
 there are only two chorus variants, and **both can be enabled at the same time** for a richer effect.  
 
-This effect is still **under construction** 🚧, so details may change in future updates.  
 
 ---
 
@@ -328,8 +323,6 @@ Both chorus circuits run in parallel, producing a wide and animated stereo effec
 ## DreamDexed Delay  
 
 The **DreamDexed** features a built-in **stereo delay effect** that can be used to add depth, space, and rhythmic echoes to the sound. The delay is applied after the mixdown stage, affecting the overall stereo output.  
-
-This effect is still **under construction** 🚧, so its behavior and parameters may change in future updates.  
 
 ---
 
