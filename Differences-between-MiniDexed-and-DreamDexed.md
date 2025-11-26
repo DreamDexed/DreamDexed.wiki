@@ -1,6 +1,6 @@
 ## Audio Signal Path  
 
-The **DreamDexed** extends the classic **MiniDexed** audio architecture by adding a **per-TG 3-band EQ** and a **per-TG compressor**, as well as a **master EQ** and a **fully editable master compressor** before the stereo output.  
+The **DreamDexed** significantly extends the classic **MiniDexed** audio architecture. It introduces a **per-TG 3-band EQ** and a **per-TG compressor** for detailed sound sculpting on each channel. Crucially, the simple, fixed master effects are replaced by **three assignable Master FX Slots** and **two independent Send FX Busses (FX1 and FX2)**, each with its own three-slot effect chain.
 
 This provides much greater control over the sound, both on the individual **Tone Generator (TG)** level and at the master bus.  
 
@@ -72,7 +72,7 @@ Just like the original hardware, the DreamDexed Chorus is intentionally kept sim
 **Parameters**
   
 - **YKChorusMix**
-  - Range: **100:0 Off – 0:100 Wet**
+  - Range: **100:0 Dry – 0:100 Wet**
   - Controls the balance between dry (unprocessed) and wet (delayed) signal.
 
 - **ChorusEnable1**  
@@ -156,7 +156,7 @@ The **DreamDexed** features a built-in **stereo delay effect** that can be used 
 
 **Example Setup: Stereo Ping-Pong Delay**  
 
-- **DelayMix:** 40  
+- **DelayMix:** 100:100 
 - **DelayMode:** PingPong  
 - **DelayTimeL:** 1/4  
 - **DelayTimeR:** 1/8T  
@@ -172,19 +172,6 @@ The signal bounces alternately left and right in sync with the tempo. Echoes gra
 - **Stereo Echoes:** Create wide stereo effects by setting different left and right delay times.  
 - **Tempo-Synced Rhythms:** Lock the delay to tempo for tight rhythmic repeats.  
 - **Analog Feel:** Use high feedback with a lower high-cut for warm, tape-style echo effects.  
-
-**Example Setup: Stereo Ping-Pong Delay**  
-
-- **DelayMix:** 40  
-- **DelayMode:** 1 (stereo / ping-pong)  
-- **DelayTimeL:** 350 ms  
-- **DelayTimeR:** 500 ms  
-- **DelayTempo:** 120 BPM  
-- **DelayFeedback:** 45  
-- **DelayHighCut:** 60  
-
-**Result:**  
-The signal is repeated alternately left and right, synced to the beat, with gradually darkening echoes for a smooth spatial effect.  
 
 ---
 ## DreamDexed CloudSeed2 Reverb
@@ -394,8 +381,7 @@ Compressor Makeup Gain (-20 dB - +20 dB)
   - Range: **–20 dB … +20 dB**  
   - Boosts or attenuates the output after compression.  
   - Used to compensate for the level reduction caused by the compressor.  
-  - *Fun fact: This is the only “makeup” where you don’t have to wait for your partner to get ready.* 😉  
-
+ 
 **Practical Uses**  
 
 - **Taming Dynamics:** Prevent sudden peaks when layering multiple TGs.  
