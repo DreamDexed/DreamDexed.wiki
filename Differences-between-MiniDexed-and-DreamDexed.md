@@ -8,12 +8,7 @@ This provides much greater control over the sound, both on the individual **Tone
 ```ruby
 MiniDexed  
    ├─ TG1 → Pan → Reverb-Send 
-   ├─ TG2 → Pan → Reverb-Send
-   ├─ TG3 → Pan → Reverb-Send
-   ├─ TG4 → Pan → Reverb-Send
-   ├─ TG5 → Pan → Reverb-Send 
-   ├─ TG6 → Pan → Reverb-Send  
-   ├─ TG7 → Pan → Reverb-Send  
+   ...
    └─ TG8 → Pan → Reverb-Send 
                              ↓  
                             Mixdown of all TGs  
@@ -30,21 +25,19 @@ MiniDexed
 ```ruby
 DreamDexed  
    ├─ TG1 → Pan → FX1-Send → FX2-Send → EQ → Compressor  
-   ├─ TG2 → Pan → FX1-Send → FX2-Send → EQ → Compressor  
-   ├─ TG3 → Pan → FX1-Send → FX2-Send → EQ → Compressor  
-   ├─ TG4 → Pan → FX1-Send → FX2-Send → EQ → Compressor  
-   ├─ TG5 → Pan → FX1-Send → FX2-Send → EQ → Compressor  
-   ├─ TG6 → Pan → FX1-Send → FX2-Send → EQ → Compressor  
-   ├─ TG7 → Pan → FX1-Send → FX2-Send → EQ → Compressor  
+   ...
    └─ TG8 → Pan → FX1-Send → FX2-Send → EQ → Compressor  
-                                                  ↓  
-                                                  Mixdown of all TGs  
-                                                  ↓  
-                                                  MasterFX - Slot1 - Slot2 - Slot3
-                                                  ↓  
-                                                  Master-Volume                                              
-                                                  ↓
-                                                  Stereo-Out
+                                                            ↓  
+                                                        Mixdown of all TGs and FX Returns
+                                                            ↓  
+                                                        MasterFX-Slot1 → MasterFX-Slot2 → MasterFX-Slot3
+                                                            ↓  
+                                                        Master-Volume                                              
+                                                            ↓
+                                                        Stereo-Out
+FX Bus Chains:
+    FX1 Send Mix → FX1-Slot1 → FX1-Slot2 → FX1-Slot3 → FX1-Return (fed back into Mixdown)
+    FX2 Send Mix → FX2-Slot1 → FX2-Slot2 → FX2-Slot3 → FX2-Return (fed back into Mixdown)
 ```
 
 ---
