@@ -38,6 +38,7 @@ DreamDexed
                                            Master-Volume                                              
                                               ↓
                                            Stereo-Out
+
 FX Bus Chains:
     FX1 Send Mix → FX1-Slot1 → FX1-Slot2 → FX1-Slot3 → FX1-Return (fed back into Mixdown)
     FX2 Send Mix → FX2-Slot1 → FX2-Slot2 → FX2-Slot3 → FX2-Return (fed back into Mixdown)
