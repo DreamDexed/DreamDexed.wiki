@@ -12,34 +12,32 @@ MiniDexed
    ...
    └─ TG8 → Compressor → Pan → Master
                              → Reverb-Send 
-
-                                                            ↓  
-                                                        Mixdown of all TGs and Reverb return
-                                                            ↓  
-                                                        Master-Volume
-                                                            ↓  
-                                                        Stereo-Out
+                                               ↓  
+                                            Mixdown of all TGs and Reverb return
+                                               ↓  
+                                            Master-Volume
+                                               ↓  
+                                            Stereo-Out
 ```
 
 **DreamDexed Signal Path**
 ```ruby
 DreamDexed  
    ├─ TG1 → EQ → Compressor → Pan → Master
-                                  → FX1-Send
-                                  → FX2-Send
+                               ├─ → FX1-Send
+                               └─ → FX2-Send
    ...
    └─ TG8 → EQ → Compressor → Pan → Master
-                                  → FX1-Send
-                                  → FX2-Send
-
-                                                            ↓  
-                                                        Mixdown of all TGs and FX Returns
-                                                            ↓  
-                                                        MasterFX-Slot1 → MasterFX-Slot2 → MasterFX-Slot3
-                                                            ↓  
-                                                        Master-Volume                                              
-                                                            ↓
-                                                        Stereo-Out
+                               ├─ → FX1-Send
+                               └─ → FX2-Send
+                                                 ↓  
+                                              Mixdown of all TGs and FX Returns
+                                                 ↓  
+                                              MasterFX-Slot1 → MasterFX-Slot2 → MasterFX-Slot3
+                                                 ↓  
+                                              Master-Volume                                              
+                                                 ↓
+                                              Stereo-Out
 FX Bus Chains:
     FX1 Send Mix → FX1-Slot1 → FX1-Slot2 → FX1-Slot3 → FX1-Return (fed back into Mixdown)
     FX2 Send Mix → FX2-Slot1 → FX2-Slot2 → FX2-Slot3 → FX2-Return (fed back into Mixdown)
