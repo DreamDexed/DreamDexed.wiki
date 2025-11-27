@@ -5,7 +5,7 @@ The **DreamDexed** significantly extends the classic **MiniDexed** audio archite
 This provides much greater control over the sound, both on the individual **Tone Generator (TG)** level and at the master bus.  
 
 **MiniDexed Signal Path**
-```ruby
+```
 MiniDexed  
    ├─ TG1 → Compressor → Pan → Master       ┐   
                              → Reverb-Send  ┤ 
@@ -21,7 +21,7 @@ MiniDexed
 ```
 
 **DreamDexed Signal Path**
-```ruby
+```
 DreamDexed  
    ├─ TG1 → EQ → Compressor → Pan → Master    ┐
                                ├─ → FX1-Send  ┤
@@ -44,7 +44,7 @@ FX Bus Chains:
     FX1 Send → FX1-Slot1 → FX1-Slot2 → FX1-Slot3 → FX1-Return (fed back into Mixdown)
     FX2 Send → FX2-Slot1 → FX2-Slot2 → FX2-Slot3 → FX2-Return (fed back into Mixdown)
     Dry Level
-The Dry Level in the Mixer section controls the volume of the summed, unprocessed TG signal running parallel to the Send Effects.
+The Dry Level controls the volume of the summed, unprocessed TG signal running parallel to the Send Effects.
 ```
 
 ## Flexible Effect Routing (SendFX and MasterFX)
