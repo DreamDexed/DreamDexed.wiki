@@ -243,6 +243,87 @@ Key features include an adjustable **Feedback** loop (allowing for Flanger/Phase
 
 ---
 
+## DreamDexed ZynAPhaser
+
+The **ZynAPhaser** is an "Analog" style Phaser effect derived from the ZynAddSubFX engine. Unlike simple digital phasers, this effect is designed to model the imperfections and character of vintage hardware. It includes specific controls to simulate component variances (**Mismatch**) and internal saturation (**Distortion**), making it perfect for organic, sweeping textures.
+
+**Parameters**
+
+- **Preset**
+  - Selects from various predefined phaser configurations.
+
+- **Mix**
+  - Range: **0 – 127** (Dry – Wet)
+  - Controls the balance between the unprocessed and the phased signal.
+
+- **Panning**
+  - Range: **0 – 127** (L – R)
+  - Sets the stereo position of the effect output.
+
+- **LFOFreq**
+  - Range: **0 – 127**
+  - Controls the speed of the phasing sweep.
+
+- **LFORandomness**
+  - Range: **0 – 127**
+  - Adds irregularities to the LFO speed for a less static, more organic sweep.
+
+- **LFOType**
+  - Selects the waveform shape of the modulation (e.g., Triangle, Sine).
+
+- **LFOLRDelay**
+  - Range: **0 – 127**
+  - Offsets the LFO phase between Left and Right channels.
+  - *Result:* Creates a wide stereo sweep where the left and right channels are modulated at different times.
+
+- **Depth**
+  - Range: **0 – 127**
+  - Controls how wide the frequency sweep moves up and down the spectrum.
+
+- **Feedback**
+  - Range: **0 – 127**
+  - Controls the resonance of the phaser. High feedback creates sharp, singing peaks (whistling effect).
+
+- **Stages**
+  - Value: **Integer (e.g., 2, 4, 6, 8, ...)**
+  - Determines the number of phase-shifting stages (poles).
+  - *4 Stages:* Classic, smooth phasing (similar to vintage pedals like the Phase 90).
+  - *12+ Stages:* Complex, vocal-like filtering.
+
+- **LRCross**
+  - Range: **0 – 127**
+  - Controls stereo crosstalk to blend or widen the image.
+
+- **Subtractive**
+  - Values: **0 / 1** (Off / On)
+  - Inverts the phase relationship. Instead of peaks, it creates notches in the frequency spectrum, resulting in a hollower sound.
+
+- **Width**
+  - Range: **0 – 127**
+  - Determines the frequency spread between the individual phase stages.
+  - *Low:* Stages are clumped together. *High:* Stages are spread wide across the spectrum.
+
+- **Distortion**
+  - Range: **0 – 127**
+  - Adds saturation *within* the phaser loop. This mimics the grit of analog circuits when driven hard.
+
+- **Mismatch**
+  - Range: **0 – 127**
+  - Simulates component tolerances in analog hardware by unevenly spacing the phase stages.
+  - *Result:* Adds a "human" or "vintage" imperfection to the sound.
+
+- **Hyper**
+  - Values: **0 / 1** (Off / On)
+  - Activates "Hyper" mode, which usually increases the intensity and density of the phasing effect.
+
+**Practical Uses**
+
+- **Classic Sweep:** Use **4 Stages**, moderate **Feedback**, and slow **LFOFreq** for the iconic 70s string machine sound.
+- **Gritty Texture:** Increase **Distortion** and **Mismatch** to make clean digital sounds feel old and dusty.
+- **Stereo Motion:** High **LFOLRDelay** creates a disorienting, swirling stereo effect.
+
+---
+
 ## DreamDexed Delay  
 
 The **DreamDexed** features a built-in **stereo delay effect** that can be used to add depth, space, and rhythmic echoes to the sound. The delay is applied after the mixdown stage, affecting the overall stereo output.  
