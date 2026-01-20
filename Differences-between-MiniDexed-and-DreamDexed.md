@@ -105,7 +105,7 @@ The **ZynDistortion** is a versatile waveshaping and distortion effect based on 
   - Values: **0 / 1 (Off / On)**
   - Enables the integrated Lowcut and Highcut filters to shape the frequency response before/after distortion.
   - Lowcut / Highcut
-  - Range: **0 – 127**
+  - Range: **20Hz - 20kHz**
   - Removes bass (Lowcut) or treble (Highcut) frequencies.
 Tip: A Highcut is often necessary to remove harsh, digital high frequencies when using strong distortion.
 
@@ -176,6 +176,70 @@ Just like the original hardware, the DreamDexed Chorus is intentionally kept sim
 
 **Result:**  
 Adds a smooth, wide chorus to pads or strings, reminiscent of the original Juno-60 character.  
+
+---
+
+## DreamDexed ZynChorus
+
+The **ZynChorus** is a highly advanced modulation effect based on the ZynAddSubFX engine. Unlike the simpler *YKChorus*, the ZynChorus offers deep control over the modulation behavior. It is capable of producing everything from subtle thickening to heavy flanging and wide stereo widening effects.
+
+Key features include an adjustable **Feedback** loop (allowing for Flanger/Phaser-like tones) and **LFO Randomness** for simulating the instability of vintage analog gear.
+
+**Parameters**
+
+- **Preset**
+  - Selects from various predefined chorus configurations as a starting point.
+
+- **Mix**
+  - Range: **0 – 127** (Dry – Wet)
+  - Controls the balance between the unprocessed and the modulated signal.
+
+- **Panning**
+  - Range: **0 – 127** (L – R)
+  - Sets the stereo position of the effect output.
+
+- **LFOFreq**
+  - Range: **0 – 127**
+  - Controls the speed of the modulation (Low Frequency Oscillator).
+
+- **LFORandomness**
+  - Range: **0 – 127**
+  - Adds unpredictability to the LFO speed.
+  - *Use case:* Increase this value to simulate "wobbly" tape effects or aging analog circuits.
+
+- **LFOType**
+  - Selects the waveform shape of the LFO (e.g., Triangle, Sine) determining how the pitch modulates up and down.
+
+- **LFOLRDelay (L/R Phase Shift)**
+  - Range: **0 – 127**
+  - Offsets the LFO modulation between the Left and Right channels.
+  - *Result:* High values create a wide, swirling stereo image because the pitch rises in one ear while falling in the other.
+
+- **Depth**
+  - Range: **0 – 127**
+  - Controls the intensity of the pitch modulation.
+
+- **Delay**
+  - Range: **0 – 127**
+  - Sets the base delay time between the dry signal and the modulated copy.
+  - *Short delay:* Flanger capability.
+  - *Long delay:* Thick, doubling chorus.
+
+- **Feedback**
+  - Range: **0 – 127**
+  - Feeds the modulated signal back into the input.
+  - *Crucial:* Set to 0 for a standard Chorus. Increase values to create metallic, swooshing **Flanger** effects.
+
+- **LRCross**
+  - Range: **0 – 127**
+  - Controls stereo crosstalk. Higher values blend the left and right signals, which can enhance or focus the stereo image depending on the phase.
+
+- **Mode**
+  - Switches between different internal chorus algorithms (e.g., number of delay lines).
+
+- **Subtractive**
+  - Values: **Off / On**
+  - Inverts the phase of the wet signal. When mixed with the dry signal, this cancels out frequencies, creating a hollower, phasey sound character.
 
 ---
 
