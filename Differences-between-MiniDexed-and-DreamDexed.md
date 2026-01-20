@@ -70,10 +70,71 @@ Any effect slot (Send or Master) can be loaded with one of the following effect 
 
 ---
 
+## DreamDexed ZynDistortion
+The **ZynDistortion** is a versatile waveshaping and distortion effect based on the distortion module of the ZynAddSubFX synthesizer. It is excellent for adding grit, analog warmth, or aggressive destruction to the sound. The effect offers detailed control over the distortion character as well as integrated filtering to tame the harmonic content.
+
+**Parameters**
+
+- **Preset**
+  - Selects predefined distortion characteristics (e.g., Overdrive 1, Guitar Amp, etc.) as a starting point.
+
+- **Mix**
+  - Range: 0 – 127 (Dry – Wet)
+  - Controls the balance between the clean and the distorted signal.
+
+- **Panning**
+  - Range: **0 – 127 (L – R)**
+  - Sets the position of the distorted signal in the stereo field (63/64 = Center).
+
+- **Drive**
+  - Range: **0 – 127**
+  - Input gain. Higher values result in stronger saturation and more aggressive distortion.
+
+- **Level**
+  - Range: **0 – 127**
+  - Controls the output volume of the effect. Crucial for balancing levels, as distortion often drastically increases volume.
+
+- **Type**
+  - Selects the underlying distortion algorithm (e.g., Soft Knee, Hard Knee, Sine Shaper, etc.).
+
+-  **Negate**
+  - Values: **0 / 1 (Off / On)**
+  - Inverts parts of the waveform or phase, often resulting in a hollow or more digital sound character.
+
+- **Filtering**
+  - Values: **0 / 1 (Off / On)**
+  - Enables the integrated Lowcut and Highcut filters to shape the frequency response before/after distortion.
+  - Lowcut / Highcut
+  - Range: **0 – 127**
+  - Removes bass (Lowcut) or treble (Highcut) frequencies.
+Tip: A Highcut is often necessary to remove harsh, digital high frequencies when using strong distortion.
+
+- **Stereo**
+  - Values: **0 / 1 (Mono / Stereo)**
+  - Toggles between mono and stereo processing.
+  - LRCross (Left/Right Cross)
+  - Range: **0 – 127**
+Controls the crosstalk between left and right channels. Can be used to widen the stereo image or, at extreme values, invert/narrow it.
+
+- **Shape**
+  - Range: **0 – 127**
+Adjusts the curve of the waveshaper. Changes the character from subtle saturation to drastic waveform bending.
+- **Offset**
+  - Range: **0 – 127**
+Adds asymmetry to the distortion (simulating DC offset). This generates even harmonics and often produces a "warmer" or "tube-like" tone.
+
+**Practical Uses**
+
+- **Warm Saturation:** Use low Drive and Shape settings to add analog warmth to pads or E-Pianos.
+- **Aggressive Leads:** High Drive and specific Type selection for cutting solo sounds.
+- **Lo-Fi Textures:** Use Highcut and Filtering to reduce bandwidth and simulate vintage gear.
+- **Stereo Width:** Adjust LRCross while in Stereo mode to create wide, distorted walls of sound.
+
+---
+
 ## DreamDexed YChorus
 
 The DreamDexed includes the **YKChorus** effect, modeled after the legendary **Roland Juno-60 Chorus**. This effect is available as a selection in any of the Master or Send FX slots. It adds width, depth, and a lush modulation to the sound by slightly detuning and delaying the signal against itself.
-
 Just like the original hardware, the DreamDexed Chorus is intentionally kept simple: there are only two chorus variants, and both can be enabled at the same time for a richer effect.
 
 **Parameters**
