@@ -503,7 +503,8 @@ Menu Item | Function | Description
 -- | -- | --
 **CPU Temp** | `ShowCPUTemp` | Displays the current CPU temperature in Celsius (°C) and the configured maximum allowed temperature (e.g., `55/85 C`).
 **CPU Speed** | `ShowCPUSpeed` | Displays the current operating CPU frequency in MHz and the configured maximum frequency (e.g., `600/1500 MHz`).
-
+**Net IP** | `ShowIPAddr` | Displays the current IP address (e.g., `192.168.0.22`).
+**Version** | `ShowVersion` | Displays the current version (e.g., `260120-c807eef`).
 
 </body>
 
