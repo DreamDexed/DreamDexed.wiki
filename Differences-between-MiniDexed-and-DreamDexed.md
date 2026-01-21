@@ -502,8 +502,8 @@ EQ High (-24 dB - +24 dB)
 EQ Gain (-24 dB - +24 dB)
 EQ Low-Mid Freq (20 Hz - 4 kHz) 
 EQ Mid-High Freq (500 Hz - 18 kHz)
-Pre Lowcut (20 Hz - 20 kHz)
-Pre Highcut (20 Hz - 20 kHz)
+EQ Pre Lowcut (20 Hz - 20 kHz)
+EQ Pre Highcut (20 Hz - 20 kHz)
 ```
 
 - **EQ Low**  
@@ -533,10 +533,10 @@ Pre Highcut (20 Hz - 20 kHz)
   - Sets the center frequency for the **Mid/High** band.  
   - Example: Set to 3 kHz for presence, or 10 kHz for brightness.  
 
-- **Pre Lowcut** - Range: **20 Hz … 20 kHz** - Cuts frequencies **below** the set point (High-Pass Filter).  
+- **EQ Pre Lowcut** - Range: **20 Hz … 20 kHz** - Cuts frequencies **below** the set point (High-Pass Filter).  
   - Useful for removing low-end rumble or sub-bass noise before EQing.  
 
-- **Pre Highcut** - Range: **20 Hz … 20 kHz** - Cuts frequencies **above** the set point (Low-Pass Filter).  
+- **EQ Pre Highcut** - Range: **20 Hz … 20 kHz** - Cuts frequencies **above** the set point (Low-Pass Filter).  
   - Useful for removing digital aliasing or high-frequency noise.
 
 **Practical Uses** - **Clean Up:** Use *Pre Lowcut* around 30–50 Hz to remove inaudible mud and *Pre Highcut* to tame harshness.  
@@ -546,13 +546,13 @@ Pre Highcut (20 Hz - 20 kHz)
 - **Smooth Highs:** Adjust *EQ High* around 8–12 kHz for clarity or air.  
 
 **Example Setup: Bright Synth Lead** - **Pre Lowcut:** 40 Hz  
-- **Pre Highcut:** 18 kHz  
-- **EQ Low:** –3 dB  
+  - **EQ Low:** –3 dB  
 - **EQ Mid:** +4 dB  
 - **EQ High:** +8 dB  
 - **EQ Gain:** 0 dB  
 - **Low-Mid Freq:** 1 kHz  
 - **Mid-High Freq:** 5 kHz  
+- **Pre Highcut:** 18 kHz
 
 **Result:** The lead sound becomes more present and bright, with reduced low-end rumble, enhanced mids for body, and sparkling highs.
 
