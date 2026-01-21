@@ -61,7 +61,11 @@ The Master Bus features three slots for serial effects (MasterFX-Slot1/2/3), all
 Any effect slot (Send or Master) can be loaded with one of the following effect types, enabling complex signal chains:
 
 - **None:** No effect is applied (bypasses the slot).
+- **ZynDistortion:** A versatile waveshaping and distortion effect based on the distortion module of the ZynAddSubFX synthesizer.
 - **YKChorus:** A digital recreation of the classic Roland Juno-60 Chorus (see DreamDexed Chorus section for parameters).
+- **ZynChorus:** A highly advanced modulation effect based on the ZynAddSubFX engine.
+- **ZynAPhaser:** An "Analog" style Phaser effect derived from the ZynAddSubFX engine.
+- **ZynPhaser:** A Phaser effect derived from the ZynAddSubFX engine.
 - **DreamDelay:** A versatile Stereo Delay effect (see DreamDexed Delay section for parameters).
 - **plateReverb:** The original, resource-efficient Plate Reverb from the MiniDexed.
 - **CloudSeed2:** A powerful, high-quality Algorithmic Reverb for lush, dense textures.
@@ -79,7 +83,7 @@ The **ZynDistortion** is a versatile waveshaping and distortion effect based on 
   - Selects predefined distortion characteristics (e.g., Overdrive 1, Guitar Amp, etc.) as a starting point.
 
 - **Mix**
-  - Range: 0 – 127 (Dry – Wet)
+  - Range: **100:0 Dry – 0:100 Wet**
   - Controls the balance between the clean and the distorted signal.
 
 - **Panning**
@@ -97,7 +101,7 @@ The **ZynDistortion** is a versatile waveshaping and distortion effect based on 
 - **Type**
   - Selects the underlying distortion algorithm (e.g., Soft Knee, Hard Knee, Sine Shaper, etc.).
 
--  **Negate**
+- **Negate**
   - Values: **0 / 1 (Off / On)**
   - Inverts parts of the waveform or phase, often resulting in a hollow or more digital sound character.
 
@@ -112,7 +116,8 @@ Tip: A Highcut is often necessary to remove harsh, digital high frequencies when
 - **Stereo**
   - Values: **0 / 1 (Mono / Stereo)**
   - Toggles between mono and stereo processing.
-  - LRCross (Left/Right Cross)
+
+- **LRCross** (Left/Right Cross)
   - Range: **0 – 127**
 Controls the crosstalk between left and right channels. Can be used to widen the stereo image or, at extreme values, invert/narrow it.
 
@@ -132,7 +137,7 @@ Adds asymmetry to the distortion (simulating DC offset). This generates even har
 
 ---
 
-## DreamDexed YChorus
+## DreamDexed YKChorus
 
 The DreamDexed includes the **YKChorus** effect, modeled after the legendary **Roland Juno-60 Chorus**. This effect is available as a selection in any of the Master or Send FX slots. It adds width, depth, and a lush modulation to the sound by slightly detuning and delaying the signal against itself.
 Just like the original hardware, the DreamDexed Chorus is intentionally kept simple: there are only two chorus variants, and both can be enabled at the same time for a richer effect.
@@ -191,7 +196,7 @@ Key features include an adjustable **Feedback** loop (allowing for Flanger/Phase
   - Selects from various predefined chorus configurations as a starting point.
 
 - **Mix**
-  - Range: **0 – 127** (Dry – Wet)
+  - Range: **100:0 Dry – 0:100 Wet**
   - Controls the balance between the unprocessed and the modulated signal.
 
 - **Panning**
@@ -253,7 +258,7 @@ The **ZynAPhaser** is an "Analog" style Phaser effect derived from the ZynAddSub
   - Selects from various predefined phaser configurations.
 
 - **Mix**
-  - Range: **0 – 127** (Dry – Wet)
+  - Range: **100:0 Dry – 0:100 Wet**
   - Controls the balance between the unprocessed and the phased signal.
 
 - **Panning**
