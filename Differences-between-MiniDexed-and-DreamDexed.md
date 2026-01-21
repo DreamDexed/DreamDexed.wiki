@@ -240,7 +240,8 @@ Key features include an adjustable **Feedback** loop (allowing for Flanger/Phase
   - Controls stereo crosstalk. Higher values blend the left and right signals, which can enhance or focus the stereo image depending on the phase.
 
 - **Mode**
-  - Switches between different internal chorus algorithms (e.g., number of delay lines).
+  - Values: **Default**, **Flange** (very short delays), **Dual** ( 180° dual phase ensemble chorus ), **Triple** ( 120° triple phase ensemble chorus )
+  - Switches between different internal chorus algorithms
 
 - **Subtractive**
   - Values: **Off / On**
