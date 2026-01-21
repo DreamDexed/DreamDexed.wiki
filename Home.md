@@ -4,7 +4,7 @@ Welcome to the DreamDexed wiki!
 
 **DreamDexed** is a fork of the [MiniDexed](https://github.com/probonopd/MiniDexed) project with cool additional features like effects, TG-link, multiple buses  (not yet).
 
-You can discover the [differences](../Differences-between-MiniDexed-and-DreamDexed).
+You can discover the [[differences|Differences-between-MiniDexed-and-DreamDexed]].
 
 Everything you find on the [MiniDexed Wiki](https://github.com/probonopd/MiniDexed/wiki) can be used in this project.
 
