@@ -691,6 +691,31 @@ C-2 ...................................................... G8
 
 ---
 
+### MIDI button actions
+
+This feature allows you to use the following acions for MIDI buttons.
+
+ - click
+ - doubleclick
+ - longpress
+ - dec
+ - inc
+
+### Example
+
+You can use two MIDI buttons for switching between performances by click or between banks with a long press.
+
+```
+MIDIButtonPgmUp=51
+MIDIButtonActionPgmUp=click
+MIDIButtonPgmDown=52
+MIDIButtonActionPgmDown=click
+MIDIButtonBankUp=51
+MIDIButtonActionBankUp=longpress
+MIDIButtonBankDown=52
+MIDIButtonActionBankDown=longpress
+```
+
 ## TG-Link (Tone Generator Parameter Linking)
 
 The **TG-Link** feature allows you to group multiple Tone Generators (TGs) so that editing a parameter on one TG in the group automatically applies the same change to all other TGs in that group. This is **highly useful** for managing layered sounds or parallel setups.
