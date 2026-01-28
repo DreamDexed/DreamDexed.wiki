@@ -740,9 +740,6 @@ When you change an editable parameter (e.g., EQ High, Release Time, LFO Depth) o
 
 The DreamDexed firmware includes a **Status Menu** for real-time monitoring of critical system parameters, which is particularly useful for verifying performance on various hardware platforms (Raspberry Pi).
 
-<html>
-<body>
-
 Menu Item | Function | Description
 -- | -- | --
 **CPU Temp** | `ShowCPUTemp` | Displays the current CPU temperature in Celsius (°C) and the configured maximum allowed temperature (e.g., `55/85 C`).
@@ -750,10 +747,9 @@ Menu Item | Function | Description
 **Net IP** | `ShowIPAddr` | Displays the current IP address (e.g., `192.168.0.22`).
 **Version** | `ShowVersion` | Displays the current version (e.g., `260120-c807eef`).
 
-</body>
+## ST7789 Fonts
 
-</html>
-
+A 12x22 sized font has beend added, so LCDColumns=20 and ST7789FontSize=12 can be used on Pirate Audio or other ST7789 displays.
 
 
 
