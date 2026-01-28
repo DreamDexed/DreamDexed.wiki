@@ -1,3 +1,7 @@
+## Mirage Performance Bank (004)
+
+You'll find a lot of really cool new performances in Mirage Bank 004 that use the new effects.
+
 ## Audio Signal Path  
 
 The **DreamDexed** significantly extends the classic **MiniDexed** audio architecture. It introduces a **per-TG 3-band EQ** and a **per-TG compressor** for detailed sound sculpting on each channel. Crucially, the simple, fixed master effects are replaced by **three assignable Master FX Slots** and **two independent Send FX Busses (FX1 and FX2)**, each with its own three-slot effect chain.
