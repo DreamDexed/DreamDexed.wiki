@@ -763,3 +763,7 @@ To use Performance load as default (startup) screen please add the following to 
 DefaultScreen=1
 ```
 
+## Fixed pan channel order
+
+0.0 full left
+1.0 full right
