@@ -775,6 +775,30 @@ DefaultScreen=1
 ```
 ---
 
+## Feature: MIDI Rx flags
+
+Per-TG flags for receiving the following MIDI CC-s:
+
+**Path:** Menu > TGn > MIDI
+
+- Sustain Rx
+- Portamento Rx
+- Sostenuto Rx
+- Hold2 Rx
+
+---
+
+## Feature: SysEx Channel and SysEx Enable
+
+Per-TG SysEx Channel and SysEx Enable configuration options
+
+**Path:** Menu > TGn > MIDI
+
+- SysEx Channel
+- SysEx Enable
+
+---
+
 ## Feature: Performance Design Filter
 
 **Purpose:** This feature simplifies sound design and the creation of performances (layering). Previously, parameter changes via an editor (e.g., Dexed) or MIDI CC commands always affected all Tone Generators (TGs) sharing the same MIDI channel globally. To edit specific TGs or groups, the MIDI channels of the unaffected TGs had to be adjusted beforehand.
