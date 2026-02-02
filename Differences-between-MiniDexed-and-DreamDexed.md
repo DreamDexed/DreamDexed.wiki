@@ -773,3 +773,22 @@ DefaultScreen=1
 0.0 full left
 1.0 full right
 ```
+---
+
+## Feature: Performance Design Filter
+
+**Purpose:** This feature simplifies sound design and the creation of performances (layering). Previously, parameter changes via an editor (e.g., Dexed) or MIDI CC commands always affected all Tone Generators (TGs) sharing the same MIDI channel globally. To edit specific TGs or groups, the MIDI channels of the unaffected TGs had to be adjusted beforehand.
+
+**The Design Filter** solves this problem by selectively controlling which TGs are allowed to process incoming SysEx data (from Dexed) and MIDI CC commands (from a controller).
+
+**Path:** Menu > Performance > Design Filter
+
+**Settings:**
+
+- None The filter is inactive. All TGs receive SysEx and CC data as usual (default behavior).
+
+- TG-Link A / B / C / D SysEx and MIDI CC commands are received only by TGs assigned to the selected Link Group (A, B, C, or D). This allows for the simultaneous editing of a specific layer group.
+
+- TG1 – TG8 SysEx and MIDI CC commands are forwarded exclusively to the selected TG (1 to 8). All other TGs ignore the commands, regardless of their MIDI channel.
+
+- Channel 1 – Channel 16 SysEx and MIDI CC commands are received only by TGs configured to the MIDI channel set here.
