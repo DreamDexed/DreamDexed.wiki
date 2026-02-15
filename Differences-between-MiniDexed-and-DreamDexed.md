@@ -68,6 +68,7 @@ Any effect slot (Send or Master) can be loaded with one of the following effect 
 - **ZynDistortion:** A versatile waveshaping and distortion effect based on the distortion module of the ZynAddSubFX synthesizer.
 - **YKChorus:** A digital recreation of the classic Roland Juno-60 Chorus (see DreamDexed Chorus section for parameters).
 - **ZynChorus:** A highly advanced modulation effect based on the ZynAddSubFX engine.
+- **ZynSympathetic:** A sympathetic resonance effect derived from the ZynAddSubFX engine.
 - **ZynAPhaser:** An "Analog" style Phaser effect derived from the ZynAddSubFX engine.
 - **ZynPhaser:** A Phaser effect derived from the ZynAddSubFX engine.
 - **DreamDelay:** A versatile Stereo Delay effect (see DreamDexed Delay section for parameters).
@@ -250,6 +251,82 @@ Key features include an adjustable **Feedback** loop (allowing for Flanger/Phase
 - **Subtractive**
   - Values: **Off / On**
   - Inverts the phase of the wet signal. When mixed with the dry signal, this cancels out frequencies, creating a hollower, phasey sound character.
+
+---
+## DreamDexed ZynSympathetic
+
+The **ZynSympathetic** is a sympathetic resonance effect derived from the ZynAddSubFX engine. Unlike standard reverbs or delays, it simulates the acoustic phenomenon where passive strings or body resonances vibrate in sympathy with played notes. This adds organic depth, "air," and harmonic body to the sound, making digital FM tones feel much more physical and realistic (e.g., simulating the open strings of a guitar or the cabinet resonance of a piano).
+
+**Parameters**
+
+- **Preset**
+  - Selects from predefined resonance configurations tailored for specific instrument types.
+  - *Options:* Generic, Piano 12-String, Piano 60-String, Guitar 6-String, Guitar 12-String, Violin, Double Bass.
+
+- **Mix**
+  - Range: **100:0 Dry – 0:100 Wet**
+  - Controls the balance between the direct signal and the generated sympathetic resonance.
+
+- **Panning**
+  - Range: **0 – 127** (L – R)
+  - Sets the stereo position of the resonance effect.
+
+- **Q**
+  - Range: **0 – 127**
+  - Controls the "quality" or sharpness of the resonance.
+  - *Low values:* Subtle, woody body.
+  - *High values:* Long ringing, metallic tones with distinct pitch.
+
+- **Q Sustain**
+  - Range: **0 – 127**
+  - Controls the "quality" or sharpness of the resonance.
+  - Simulates a piano damper pedal; all strings resonate freely while the pedal is held.
+
+- **Drive**
+  - Range: **0 – 127**
+  - Increases the input gain into the resonator, adding saturation and harmonics to the sympathetic signal.
+
+- **Level**
+  - Range: **0 – 127**
+  - Adjusts the overall output volume of the resonance effect before mixing.
+
+- **Type**
+  - Values: **Generic, Piano, Guitar**
+  - Switches the underlying algorithm model to mimic the specific resonance characteristics of different acoustic bodies.
+
+- **UnisonSize**
+  - Range: **1 – 3**
+  - Adds multiple detuned copies of the resonance.
+  - *Result:* Thickens the sound, similar to a chorus effect applied only to the resonance.
+
+- **UnisonSpread**
+  - Range: **0 – 127**
+  - Controls the stereo width of the unison detuning.
+
+- **Strings**
+  - Range: **0 – 76**
+  - Determines the number of simulated sympathetic strings (resonators).
+  - *Result:* Higher values create a denser, more complex harmonic texture.
+
+- **Interval**
+  - Range: **0 – 127**
+  - Controls the tuning spacing (semitones) between the simulated strings relative to the Base Note.
+
+- **BaseNote**
+  - Range: **0 – 127** (MIDI Note)
+  - Sets the fundamental root note for the resonance simulation.
+
+- **Lowcut**
+  - Range: **0 – 127**
+  - Removes low frequencies from the resonance to prevent muddiness in the bass range.
+
+- **Highcut**
+  - Range: **0 – 127**
+  - Dampens high frequencies to create a warmer, darker resonance.
+
+- **Negate**
+  - Values: **0 / 1** (Off / On)
+  - Inverts the phase of the effect signal. Can change the tonal character when mixed with the dry signal due to phase cancellation.
 
 ---
 
