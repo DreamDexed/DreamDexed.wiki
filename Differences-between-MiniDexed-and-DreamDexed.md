@@ -836,6 +836,10 @@ A 12x22 sized font has beend added, so LCDColumns=20 and ST7789FontSize=12 can b
 
 The volume ramps down/up before/after the performance change.
 
+## USB Boot support
+
+If you don't have an SD card, just copy the files to a FAT formatted USB drive, and boot from there.
+
 ## Default screen
 
 To use Performance load as default (startup) screen please add the following to the minidexed.ini:
