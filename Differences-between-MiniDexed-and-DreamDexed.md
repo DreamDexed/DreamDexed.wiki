@@ -897,3 +897,34 @@ Per-TG SysEx Channel and SysEx Enable configuration options
 - TG1 – TG8 SysEx and MIDI CC commands are forwarded exclusively to the selected TG (1 to 8). All other TGs ignore the commands, regardless of their MIDI channel.
 
 - Channel 1 – Channel 16 SysEx and MIDI CC commands are received only by TGs configured to the MIDI channel set here.
+
+---
+
+## Feature: Multiple Bus support
+
+Add ToneGenerators=24 (or 32 if Pi5) to the minidexed.ini, then the Bus1 Bus2 Bus3 (Bus4) menus will appear.
+
+For Pi4, it is recommended to use the fast=true option in the [cmdline.txt](https://github.com/rsta2/circle/blob/master/doc/cmdline.txt) .
+
+You can check the CPU speed and temperature in the Status menu. Install a heatsink if necessary. You can adjust the socmaxtemp also.
+
+Please update the Mirage Bank.
+
+BusN > Performance
+
+    Load: Load the first bus of a performance
+
+    Bank: Change the bank
+
+    Type:
+        TGs + SendFXs (default)
+        TGs
+        SendFXs
+        SendFX1
+        SendFX2
+        SendFX1ToFX2
+        SendFX2ToFX1
+        MasterFX
+        Bus + MasterFX
+
+    MIDI Ch: Bus MIDI Channel: 1-16, Omni, Off (TG Channel as in the performance)
